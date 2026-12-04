@@ -49,8 +49,8 @@ const P = (d: string, delay: number, reduced: boolean) => (
     stroke="var(--brand-500)"
     strokeWidth={2}
     strokeLinecap="round"
-    initial={reduced ? false : { pathLength: 0 }}
-    whileInView={{ pathLength: 1 }}
+    initial={reduced ? false : { opacity: 0 }}
+    whileInView={{ opacity: 1 }}
     viewport={{ once: true }}
     transition={{ duration: 0.8, delay }}
   />
@@ -211,8 +211,8 @@ export function ProcessFlow() {
               strokeDasharray="7 6"
               markerEnd="url(#flow-arrow)"
               className="flow__line"
-              initial={reduced ? false : { pathLength: 0, opacity: 0 }}
-              whileInView={{ pathLength: 1, opacity: 1 }}
+              initial={reduced ? false : { opacity: 0 }}
+              whileInView={{ opacity: 1 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: i * 0.25 }}
             />
@@ -248,8 +248,8 @@ export function ProcessFlow() {
           strokeDasharray="3 8"
           strokeLinecap="round"
           markerEnd="url(#flow-arrow)"
-          initial={reduced ? false : { pathLength: 0 }}
-          whileInView={{ pathLength: 1 }}
+          initial={reduced ? false : { opacity: 0 }}
+          whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 1.2, delay: 2.3 }}
         />
