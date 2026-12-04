@@ -1,0 +1,83 @@
+/* Design tokens. Brand colours are derived from the Aero Platina logo. */
+:root {
+  /* brand scale */
+  --brand-950: #061f40;
+  --brand-900: #082a52;
+  --brand-800: #083878;
+  --brand-700: #104898; /* logo blue */
+  --brand-600: #0a5fb0;
+  --brand-500: #0070b8; /* bright blue */
+  --brand-400: #2d9bdc;
+  --brand-300: #38b6e8; /* cyan accent */
+  --brand-200: #a7dcf5;
+  --brand-100: #dff1fb;
+  --brand-50: #f1f8fd;
+
+  /* neutrals */
+  --white: #ffffff;
+  --grey-50: #f7f9fc;
+  --grey-100: #eef2f7;
+  --grey-200: #dde4ed;
+  --grey-300: #c3cdda;
+  --grey-500: #6b7b90;
+  --grey-700: #3a4b61;
+
+  --ink: #0a2240; /* headings */
+  --body: #33475f; /* paragraph, AA on white */
+  --success: #137a3f;
+  --danger: #b3261e;
+
+  /* typography */
+  --font-head: 'Philosopher', 'Georgia', serif;
+  --font-body: 'PT Serif', 'Georgia', serif;
+  --fs-h1: clamp(2.25rem, 1.4rem + 3.6vw, 4.25rem);
+  --fs-h2: clamp(1.75rem, 1.2rem + 2.1vw, 2.75rem);
+  --fs-h3: clamp(1.25rem, 1.05rem + 0.9vw, 1.65rem);
+  --fs-h4: clamp(1.1rem, 1rem + 0.4vw, 1.3rem);
+  --fs-body: clamp(1rem, 0.96rem + 0.18vw, 1.0625rem);
+  --fs-small: 0.875rem;
+  --fs-eyebrow: 0.8125rem;
+
+  /* 8px spacing scale */
+  --s-1: 8px;
+  --s-2: 16px;
+  --s-3: 24px;
+  --s-4: 32px;
+  --s-5: 40px;
+  --s-6: 48px;
+  --s-8: 64px;
+  --s-12: 96px;
+
+  --section-y: var(--s-8);
+  --gutter: 16px;
+  --container: 1280px;
+
+  /* shape */
+  --radius-sm: 8px;
+  --radius: 16px;
+  --radius-lg: 24px;
+  --control-h: 48px;
+
+  /* depth */
+  --shadow-sm: 0 2px 8px rgba(10, 34, 64, 0.08);
+  --shadow: 0 10px 30px rgba(16, 72, 152, 0.12);
+  --shadow-lg: 0 24px 60px rgba(16, 72, 152, 0.2);
+  --focus: 0 0 0 3px #fff, 0 0 0 5px var(--brand-500);
+
+  --topbar-h: 40px;
+  --header-h: 80px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (min-width: 768px) {
+  :root {
+    --gutter: 32px;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --section-y: var(--s-12);
+    --header-h: 88px;
+  }
+}

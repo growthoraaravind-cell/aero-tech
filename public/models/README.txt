@@ -1,0 +1,1 @@
+Drop your .glb files here (see README, section 'Adding 3D models'). Expected names: haas-umc-750-ss.glb, haas-vf-5xt-40.glb, haas-vm-6.glb, hyundai-wia-kf4600-ii.glb, dx-200.glb, carl-zeiss-contura-g2.glb
