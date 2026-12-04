@@ -1,5 +1,5 @@
 import { useRef } from 'react';
-import type { MouseEvent, ReactNode } from 'react';
+import type { PointerEvent, ReactNode } from 'react';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
 
 interface Props {
@@ -14,7 +14,7 @@ export function TiltCard({ children, className = '', max = 6 }: Props) {
   const ref = useRef<HTMLDivElement>(null);
   const reduced = useReducedMotion();
 
-  const onMove = (e: MouseEvent<HTMLDivElement>): void => {
+  const onMove = (e: PointerEvent<HTMLDivElement>): void => {
     const el = ref.current;
     if (!el || reduced || e.pointerType === 'touch') return;
     const r = el.getBoundingClientRect();
@@ -27,7 +27,7 @@ export function TiltCard({ children, className = '', max = 6 }: Props) {
   };
 
   return (
-    <div ref={ref} className={`card ${className}`.trim()} onMouseMove={onMove} onMouseLeave={onLeave}>
+    <div ref={ref} className={`card ${className}`.trim()} onPointerMove={onMove} onPointerLeave={onLeave}>
       {children}
     </div>
   );
