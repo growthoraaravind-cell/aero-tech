@@ -38,6 +38,11 @@ export function Chatbot() {
   const navigate = useNavigate();
   const { openEnquiry } = useEnquiry();
 
+  const closeChat = useCallback(() => {
+    setOpen(false);
+    window.requestAnimationFrame(() => launcherRef.current?.focus());
+  }, []);
+
   useEffect(() => {
     try {
       sessionStorage.setItem(STORE_KEY, JSON.stringify(messages));
@@ -61,13 +66,12 @@ export function Chatbot() {
     if (!open) return undefined;
     const onKey = (e: KeyboardEvent): void => {
       if (e.key === 'Escape') {
-        setOpen(false);
-        launcherRef.current?.focus();
+        closeChat();
       }
     };
     document.addEventListener('keydown', onKey);
     return () => document.removeEventListener('keydown', onKey);
-  }, [open]);
+  }, [closeChat, open]);
 
   const push = useCallback((m: Omit<ChatMessage, 'id'>) => {
     const id = idRef.current;
@@ -145,7 +149,7 @@ export function Chatbot() {
                   <span className="chat__dot" aria-hidden="true" /> Online
                 </p>
               </div>
-              <button type="button" className="icon-btn icon-btn--light" aria-label="Close chat" onClick={() => setOpen(false)}>
+              <button type="button" className="icon-btn icon-btn--light" aria-label="Close chat" onClick={closeChat}>
                 <LuX aria-hidden="true" />
               </button>
             </header>
@@ -204,18 +208,20 @@ export function Chatbot() {
         ) : null}
       </AnimatePresence>
 
-      <button
-        ref={launcherRef}
-        type="button"
-        className={`chat__launcher ${open ? 'is-open' : ''}`}
-        onClick={() => setOpen((o) => !o)}
-        aria-label={open ? 'Close APT Assistant' : 'Open APT Assistant chat'}
-        aria-expanded={open}
-        data-cursor="link"
-      >
-        {open ? <LuX aria-hidden="true" /> : <MdPrecisionManufacturing aria-hidden="true" />}
-        {unread && !open ? <span className="chat__unread" aria-hidden="true" /> : null}
-      </button>
+      {!open ? (
+        <button
+          ref={launcherRef}
+          type="button"
+          className="chat__launcher"
+          onClick={() => setOpen(true)}
+          aria-label="Open APT Assistant chat"
+          aria-expanded={false}
+          data-cursor="link"
+        >
+          <MdPrecisionManufacturing aria-hidden="true" />
+          {unread ? <span className="chat__unread" aria-hidden="true" /> : null}
+        </button>
+      ) : null}
     </div>
   );
 }
