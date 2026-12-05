@@ -561,6 +561,7 @@
   margin: 0 auto var(--s-2);
 }
 .team-card__body {
+  flex: 1;
   text-align: center;
 }
 .team-card__body h3 {
@@ -573,9 +574,18 @@
   font-weight: 700;
   margin-bottom: 10px;
 }
-.team-card__body p:last-child {
+.team-card__body > p:not(.team-card__role) {
   font-size: 0.97rem;
+}
+.team-card__body > p:last-child:not(.team-card__recognition) {
   margin: 0;
+}
+.team-card__recognition {
+  margin: var(--s-2) 0 0;
+  padding-top: var(--s-2);
+  border-top: 1px solid var(--grey-100);
+  color: var(--brand-700);
+  font-weight: 700;
 }
 .strength {
   display: flex;

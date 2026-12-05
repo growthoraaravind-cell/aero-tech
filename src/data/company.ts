@@ -36,9 +36,9 @@ export const COMPANY = {
   established: 2018,
   certification: 'AS9100D',
   intro:
-    'Aero Platina Technologies Private Limited, widely known as APT, is an AS9100D certified MSME established in 2018. APT has quickly gained recognition for its commitment to quality and on-time delivery in the aerospace and defence sectors, and is strategically located at the Hi-Tech Defence & Aerospace Park in Devanahalli, Bengaluru.',
+    'Aero Platina Technologies Private Limited (APT) is an AS9100D-certified MSME established in 2018 at the Hi-Tech Defence & Aerospace Park in Devanahalli, Bengaluru. We manufacture precision-machined components and assemblies for aerospace, defence, space and other industrial applications.',
   intro2:
-    "APT's processes and systems are designed to achieve quality, repeatability, reliability and deliverables of parts and products, with continual improvement to meet the requirements of global aerospace and defence standards.",
+    'Our work spans batch and mass production, CNC machining including 5-axis milling, mechanical assemblies, sub-systems and sub-assemblies. We also design and manufacture tooling, jigs and fixtures, and ground handling and support equipment, with CNC programming and inspection capabilities supporting delivery.',
   mission:
     'To develop and produce high-quality, reliable and innovative manufacturing processes and systems, supporting the needs of the aerospace, defence and space sectors, and ensuring safety and reliability, innovative technology and sustainability through precision engineering.',
   vision:

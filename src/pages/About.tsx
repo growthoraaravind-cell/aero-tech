@@ -22,7 +22,7 @@ export default function About() {
       <Seo {...PAGE_SEO.about} crumbs={crumbs} />
       <PageHero
         title="About Aero Platina Technologies Private Limited"
-        intro="An AS9100D certified MSME delivering precision engineering for aerospace and defence since 2018."
+        intro="An AS9100D-certified manufacturer of precision components, assemblies, tooling and ground-support equipment for aerospace, defence, space and related industries."
         crumbs={crumbs}
       />
 
@@ -34,8 +34,9 @@ export default function About() {
               <p>{COMPANY.intro}</p>
               <p>{COMPANY.intro2}</p>
               <p>
-                We offer batch and mass production of high-precision components, mechanical assemblies, sub-systems and sub-assemblies,
-                alongside in-house design and manufacture of tools, jigs and fixtures, and ground handling and support equipment.
+                AS9100D processes, CMM-backed inspection and traceability underpin our focus on precision, repeatability, reliability and
+                on-time delivery. We continually develop our people and systems to support evolving aerospace and related industrial
+                requirements.
               </p>
             </Reveal>
           </div>

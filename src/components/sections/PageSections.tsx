@@ -81,6 +81,7 @@ export function TeamGrid() {
               <h3>{m.name}</h3>
               <p className="team-card__role">{m.role}</p>
               <p>{m.bio}</p>
+              {m.recognition && <p className="team-card__recognition">{m.recognition}</p>}
             </div>
           </TiltCard>
         </Reveal>

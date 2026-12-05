@@ -52,6 +52,7 @@ export interface TeamMember {
   name: string;
   role: string;
   bio: string;
+  recognition?: string;
   image: ImageAsset;
 }
 
