@@ -7,5 +7,5 @@ export const img = (key: string, alt: string): ImageAsset => {
   return { src: `/images/${key}.webp`, alt, width: dims[0], height: dims[1] };
 };
 
-export const LOGO = img('brand/logo', 'Aero Platina Technologies logo');
+export const LOGO = img('brand/logo', 'Aero Platina Technologies Private Limited logo');
 export const GEAR_MARK = img('brand/gear-mark', 'Aero Platina gear and aircraft mark');

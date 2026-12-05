@@ -280,20 +280,17 @@
 .team,
 .values,
 .inspect,
-.pipe__grid,
 .machine-grid,
 .ghe-grid,
 .facts {
   align-items: stretch;
 }
 .cards__cell,
-.why__item,
-.pipe__item {
+.why__item {
   display: flex;
 }
 .cards__cell > .card,
-.why__item > .why-card,
-.pipe__item > .pipe-card {
+.why__item > .why-card {
   width: 100%;
 }
 
@@ -443,37 +440,45 @@
 }
 .logo-tile {
   flex: none;
-  width: 180px;
-  height: 100px;
+  width: 220px;
+  height: 128px;
   display: grid;
   place-items: center;
-  padding: 16px 20px;
+  padding: 18px 22px;
   background: #fff;
-  border: 1px solid var(--grey-100);
-  border-radius: var(--radius-sm);
-  box-shadow: var(--shadow-sm);
+  border: 1px solid rgba(16, 72, 152, 0.12);
+  border-radius: var(--radius);
+  box-shadow: 0 12px 30px rgba(16, 72, 152, 0.12);
+  animation: customer-logo-pulse 3.8s ease-in-out infinite;
 }
 .logo-tile img {
-  max-height: 64px;
+  max-height: 82px;
   width: auto;
   max-width: 100%;
   object-fit: contain;
-  filter: grayscale(1);
-  opacity: 0.75;
-  transition: filter 0.3s, opacity 0.3s, transform 0.3s;
+  filter: brightness(1.18) contrast(1.08) saturate(1.12);
+  opacity: 1;
+  transition: filter 0.35s ease, transform 0.35s ease;
 }
 .logo-tile:hover img {
-  filter: none;
-  opacity: 1;
-  transform: scale(1.06);
+  filter: brightness(1.28) contrast(1.12) saturate(1.18);
+  transform: scale(1.12);
 }
 .logo-wall {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-  gap: var(--s-2);
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: var(--s-3);
 }
 .logo-tile--wall {
   width: 100%;
+}
+@keyframes customer-logo-pulse {
+  0%, 100% {
+    box-shadow: 0 12px 30px rgba(16, 72, 152, 0.12);
+  }
+  50% {
+    box-shadow: 0 16px 38px rgba(16, 72, 152, 0.22);
+  }
 }
 
 /* ---------- misc ui ---------- */

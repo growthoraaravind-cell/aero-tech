@@ -389,43 +389,6 @@
   background: var(--brand-700);
 }
 
-/* ---------- pipeline ---------- */
-.pipe-card {
-  background: #fff;
-  border-radius: var(--radius);
-  padding: var(--s-4) var(--s-3);
-  box-shadow: var(--shadow);
-  border-left: 6px solid var(--brand-500);
-}
-.pipe-card__label {
-  margin: 0 0 var(--s-1);
-  font-family: var(--font-head);
-  font-weight: 700;
-  color: var(--ink);
-  font-size: 1.15rem;
-}
-.pipe-card__value {
-  margin: 0 0 var(--s-2);
-  font-family: var(--font-head);
-  font-weight: 700;
-  font-size: clamp(1.8rem, 1.3rem + 1.6vw, 2.6rem);
-  color: var(--brand-700);
-  line-height: 1.1;
-}
-.pipe-card__bar {
-  display: block;
-  height: 8px;
-  border-radius: 8px;
-  background: var(--brand-100);
-  overflow: hidden;
-}
-.pipe-card__bar span {
-  display: block;
-  height: 100%;
-  background: linear-gradient(90deg, var(--brand-700), var(--brand-300));
-  border-radius: 8px;
-}
-
 /* ---------- why / facts ---------- */
 .why-card {
   height: 100%;

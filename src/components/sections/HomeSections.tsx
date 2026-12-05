@@ -11,7 +11,6 @@ import {
   LuInfo,
   LuRotate3D,
   LuSend,
-  LuTrendingUp,
   LuCircleHelp,
   LuChevronLeft,
   LuChevronRight,
@@ -19,7 +18,6 @@ import {
 import {
   CAPABILITIES,
   COMPANY,
-  PIPELINE,
   STATS,
   TRUST_POINTS,
   WHY_CHOOSE,
@@ -85,7 +83,7 @@ export function AboutPreview() {
         </div>
         <div className="collage" aria-hidden={false}>
           <Reveal direction="scale" className="collage__a">
-            <ShapeImage image={img('facility/facility-exterior', 'Aero Platina Technologies building at the Hi-Tech Defence and Aerospace Park')} shape="diamond" ratio="1 / 1" />
+            <ShapeImage image={img('facility/facility-exterior', 'Aero Platina Technologies Private Limited building at the Hi-Tech Defence and Aerospace Park')} shape="diamond" ratio="1 / 1" />
           </Reveal>
           <Reveal direction="scale" delay={0.15} className="collage__b">
             <ShapeImage image={img('facility/facility-haas-line', 'Haas CNC machining centres on the APT shop floor')} shape="diamond" ratio="1 / 1" />
@@ -247,44 +245,13 @@ export function CustomerMarquee() {
         intro="Aerospace, defence, space and engineering leaders rely on APT."
         align="center"
       />
-      <Marquee label="Customer logos" duration={45}>
+      <Marquee label="Customer logos" duration={32}>
         {CUSTOMERS.map((c) => (
           <div className="logo-tile" key={c.name}>
             <img src={c.logo.src} alt={c.logo.alt} width={c.logo.width} height={c.logo.height} loading="lazy" decoding="async" />
           </div>
         ))}
       </Marquee>
-    </Section>
-  );
-}
-
-export function PipelineStrip({ id }: { id?: string }) {
-  return (
-    <Section id={id} tone="tint" labelledBy="pipe-title" className="pipe">
-      <SectionHeading
-        id="pipe-title"
-        eyebrow="Opportunity Pipeline"
-        icon={LuTrendingUp}
-        title="Projects in the Pipeline"
-        intro="Large programmes APT is positioned to support."
-        align="center"
-      />
-      <ul className="grid grid--3 pipe__grid">
-        {PIPELINE.map((p, i) => (
-          <Reveal as="li" key={p.name} delay={i * 0.12} className="pipe__item">
-            <div className="pipe-card">
-              <p className="pipe-card__label">{p.name}</p>
-              <p className="pipe-card__value">
-                <CountUp to={p.amount} decimals={p.decimals ?? 0} prefix="Rs. " suffix={p.unit === 'crore' ? ' crore' : ' lakhs'} />
-              </p>
-              <span className="pipe-card__bar" aria-hidden="true">
-                <span style={{ width: `${Math.max(12, (p.valueLakhs / 2500) * 100)}%` }} />
-              </span>
-              <p className="sr-only">{p.display}</p>
-            </div>
-          </Reveal>
-        ))}
-      </ul>
     </Section>
   );
 }

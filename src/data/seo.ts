@@ -1,7 +1,7 @@
 import { CONTACT, ADDRESS_ONE_LINE } from './contact';
 
 export const SITE_URL = CONTACT.website;
-export const SITE_NAME = 'Aero Platina Technologies';
+export const SITE_NAME = 'Aero Platina Technologies Private Limited';
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image.png`;
 
 export const KEYWORDS = [
@@ -20,14 +20,14 @@ export const KEYWORDS = [
   'MSME aerospace supplier India',
   'CMM inspection services',
   'aero structures manufacturing India',
-  'Aero Platina Technologies',
+  'Aero Platina Technologies Private Limited',
   'APT Bangalore',
 ];
 
 /** Titles under 60 characters, descriptions under 160. */
 export const PAGE_SEO = {
   home: {
-    title: 'Aero Platina Technologies | Aerospace Machining Bangalore',
+    title: 'Aero Platina Technologies Private Limited | Aerospace Machining Bangalore',
     description:
       'AS9100D certified aerospace and defence precision machining, jigs, fixtures and GSE manufacturer at Devanahalli, Bengaluru.',
     path: '/',
@@ -35,7 +35,7 @@ export const PAGE_SEO = {
   about: {
     title: 'About APT | AS9100D Aerospace Manufacturer Bengaluru',
     description:
-      'Meet Aero Platina Technologies: mission, vision, core values and leadership of an AS9100D certified MSME aerospace supplier in Bengaluru.',
+      'Meet Aero Platina Technologies Private Limited: mission, vision, core values and leadership of an AS9100D certified MSME aerospace supplier in Bengaluru.',
     path: '/about',
   },
   capabilities: {
@@ -53,33 +53,33 @@ export const PAGE_SEO = {
   quality: {
     title: 'AS9100D Quality and Certifications | APT Bengaluru',
     description:
-      'AS9100D certificate, quality policy and training at Aero Platina Technologies, a certified aerospace component manufacturer.',
+      'AS9100D certificate, quality policy and training at Aero Platina Technologies Private Limited, a certified aerospace component manufacturer.',
     path: '/quality',
   },
   gallery: {
     title: 'Gallery and Customers | Aerospace Components, GSE',
     description:
-      'Components, tooling, GHE and GSE photos, major customers including HAL and ISRO, and APT’s project pipeline.',
+      'Components, tooling, GHE and GSE photos, plus major customers including HAL and ISRO.',
     path: '/gallery',
   },
   contact: {
     title: 'Contact APT | Aerospace Machining Devanahalli',
     description:
-      'Request a quote from Aero Platina Technologies at the Hi-Tech Defence and Aerospace Park, Devanahalli, Bengaluru.',
+      'Request a quote from Aero Platina Technologies Private Limited at the Hi-Tech Defence and Aerospace Park, Devanahalli, Bengaluru.',
     path: '/contact',
   },
   privacy: {
-    title: 'Privacy Policy | Aero Platina Technologies',
-    description: 'How Aero Platina Technologies handles enquiry information submitted through this website.',
+    title: 'Privacy Policy | Aero Platina Technologies Private Limited',
+    description: 'How Aero Platina Technologies Private Limited handles enquiry information submitted through this website.',
     path: '/privacy',
   },
   terms: {
-    title: 'Terms of Use | Aero Platina Technologies',
-    description: 'Terms of use for the Aero Platina Technologies website.',
+    title: 'Terms of Use | Aero Platina Technologies Private Limited',
+    description: 'Terms of use for the Aero Platina Technologies Private Limited website.',
     path: '/terms',
   },
   notFound: {
-    title: 'Page not found | Aero Platina Technologies',
+    title: 'Page not found | Aero Platina Technologies Private Limited',
     description: 'The page you are looking for could not be found.',
     path: '/404',
   },

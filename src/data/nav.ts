@@ -53,7 +53,6 @@ export const NAV: NavItem[] = [
       { label: 'Tooling Gallery', to: '/gallery?cat=Tooling#gallery' },
       { label: 'GHE and GSE Gallery', to: '/gallery?cat=GHE%20%26%20GSE#gallery' },
       { label: 'Major Customers', to: '/gallery#customers' },
-      { label: 'Projects in Pipeline', to: '/gallery#pipeline' },
     ],
   },
   { label: 'Contact', to: '/contact' },

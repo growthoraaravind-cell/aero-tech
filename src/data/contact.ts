@@ -15,7 +15,7 @@ export const CONTACT = {
   /** digits only, country code first, for wa.me links */
   whatsappNumber: '91636088978',
   whatsappMessage:
-    'Hello Aero Platina Technologies, I would like to discuss a manufacturing requirement.',
+    'Hello Aero Platina Technologies Private Limited, I would like to discuss a manufacturing requirement.',
   email: 'info@aeroplatinatechnologies.com',
   website: 'https://www.aeroplatinatechnologies.com',
   companyName: 'Aero Platina Technologies Private Limited',

@@ -25,7 +25,7 @@ export default function Contact() {
     <>
       <Seo {...PAGE_SEO.contact} crumbs={crumbs} />
       <PageHero
-        title="Contact Aero Platina Technologies"
+        title="Contact Aero Platina Technologies Private Limited"
         intro="Send us your drawing or requirement. We are at the Hi-Tech Defence and Aerospace Park, Devanahalli, Bengaluru."
         crumbs={crumbs}
       />
@@ -70,7 +70,7 @@ export default function Contact() {
 
         <div className="map">
           <iframe
-            title="Map showing the Aero Platina Technologies location at Hi-Tech Defence and Aerospace Park, Devanahalli"
+            title="Map showing the Aero Platina Technologies Private Limited location at Hi-Tech Defence and Aerospace Park, Devanahalli"
             src={CONTACT.mapEmbedUrl}
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"

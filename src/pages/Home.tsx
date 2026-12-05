@@ -10,7 +10,6 @@ import {
   FaqSection,
   GalleryPreview,
   MachineTeaser,
-  PipelineStrip,
   StatsBand,
   TrustStrip,
   WhyChoose,
@@ -28,7 +27,6 @@ export default function Home() {
       <MachineTeaser />
       <GalleryPreview />
       <CustomerMarquee />
-      <PipelineStrip />
       <WhyChoose />
       <FaqSection />
       <CtaBanner />

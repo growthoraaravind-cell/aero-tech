@@ -13,7 +13,7 @@ export function Footer() {
       <div className="container footer__grid">
         <div className="footer__brand">
           <div className="footer__logo">
-            <img src={LOGO.src} alt="Aero Platina Technologies" width={LOGO.width} height={LOGO.height} loading="lazy" decoding="async" />
+            <img src={LOGO.src} alt="Aero Platina Technologies Private Limited" width={LOGO.width} height={LOGO.height} loading="lazy" decoding="async" />
           </div>
           <p>
             Precision Engineering for Aerospace &amp; Defence. An AS9100D certified MSME established in 2018 at the Hi-Tech

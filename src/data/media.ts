@@ -18,7 +18,7 @@ export const HERO_SLIDES: HeroSlide[] = [
   {
     kind: 'video',
     id: 'video-shopfloor',
-    poster: { src: '/videos/hero-1-poster.png', alt: 'CNC machine hall at Aero Platina Technologies', width: 1280, height: 720 },
+    poster: { src: '/videos/hero-1-poster.png', alt: 'CNC machine hall at Aero Platina Technologies Private Limited', width: 1280, height: 720 },
     mp4: '/videos/hero-1o.mp4',
     eyebrow: '5-axis and multi-axis CNC',
     headline: 'High Precision Components, Batch and Mass Production',
@@ -27,7 +27,7 @@ export const HERO_SLIDES: HeroSlide[] = [
   {
     kind: 'video',
     id: 'video-facility',
-    poster: { src: '/videos/hero-2-poster.png', alt: 'Aero Platina Technologies building', width: 1280, height: 720 },
+    poster: { src: '/videos/hero-2-poster.png', alt: 'Aero Platina Technologies Private Limited building', width: 1280, height: 720 },
     mp4: '/videos/hero-2o.mp4',
     eyebrow: 'Hi-Tech Defence & Aerospace Park',
     headline: 'Built to Grow with Your Programme',
@@ -36,7 +36,7 @@ export const HERO_SLIDES: HeroSlide[] = [
   {
     kind: 'video',
     id: 'video-capabilities',
-    poster: { src: '/videos/hero-1.png', alt: 'Aero Platina Technologies CNC machining capabilities', width: 1280, height: 720 },
+    poster: { src: '/videos/hero-1.png', alt: 'Aero Platina Technologies Private Limited CNC machining capabilities', width: 1280, height: 720 },
     mp4: '/videos/hero-3o.mp4',
     eyebrow: 'Tooling, jigs and fixtures',
     headline: 'Jigs, Fixtures, GHE and GSE Built In-House',

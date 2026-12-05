@@ -1,4 +1,4 @@
-# Aero Platina Technologies website
+# Aero Platina Technologies Private Limited website
 
 React 18 + TypeScript (strict) + Vite. 100% static, front-end only: no backend, no database, no API of its own.
 Host the `dist/` folder on Netlify, Vercel, GitHub Pages or any static host.

@@ -6,7 +6,7 @@ import { Reveal } from '@/components/ui/Reveal';
 import { PAGE_SEO } from '@/data/seo';
 import { CUSTOMERS } from '@/data/customers';
 import { GalleryGrid } from '@/components/gallery/GalleryGrid';
-import { CtaBanner, PipelineStrip } from '@/components/sections/HomeSections';
+import { CtaBanner } from '@/components/sections/HomeSections';
 
 const crumbs = [
   { name: 'Home', path: '/' },
@@ -40,8 +40,6 @@ export default function GalleryCustomers() {
           ))}
         </ul>
       </Section>
-
-      <PipelineStrip id="pipeline" />
       <CtaBanner />
     </>
   );

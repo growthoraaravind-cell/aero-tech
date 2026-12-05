@@ -21,7 +21,7 @@ export default function About() {
     <>
       <Seo {...PAGE_SEO.about} crumbs={crumbs} />
       <PageHero
-        title="About Aero Platina Technologies"
+        title="About Aero Platina Technologies Private Limited"
         intro="An AS9100D certified MSME delivering precision engineering for aerospace and defence since 2018."
         crumbs={crumbs}
       />
@@ -40,7 +40,7 @@ export default function About() {
             </Reveal>
           </div>
           <Reveal direction="right">
-            <ShapeImage image={img('facility/facility-exterior', 'Aero Platina Technologies building at the Hi-Tech Defence and Aerospace Park, Devanahalli')} shape="slant" ratio="4 / 3" />
+            <ShapeImage image={img('facility/facility-exterior', 'Aero Platina Technologies Private Limited building at the Hi-Tech Defence and Aerospace Park, Devanahalli')} shape="slant" ratio="4 / 3" />
           </Reveal>
         </div>
       </Section>

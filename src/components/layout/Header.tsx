@@ -46,8 +46,8 @@ export function Header() {
   return (
     <header className={`header ${scrolled ? 'is-scrolled' : ''}`}>
       <div className="container header__inner">
-        <Link to="/" className="header__logo" aria-label="Aero Platina Technologies, home">
-          <img src={LOGO.src} alt="Aero Platina Technologies" width={LOGO.width} height={LOGO.height} />
+        <Link to="/" className="header__logo" aria-label="Aero Platina Technologies Private Limited, home">
+          <img src={LOGO.src} alt="Aero Platina Technologies Private Limited" width={LOGO.width} height={LOGO.height} />
         </Link>
 
         <nav className="nav" aria-label="Primary" ref={navRef}>

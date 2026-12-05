@@ -60,15 +60,6 @@ export interface Customer {
   logo: ImageAsset;
 }
 
-export interface PipelineProject {
-  name: string;
-  /** numeric value in rupees lakhs (for bar scaling) */
-  valueLakhs: number;
-  amount: number;
-  unit: 'crore' | 'lakhs';
-  decimals?: number;
-  display: string;
-}
 
 export type GalleryCategory = 'Components' | 'Tooling' | 'GHE & GSE' | 'Facility';
 

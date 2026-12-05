@@ -6,7 +6,7 @@ const ENQUIRY: ChatAction = { kind: 'enquiry', label: 'Send an enquiry' };
 const WA: ChatAction = { kind: 'whatsapp', label: 'Chat on WhatsApp' };
 
 export const WELCOME =
-  'Hello, I am the APT Assistant. I can answer questions about Aero Platina Technologies: our capabilities, machines, quality, customers and how to reach us.';
+  'Hello, I am the APT Assistant. I can answer questions about Aero Platina Technologies Private Limited: our capabilities, machines, quality, customers and how to reach us.';
 
 export const SUGGESTIONS = [
   'What does APT do?',
@@ -42,7 +42,7 @@ export const INTENTS: Intent[] = [
     id: 'about',
     keywords: ['about', 'who are you', 'company', 'apt', 'aero platina', 'profile', 'established', 'history', 'msme'],
     answer:
-      'Aero Platina Technologies (APT) is an AS9100D certified MSME established in 2018. We are known for quality and on-time delivery in aerospace and defence, and are located at the Hi-Tech Defence & Aerospace Park, Devanahalli, Bengaluru.',
+      'Aero Platina Technologies Private Limited (APT) is an AS9100D certified MSME established in 2018. We are known for quality and on-time delivery in aerospace and defence, and are located at the Hi-Tech Defence & Aerospace Park, Devanahalli, Bengaluru.',
     chips: ['Services', 'Certifications', 'Where are you located?'],
     actions: [{ kind: 'link', label: 'About APT', to: '/about' }],
   },
@@ -187,7 +187,7 @@ export const INTENTS: Intent[] = [
 
 export const FAQS: FaqItem[] = [
   {
-    question: 'Is Aero Platina Technologies AS9100D certified?',
+    question: 'Is Aero Platina Technologies Private Limited AS9100D certified?',
     answer:
       'Yes. APT is certified to AS9100:2016 by Novo Star Management Systems Solutions India Pvt Ltd (ANAB accredited) for the manufacture and supply of precision machined components and assemblies for aerospace, defence and other industrial applications.',
   },

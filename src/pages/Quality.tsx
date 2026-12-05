@@ -20,7 +20,7 @@ const crumbs = [
 const certificate: GalleryItem = {
   id: 'as9100d',
   category: 'Facility',
-  image: img('quality/as9100d-certificate', 'AS9100:2016 certificate issued to Aero Platina Technologies by Novo Star Management Systems Solutions India Pvt Ltd'),
+  image: img('quality/as9100d-certificate', 'AS9100:2016 certificate issued to Aero Platina Technologies Private Limited by Novo Star Management Systems Solutions India Pvt Ltd'),
   caption: 'AS9100:2016 certificate',
 };
 

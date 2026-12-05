@@ -69,7 +69,7 @@ export function OrgChart() {
   return (
     <figure className="org">
       <svg className="org__svg" viewBox={`0 0 1200 ${H}`} role="img" aria-labelledby="org-title org-desc">
-        <title id="org-title">Organisation structure of Aero Platina Technologies</title>
+        <title id="org-title">Organisation structure of Aero Platina Technologies Private Limited</title>
         <desc id="org-desc">
           President and Founder and CEO lead the COO, VP Operations and MR and QA, each with their departments.
         </desc>

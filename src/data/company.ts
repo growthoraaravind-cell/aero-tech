@@ -26,7 +26,7 @@ import {
 } from 'react-icons/gi';
 import { MdPrecisionManufacturing } from 'react-icons/md';
 import { PiFactoryBold } from 'react-icons/pi';
-import type { Capability, CoreValue, PipelineProject, Stat } from '@/types';
+import type { Capability, CoreValue, Stat } from '@/types';
 import { img } from './images';
 
 export const COMPANY = {
@@ -36,7 +36,7 @@ export const COMPANY = {
   established: 2018,
   certification: 'AS9100D',
   intro:
-    'Aero Platina Technologies, widely known as APT, is an AS9100D certified MSME established in 2018. APT has quickly gained recognition for its commitment to quality and on-time delivery in the aerospace and defence sectors, and is strategically located at the Hi-Tech Defence & Aerospace Park in Devanahalli, Bengaluru.',
+    'Aero Platina Technologies Private Limited, widely known as APT, is an AS9100D certified MSME established in 2018. APT has quickly gained recognition for its commitment to quality and on-time delivery in the aerospace and defence sectors, and is strategically located at the Hi-Tech Defence & Aerospace Park in Devanahalli, Bengaluru.',
   intro2:
     "APT's processes and systems are designed to achieve quality, repeatability, reliability and deliverables of parts and products, with continual improvement to meet the requirements of global aerospace and defence standards.",
   mission:
@@ -44,7 +44,7 @@ export const COMPANY = {
   vision:
     'To strive for synergy between technology, quality, systems and our people, delivering products and services that meet quality and performance expectations, while maintaining the highest standards of ethical practice and social responsibility.',
   qualityPolicy: {
-    lead: 'We, at Aero Platina Technologies, are committed to enhancing customer satisfaction by meeting customer and applicable legal requirements. This shall be achieved by:',
+    lead: 'We, at Aero Platina Technologies Private Limited, are committed to enhancing customer satisfaction by meeting customer and applicable legal requirements. This shall be achieved by:',
     points: [
       'Manufacturing of safe and reliable precision engineering components',
       'Continual improvement of quality management system processes',
@@ -218,12 +218,6 @@ export const WHY_CHOOSE = [
   { title: 'Room to scale', text: '5,000+ sq ft ready now and one acre of land for 60,000 sq ft hangars.', icon: LuExpand },
   { title: 'Single-window supply', text: 'Machining, tooling, programming, inspection and special processes coordinated by one team.', icon: LuCog },
 ] as const;
-
-export const PIPELINE: PipelineProject[] = [
-  { name: 'KC-135 Project', valueLakhs: 2500, amount: 25, unit: 'crore', display: 'Rs. 25 crore' },
-  { name: 'Spirit Long-Bed Parts Project', valueLakhs: 450, amount: 4.5, unit: 'crore', decimals: 1, display: 'Rs. 4.5 crore' },
-  { name: 'Titan Engineering Project', valueLakhs: 50, amount: 50, unit: 'lakhs', display: 'Rs. 50 lakhs' },
-];
 
 export const TRUST_POINTS = [
   { label: 'AS9100D Certified', icon: LuAward },

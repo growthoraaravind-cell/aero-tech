@@ -58,7 +58,7 @@ const facility: GalleryItem[] = [
 ].map(({ k, c }) => ({
   id: k,
   category: 'Facility' as const,
-  image: img(`facility/${k}`, `${c} at Aero Platina Technologies`),
+  image: img(`facility/${k}`, `${c} at Aero Platina Technologies Private Limited`),
   caption: c,
 }));
 
