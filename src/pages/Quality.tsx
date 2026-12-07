@@ -11,6 +11,8 @@ import type { GalleryItem } from '@/types';
 import { SingleLightbox } from '@/components/gallery/Lightbox';
 import { TeamStrength } from '@/components/sections/PageSections';
 import { CtaBanner } from '@/components/sections/HomeSections';
+import { quality } from '@/data/content';
+import { ProductDetail } from '@/components/sections/ProductDetail';
 
 const crumbs = [
   { name: 'Home', path: '/' },
@@ -64,6 +66,9 @@ export default function Quality() {
         <SingleLightbox item={certificate} open={open} onClose={() => setOpen(false)} />
       </Section>
 
+      {/* ADDED: more content */}
+      <ProductDetail detail={quality.certificate} tone="white" />
+
       <Section id="policy" tone="tint" labelledBy="policy-title">
         <SectionHeading id="policy-title" eyebrow="Quality Policy" icon={LuScrollText} title="Our Commitment to Customers" align="center" />
         <Reveal>
@@ -77,6 +82,9 @@ export default function Quality() {
           </div>
         </Reveal>
       </Section>
+
+      {/* ADDED: more content */}
+      <ProductDetail detail={quality.policy} tone="tint" />
 
       <Section id="training" labelledBy="train-title">
         <SectionHeading id="train-title" eyebrow="Training and Skills" icon={LuGraduationCap} title="A Workforce Trained Hands-On" intro={t.text} align="center" />
@@ -106,6 +114,9 @@ export default function Quality() {
         </div>
         <TeamStrength />
       </Section>
+
+      {/* ADDED: more content */}
+      <ProductDetail detail={quality.training} tone="white" />
 
       <CtaBanner />
     </>

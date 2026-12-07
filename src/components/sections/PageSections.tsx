@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { LuEye, LuTarget, LuUsers } from 'react-icons/lu';
 import { CORE_VALUES, COMPANY } from '@/data/company';
 import { TEAM } from '@/data/team';
@@ -6,6 +7,7 @@ import { MACHINERY_LIST, QUALITY_EQUIPMENT, GAUGE_ROOM } from '@/data/machines';
 import { Reveal } from '@/components/ui/Reveal';
 import { ShapeImage } from '@/components/ui/ShapeImage';
 import { TiltCard } from '@/components/ui/TiltCard';
+import { inspectionItems, machines } from '@/data/content';
 
 export function MissionVision() {
   return (
@@ -115,28 +117,48 @@ export function MachineryTable() {
             </tr>
           </thead>
           <tbody>
-            {MACHINERY_LIST.map((m) => (
-              <tr key={m.name}>
-                <th scope="row">{m.name}</th>
+            {MACHINERY_LIST.map((m) => {
+              const product = machines.find((item) => item.name === m.name);
+              return (
+                <tr key={m.name}>
+                  <th scope="row">
+                    {product ? <Link to={`/products/${product.slug}`}>{m.name}</Link> : m.name}
+                  </th>
                 <td>{m.type}</td>
                 <td>{m.travel}</td>
               </tr>
-            ))}
+              );
+            })}
           </tbody>
         </table>
       </div>
       <ul className="grid grid--4 machine-grid">
-        {MACHINERY_LIST.map((m, i) => (
-          <Reveal as="li" key={m.name} delay={(i % 4) * 0.08}>
-            <figure className="machine-fig">
-              <ShapeImage image={m.image} shape="rounded" ratio="4 / 3" />
-              <figcaption>
-                <strong>{m.name}</strong>
-                <span>{m.type}</span>
-              </figcaption>
-            </figure>
-          </Reveal>
-        ))}
+        {MACHINERY_LIST.map((m, i) => {
+          const product = machines.find((item) => item.name === m.name);
+          return (
+            <Reveal as="li" key={m.name} delay={(i % 4) * 0.08}>
+              {product ? (
+                <Link to={`/products/${product.slug}`} className="cx-product-link">
+                  <figure className="machine-fig">
+                    <ShapeImage image={m.image} shape="rounded" ratio="4 / 3" />
+                    <figcaption>
+                      <strong>{m.name}</strong>
+                      <span>{m.type}</span>
+                    </figcaption>
+                  </figure>
+                </Link>
+              ) : (
+                <figure className="machine-fig">
+                  <ShapeImage image={m.image} shape="rounded" ratio="4 / 3" />
+                  <figcaption>
+                    <strong>{m.name}</strong>
+                    <span>{m.type}</span>
+                  </figcaption>
+                </figure>
+              )}
+            </Reveal>
+          );
+        })}
       </ul>
     </>
   );
@@ -146,17 +168,32 @@ export function InspectionEquipment() {
   return (
     <>
       <ul className="grid grid--3 inspect">
-        {QUALITY_EQUIPMENT.map((q, i) => (
-          <Reveal as="li" key={q.name} delay={(i % 3) * 0.1}>
-            <TiltCard className="inspect-card">
-              {q.image ? <ShapeImage image={q.image} shape="slant" ratio="16 / 10" /> : null}
-              <div className="inspect-card__body">
-                <h3>{q.name}</h3>
-                <p>{q.detail}</p>
-              </div>
-            </TiltCard>
-          </Reveal>
-        ))}
+        {QUALITY_EQUIPMENT.map((q, i) => {
+          const product = inspectionItems.find((item) => item.name === q.name || (q.name.startsWith('Omega') && item.name.startsWith('Omega')));
+          return (
+            <Reveal as="li" key={q.name} delay={(i % 3) * 0.1}>
+              {product ? (
+                <Link to={`/products/${product.slug}`} className="cx-product-link">
+                  <TiltCard className="inspect-card">
+                    {q.image ? <ShapeImage image={q.image} shape="slant" ratio="16 / 10" /> : null}
+                    <div className="inspect-card__body">
+                      <h3>{q.name}</h3>
+                      <p>{q.detail}</p>
+                    </div>
+                  </TiltCard>
+                </Link>
+              ) : (
+                <TiltCard className="inspect-card">
+                  {q.image ? <ShapeImage image={q.image} shape="slant" ratio="16 / 10" /> : null}
+                  <div className="inspect-card__body">
+                    <h3>{q.name}</h3>
+                    <p>{q.detail}</p>
+                  </div>
+                </TiltCard>
+              )}
+            </Reveal>
+          );
+        })}
       </ul>
       <div className="gauges">
         <h3>Calibrated gauge room</h3>

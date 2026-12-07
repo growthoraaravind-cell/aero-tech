@@ -10,6 +10,7 @@ import { img } from '@/data/images';
 import { CoreValuesGrid, MissionVision, TeamGrid, TeamStrength } from '@/components/sections/PageSections';
 import { OrgChart } from '@/components/sections/Diagrams';
 import { CtaBanner } from '@/components/sections/HomeSections';
+import { content } from '@/data/content';
 
 const crumbs = [
   { name: 'Home', path: '/' },
@@ -44,6 +45,24 @@ export default function About() {
             <ShapeImage image={img('facility/facility-exterior', 'Aero Platina Technologies Private Limited building at the Hi-Tech Defence and Aerospace Park, Devanahalli')} shape="slant" ratio="4 / 3" />
           </Reveal>
         </div>
+      </Section>
+
+      {/* ADDED: more content */}
+      <Section id="overview-more" tone="tint" labelledBy="overview-more-title">
+        <SectionHeading id="overview-more-title" eyebrow="Our Story" icon={LuBuilding2} title="A Company Built Around Quality and Responsibility" />
+        {content.about.story.map((paragraph) => (
+          <p key={paragraph}>{paragraph}</p>
+        ))}
+        <ul className="grid grid--3">
+          {content.about.whyBoxes.map((box) => (
+            <Reveal as="li" key={box.title}>
+              <div className="why-card">
+                <h3>{box.title}</h3>
+                <p>{box.text}</p>
+              </div>
+            </Reveal>
+          ))}
+        </ul>
       </Section>
 
       <Section id="mission-vision" tone="tint" labelledBy="mv-title">

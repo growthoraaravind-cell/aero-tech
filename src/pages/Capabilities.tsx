@@ -13,6 +13,11 @@ import { img } from '@/data/images';
 import type { ImageAsset, Shape } from '@/types';
 import { ProcessFlow } from '@/components/sections/Diagrams';
 import { CtaBanner } from '@/components/sections/HomeSections';
+import { content, article, gseItems, extraFaqs } from '@/data/content';
+import { Link } from 'react-router-dom';
+import { ProductDetail } from '@/components/sections/ProductDetail';
+import { MiniDetailGrid } from '@/components/sections/MiniDetailGrid';
+import { ArticleBlock } from '@/components/sections/ArticleBlock';
 
 const crumbs = [
   { name: 'Home', path: '/' },
@@ -78,6 +83,9 @@ export default function Capabilities() {
         </ul>
       </Feature>
 
+      {/* ADDED: more content */}
+      <ProductDetail detail={content.capabilities.precisionMachining} tone="white" />
+
       <Feature
         id="tooling"
         tone="tint"
@@ -93,6 +101,9 @@ export default function Capabilities() {
           sheet-metal tools, contour templates and drill templates built with the same precision as the parts they support.
         </p>
       </Feature>
+
+      {/* ADDED: more content */}
+      <ProductDetail detail={content.capabilities.tooling} tone="tint" />
 
       <Feature
         id="jigs-fixtures"
@@ -115,6 +126,9 @@ export default function Capabilities() {
         </ul>
       </Feature>
 
+      {/* ADDED: more content */}
+      <ProductDetail detail={content.capabilities.jigsFixtures} tone="white" />
+
       <Section id="ghe-gse" tone="tint" labelledBy="ghe-title">
         <SectionHeading
           id="ghe-title"
@@ -125,18 +139,28 @@ export default function Capabilities() {
           align="center"
         />
         <ul className="grid grid--4 ghe-grid">
-          {ghe.map((g, i) => (
-            <Reveal as="li" key={g.id} delay={(i % 4) * 0.08}>
-              <figure className="machine-fig">
-                <ShapeImage image={g.image} shape="rounded" ratio="4 / 3" />
-                <figcaption>
-                  <strong>{g.caption}</strong>
-                </figcaption>
-              </figure>
-            </Reveal>
-          ))}
+          {ghe.map((g, i) => {
+            const product = gseItems[i];
+            return (
+              <Reveal as="li" key={g.id} delay={(i % 4) * 0.08}>
+                <Link to={`/products/${product.slug}`} className="cx-product-link">
+                  <figure className="machine-fig">
+                    <ShapeImage image={g.image} shape="rounded" ratio="4 / 3" />
+                    <figcaption>
+                      <strong>{g.caption}</strong>
+                      <span>View product details</span>
+                    </figcaption>
+                  </figure>
+                </Link>
+              </Reveal>
+            );
+          })}
         </ul>
       </Section>
+
+      {/* ADDED: more content */}
+      <ProductDetail detail={content.capabilities.gheGse} tone="tint" />
+      <MiniDetailGrid id="ghe-gse-items" items={gseItems} />
 
       <Feature
         id="cnc-programming"
@@ -153,6 +177,9 @@ export default function Capabilities() {
           ))}
         </ul>
       </Feature>
+
+      {/* ADDED: more content */}
+      <ProductDetail detail={content.capabilities.cncProgramming} tone="white" />
 
       <Section id="special-processes" tone="tint" labelledBy="sp-title">
         <SectionHeading
@@ -187,6 +214,9 @@ export default function Capabilities() {
         </div>
       </Section>
 
+      {/* ADDED: more content */}
+      <ProductDetail detail={content.capabilities.specialProcesses} tone="tint" />
+
       <Section id="process-flow" labelledBy="flow-title-sec">
         <SectionHeading
           id="flow-title-sec"
@@ -198,6 +228,17 @@ export default function Capabilities() {
         />
         <ProcessFlow />
       </Section>
+
+      {/* ADDED: more content */}
+      <ProductDetail detail={content.capabilities.processFlow} tone="white" />
+      <ArticleBlock
+        id="precision-article-more"
+        eyebrow={article.eyebrow}
+        title={article.title}
+        intro={article.intro}
+        items={article.items}
+        faqItems={extraFaqs}
+      />
 
       <CtaBanner />
     </>

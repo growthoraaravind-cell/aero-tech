@@ -15,6 +15,7 @@ const GalleryCustomers = lazy(() => import('@/pages/GalleryCustomers'));
 const Contact = lazy(() => import('@/pages/Contact'));
 const Legal = lazy(() => import('@/pages/Legal'));
 const NotFound = lazy(() => import('@/pages/NotFound'));
+const Product = lazy(() => import('@/pages/Product'));
 
 export default function App() {
   return (
@@ -30,6 +31,7 @@ export default function App() {
                   <Route path="capabilities" element={<Capabilities />} />
                   <Route path="infrastructure" element={<Infrastructure />} />
                   <Route path="quality" element={<Quality />} />
+                  <Route path="products/:slug" element={<Product />} />
                   <Route path="gallery" element={<GalleryCustomers />} />
                   <Route path="contact" element={<Contact />} />
                   <Route path="privacy" element={<Legal kind="privacy" />} />

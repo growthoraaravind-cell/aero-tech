@@ -25,6 +25,7 @@ import {
 import { CUSTOMERS } from '@/data/customers';
 import { GALLERY_PREVIEW } from '@/data/gallery';
 import { FAQS } from '@/data/chatbot';
+import { content } from '@/data/content';
 import { img } from '@/data/images';
 import { useEnquiry } from '@/app/EnquiryContext';
 import { Button } from '@/components/ui/Button';
@@ -71,6 +72,8 @@ export function AboutPreview() {
           <Reveal>
             <p>{COMPANY.intro}</p>
             <p>{COMPANY.intro2}</p>
+            {/* ADDED: more content */}
+            <p>{content.home.aboutExtra}</p>
             <ul className="ticks">
               <li>Batch and mass production of high-precision components and assemblies</li>
               <li>In-house tooling, jigs, fixtures, GHE and GSE</li>
