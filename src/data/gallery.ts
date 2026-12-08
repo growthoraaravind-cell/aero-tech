@@ -1,7 +1,7 @@
 import type { GalleryCategory, GalleryItem } from '@/types';
 import { img } from './images';
 
-export const GALLERY_CATEGORIES: GalleryCategory[] = ['Components', 'Tooling', 'GHE & GSE', 'Facility'];
+export const GALLERY_CATEGORIES: GalleryCategory[] = ['Components', 'Tooling', 'Facility'];
 
 const components: GalleryItem[] = [
   ...Array.from({ length: 31 }, (_, i) => i + 45),
@@ -27,22 +27,6 @@ const tooling: GalleryItem[] = [
   caption: c,
 }));
 
-const ghe: GalleryItem[] = [
-  { n: 83, c: 'ALH blade dolly' },
-  { n: 84, c: 'Assembly jig platform' },
-  { n: 85, c: 'ALH ground locks' },
-  { n: 86, c: 'Jaguar wing air transport jig' },
-  { n: 87, c: 'Ladder' },
-  { n: 88, c: 'Hawk assembly platform' },
-  { n: 89, c: 'Engine mounting stand' },
-  { n: 90, c: 'Ladder, hangar access' },
-].map(({ n, c }) => ({
-  id: `ghe-${n}`,
-  category: 'GHE & GSE' as const,
-  image: img(`ghe/ghe-${n}`, `${c}, ground support equipment by APT`),
-  caption: c,
-}));
-
 const facility: GalleryItem[] = [
   { k: 'facility-exterior', c: 'APT building at Hi-Tech Defence & Aerospace Park' },
   { k: 'facility-hangar-floor', c: 'Industrial-standard hangar floor' },
@@ -62,11 +46,10 @@ const facility: GalleryItem[] = [
   caption: c,
 }));
 
-export const GALLERY: GalleryItem[] = [...components, ...tooling, ...ghe, ...facility];
+export const GALLERY: GalleryItem[] = [...components, ...tooling, ...facility];
 
 /** A short, well-proportioned selection for the Home slider. */
 export const GALLERY_PREVIEW: GalleryItem[] = [
-  ...ghe.slice(0, 4),
   ...tooling.slice(0, 2),
   ...components.filter((c) => ['component-48', 'component-50', 'component-62', 'component-69', 'component-72'].includes(c.id)),
 ];

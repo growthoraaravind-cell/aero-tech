@@ -19,7 +19,6 @@ import {
 import {
   GiGearHammer,
   GiRobotGrab,
-  GiAirplaneDeparture,
   GiMetalBar,
   GiCctvCamera,
   GiToolbox,
@@ -38,7 +37,7 @@ export const COMPANY = {
   intro:
     'Aero Platina Technologies Private Limited (APT) is an AS9100D-certified MSME established in 2018 at the Hi-Tech Defence & Aerospace Park in Devanahalli, Bengaluru. We manufacture precision-machined components and assemblies for aerospace, defence, space and other industrial applications.',
   intro2:
-    'Our work spans batch and mass production, CNC machining including 5-axis milling, mechanical assemblies, sub-systems and sub-assemblies. We also design and manufacture tooling, jigs and fixtures, and ground handling and support equipment, with CNC programming and inspection capabilities supporting delivery.',
+    'Our work spans batch and mass production, CNC machining including 5-axis milling, mechanical assemblies, sub-systems and sub-assemblies. We also design and manufacture tooling, jigs and fixtures, with CNC programming and inspection capabilities supporting delivery.',
   mission:
     'To develop and produce high-quality, reliable and innovative manufacturing processes and systems, supporting the needs of the aerospace, defence and space sectors, and ensuring safety and reliability, innovative technology and sustainability through precision engineering.',
   vision:
@@ -134,16 +133,6 @@ export const CAPABILITIES: Capability[] = [
     icon: GiToolbox,
     image: img('tooling/tooling-77', 'Machining fixture plate with clamps'),
     to: '/capabilities#jigs-fixtures',
-  },
-  {
-    id: 'ghe-gse',
-    title: 'GHE and GSE',
-    summary:
-      'Ground handling and ground support equipment for aircraft programmes, designed and built to aerospace discipline.',
-    bullets: ['ALH blade dolly and ground locks', 'Jaguar wing air transport jig', 'Hawk assembly platform, ladders, engine stand'],
-    icon: GiAirplaneDeparture,
-    image: img('ghe/ghe-86', 'Yellow wing air transport jig on wheels'),
-    to: '/capabilities#ghe-gse',
   },
   {
     id: 'cnc-programming',

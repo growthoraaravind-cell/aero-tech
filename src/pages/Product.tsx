@@ -6,11 +6,11 @@ import { Reveal } from '@/components/ui/Reveal';
 import { Section, SectionHeading } from '@/components/ui/Section';
 import { ShapeImage } from '@/components/ui/ShapeImage';
 import { useEnquiry } from '@/app/EnquiryContext';
-import { gseItems, inspectionItems, machines } from '@/data/content';
+import { inspectionItems, machines } from '@/data/content';
 import { Seo } from '@/components/ui/Seo';
 import NotFound from '@/pages/NotFound';
 
-const products = [...machines, ...gseItems, ...inspectionItems];
+const products = [...machines, ...inspectionItems];
 
 export default function Product() {
   const { slug } = useParams();
@@ -21,9 +21,7 @@ export default function Product() {
 
   const parentPath = product.category === 'CNC machinery'
     ? '/infrastructure#machinery'
-    : product.category === 'GHE / GSE'
-      ? '/capabilities#ghe-gse'
-      : '/infrastructure#inspection';
+    : '/infrastructure#inspection';
   const crumbs = [
     { name: 'Home', path: '/' },
     { name: product.category, path: parentPath },

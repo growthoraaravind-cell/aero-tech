@@ -39,7 +39,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     poster: { src: '/videos/hero-1.png', alt: 'Aero Platina Technologies Private Limited CNC machining capabilities', width: 1280, height: 720 },
     mp4: '/videos/hero-3o.mp4',
     eyebrow: 'Tooling, jigs and fixtures',
-    headline: 'Jigs, Fixtures, GHE and GSE Built In-House',
-    text: 'Machining fixtures, assembly jigs, ground handling and ground support equipment for aerospace programmes.',
+    headline: 'Jigs and Fixtures Built In-House',
+    text: 'Machining fixtures and assembly jigs for aerospace programmes.',
   },
 ];

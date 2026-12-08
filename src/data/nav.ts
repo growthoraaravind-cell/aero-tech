@@ -20,7 +20,6 @@ export const NAV: NavItem[] = [
       { label: 'Precision Machining', to: '/capabilities#precision-machining' },
       { label: 'Tooling', to: '/capabilities#tooling' },
       { label: 'Jigs and Fixtures', to: '/capabilities#jigs-fixtures' },
-      { label: 'GHE and GSE', to: '/capabilities#ghe-gse' },
       { label: 'CNC Programming', to: '/capabilities#cnc-programming' },
       { label: 'Special Processes', to: '/capabilities#special-processes' },
       { label: 'Process Flow', to: '/capabilities#process-flow' },
@@ -51,7 +50,6 @@ export const NAV: NavItem[] = [
     children: [
       { label: 'Components Gallery', to: '/gallery?cat=Components#gallery' },
       { label: 'Tooling Gallery', to: '/gallery?cat=Tooling#gallery' },
-      { label: 'GHE and GSE Gallery', to: '/gallery?cat=GHE%20%26%20GSE#gallery' },
       { label: 'Major Customers', to: '/gallery#customers' },
     ],
   },

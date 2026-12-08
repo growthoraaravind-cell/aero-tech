@@ -40,7 +40,6 @@ export function Footer() {
           <ul>
             <li><Link to="/capabilities#precision-machining">Precision Machining</Link></li>
             <li><Link to="/capabilities#jigs-fixtures">Jigs and Fixtures</Link></li>
-            <li><Link to="/capabilities#ghe-gse">GHE and GSE</Link></li>
             <li><Link to="/capabilities#cnc-programming">CNC Programming</Link></li>
             <li><Link to="/capabilities#special-processes">Special Processes</Link></li>
             <li><Link to="/infrastructure#machines-360">360° Machine Gallery</Link></li>

@@ -58,9 +58,9 @@ export const INTENTS: Intent[] = [
     id: 'services',
     keywords: ['services', 'service', 'capabilities', 'capability', 'what do you do', 'what does apt do', 'offer', 'manufacture', 'products', 'precision', 'sub assembly', 'assemblies'],
     answer:
-      'APT offers: (1) batch and mass production of high-precision components, assemblies and sub-systems; (2) design and manufacture of tools, jigs and fixtures; (3) GHE and GSE; (4) CNC programming with SolidCAM in SOLIDWORKS; (5) special processes through qualified local suppliers.',
+      'APT offers: (1) batch and mass production of high-precision components, assemblies and sub-systems; (2) design and manufacture of tools, jigs and fixtures; (3) CNC programming with SolidCAM in SOLIDWORKS; (4) special processes through qualified local suppliers.',
     actions: [{ kind: 'link', label: 'See capabilities', to: '/capabilities' }],
-    chips: ['Tooling and GSE', 'CNC programming', 'Special processes'],
+    chips: ['Tooling', 'CNC programming', 'Special processes'],
   },
   {
     id: 'machinery',
@@ -88,13 +88,10 @@ export const INTENTS: Intent[] = [
   },
   {
     id: 'tooling',
-    keywords: ['tooling', 'tool', 'jig', 'jigs', 'fixture', 'fixtures', 'ghe', 'gse', 'ground support', 'ground handling', 'alh', 'jaguar', 'hawk', 'dolly', 'template'],
+    keywords: ['tooling', 'tool', 'jig', 'jigs', 'fixture', 'fixtures', 'template'],
     answer:
-      'We design and manufacture machining fixtures, sheet-metal tools, contour and drill templates, modular jigs and main assembly jigs. GHE and GSE include the ALH blade dolly, assembly jig platform, ALH ground locks, Jaguar wing air transport jig, ladders, Hawk assembly platform and engine mounting stand.',
-    actions: [
-      { kind: 'link', label: 'Jigs and fixtures', to: '/capabilities#jigs-fixtures' },
-      { kind: 'link', label: 'GHE and GSE gallery', to: '/gallery?cat=GHE%20%26%20GSE#gallery' },
-    ],
+      'We design and manufacture machining fixtures, sheet-metal tools, contour and drill templates, modular jigs and main assembly jigs.',
+    actions: [{ kind: 'link', label: 'Jigs and fixtures', to: '/capabilities#jigs-fixtures' }],
   },
   {
     id: 'cnc-programming',
@@ -199,11 +196,6 @@ export const FAQS: FaqItem[] = [
     question: 'What CNC machining capabilities does APT have?',
     answer:
       'APT operates ten CNC machines including 5-axis Haas UMC 750 SS and Haas VF-5XT/40, 4-axis Haas, Hyundai WIA and Phillips VMCs, and a DX 200 CNC lathe, with Carl Zeiss CMM inspection.',
-  },
-  {
-    question: 'Does APT make jigs, fixtures and ground support equipment?',
-    answer:
-      'Yes. APT designs and manufactures machining fixtures, assembly jigs, and GHE and GSE such as the ALH blade dolly, Jaguar wing air transport jig and Hawk assembly platform.',
   },
   {
     question: 'Which special processes can APT arrange?',

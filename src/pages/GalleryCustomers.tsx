@@ -19,12 +19,12 @@ export default function GalleryCustomers() {
       <Seo {...PAGE_SEO.gallery} crumbs={crumbs} />
       <PageHero
         title="Gallery and Customers"
-        intro="Components, tooling and ground support equipment from our shop floor, and the organisations that trust us."
+        intro="Components and tooling from our shop floor, and the organisations that trust us."
         crumbs={crumbs}
       />
 
       <Section id="gallery" labelledBy="gallery-title">
-        <SectionHeading id="gallery-title" eyebrow="Gallery" icon={LuImages} title="Components, Tooling, GHE and GSE" intro="Filter by category and select any image to enlarge." align="center" />
+        <SectionHeading id="gallery-title" eyebrow="Gallery" icon={LuImages} title="Components and Tooling" intro="Filter by category and select any image to enlarge." align="center" />
         <GalleryGrid />
       </Section>
 

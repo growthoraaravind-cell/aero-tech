@@ -10,7 +10,7 @@ import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { Button } from '@/components/ui/Button';
 import { SplitText } from '@/components/ui/SplitText';
 
-const KEYWORDS = ['Precision Components', 'Jigs and Fixtures', 'GHE and GSE', '5-Axis Machining'];
+const KEYWORDS = ['Precision Components', 'Jigs and Fixtures', '5-Axis Machining'];
 
 function Typewriter() {
   const reduced = useReducedMotion();

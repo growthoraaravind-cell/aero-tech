@@ -76,7 +76,7 @@ export function AboutPreview() {
             <p>{content.home.aboutExtra}</p>
             <ul className="ticks">
               <li>Batch and mass production of high-precision components and assemblies</li>
-              <li>In-house tooling, jigs, fixtures, GHE and GSE</li>
+              <li>In-house tooling, jigs and fixtures</li>
               <li>CAD/CAM programming and CMM-backed inspection</li>
             </ul>
             <Button to="/about" icon={<LuArrowRight />}>
@@ -191,7 +191,7 @@ export function GalleryPreview() {
         id="gal-prev-title"
         eyebrow="Our Work"
         icon={LuImages}
-        title="Components, Tooling and Ground Support Equipment"
+        title="Components, Tooling and Precision Manufacturing"
         intro="A selection from the shop floor. Swipe or use the arrows to browse."
         align="center"
       />

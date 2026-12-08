@@ -39,7 +39,7 @@ export const content = {
   about: {
     story: [
       'Aero Platina Technologies Private Limited, known as APT, is an AS9100D certified MSME established in 2018. The company is located at Plot No 131 and 132, Hi-Tech Defence and Aerospace Park, Jala Hobli, Bengaluru 562129, Karnataka, close to Devanahalli. In a short time APT has earned a reputation for quality and on-time delivery in the aerospace and defence sectors.',
-      "APT's work covers five connected areas: batch and mass production of high-precision components, mechanical assemblies, sub-systems and sub-assemblies; design and manufacture of tools, jigs and fixtures; ground handling equipment (GHE) and ground support equipment (GSE); CNC programming with SolidCAM integrated in SOLIDWORKS; and special processes carried out through qualified local suppliers in and around Bengaluru. Keeping these areas under one roof shortens lead times and keeps responsibility clear.",
+      "APT's work covers four connected areas: batch and mass production of high-precision components, mechanical assemblies, sub-systems and sub-assemblies; design and manufacture of tools, jigs and fixtures; CNC programming with SolidCAM integrated in SOLIDWORKS; and special processes carried out through qualified local suppliers in and around Bengaluru. Keeping these areas under one roof shortens lead times and keeps responsibility clear.",
       'Quality at APT is built into the way the plant runs. Our processes and systems are designed to achieve quality, repeatability, reliability and dependable delivery of parts and products, supported by an AS9100D quality management system, well-organised material storage with high traceability standards, and a calibrated inspection room that includes a Carl Zeiss 3D coordinate measuring machine. Every machine is backed up by UPS so that cutting is not interrupted by power events.',
       'Our strength is our people and our room to grow. The execution team has more than 40 experienced professionals, and machine operators hold at least an ITI qualification with a minimum of two years of practical experience. APT operates from a 13,450 sq ft industrial-standard hangar with more than 5,000 sq ft of additional floor area ready for immediate use, and one more acre of land is available for future hangars of up to 60,000 sq ft. Our direct customers include Aequs, ISRO, HAL, Wipro, Hubs (a Protolabs company), Ace Inotec, Dynamatic Technologies, Tata Sikorsky, Orluck, Mahindra Aerospace, Spacenex, UniMech, Heico, Universal Alloy Corporation and Zetwerk.',
     ],
@@ -70,7 +70,7 @@ export const content = {
         { title: 'Inspect', text: 'Features are checked in process, then fully inspected, with CMM measurement where required.' },
         { title: 'Finish and dispatch', text: 'Special processes are arranged where needed, then parts are packed and dispatched.' },
       ],
-      applications: ['Aircraft structural brackets', 'Housings and enclosures', 'Mechanical assemblies', 'Sub-systems for defence programmes', 'Helicopter and aircraft ground equipment parts', 'Space and engineering components'],
+      applications: ['Aircraft structural brackets', 'Housings and enclosures', 'Mechanical assemblies', 'Sub-systems for defence programmes', 'Space and engineering components'],
       glance: [
         { label: 'Machines', value: '10 CNC machines' },
         { label: 'Axes', value: '3-axis, 4-axis and 5-axis' },
@@ -125,29 +125,6 @@ export const content = {
         { label: 'Design tool', value: 'SOLIDWORKS' },
         { label: 'Inspection', value: 'Carl Zeiss 3D CMM available' },
         { label: 'Delivery', value: 'Built and verified in-house' },
-      ],
-    },
-    gheGse: {
-      id: 'ghe-gse-more',
-      eyebrow: 'GHE and GSE',
-      title: 'Ground Handling and Ground Support Equipment',
-      overview: [
-        'Ground handling equipment (GHE) and ground support equipment (GSE) keep aircraft safe and serviceable on the ground, during assembly, maintenance and transport. APT designs and manufactures a range of such equipment for aerospace programmes.',
-        'The equipment we have built includes the ALH blade dolly, assembly jig platform, ALH ground locks, Jaguar wing air transport jig, ladders, Hawk assembly platform and engine mounting stand. Each item is made to give safe access, secure support and careful handling of valuable aircraft parts.',
-        'Because APT also machines precision parts, GHE and GSE built here benefit from the same discipline in welding preparation, machining, fit-up and inspection.',
-      ],
-      offer: ['ALH blade dolly', 'Assembly jig platform', 'ALH ground locks', 'Jaguar wing air transport jig', 'Ladders for aircraft access', 'Hawk assembly platform', 'Engine mounting stand'],
-      steps: [
-        { title: 'Specify', text: 'Load, access, handling and safety needs are defined with the customer.' },
-        { title: 'Design', text: 'A 3D model and drawings are prepared for approval.' },
-        { title: 'Fabricate and machine', text: 'Structures are fabricated and critical interfaces machined for accurate fit.' },
-        { title: 'Inspect and deliver', text: 'The equipment is checked against the drawing before dispatch.' },
-      ],
-      applications: ['Helicopter programmes', 'Fighter and trainer aircraft support', 'Wing and module transport', 'Assembly line access', 'Engine installation and removal'],
-      glance: [
-        { label: 'Examples', value: '8 equipment types shown in gallery' },
-        { label: 'Programmes', value: 'ALH, Jaguar, Hawk' },
-        { label: 'Made', value: 'Designed and built by APT' },
       ],
     },
     cncProgramming: {
@@ -301,17 +278,6 @@ export const machines: MiniItem[] = [
   { slug: 'hyundai-wia-kf4600-ii', category: 'CNC machinery', name: 'Hyundai WIA KF4600 II', tag: '4-axis VMC, 900 x 460 x 560 mm', text: 'A rigid 4-axis machining centre with a rotary table, used for repeatable batch production of parts requiring multi-face machining.', image: img('machines/machine-hyundai-kf4600', 'Hyundai WIA KF4600 II 4-axis VMC') },
   { slug: 'phillips-pvm-1165', category: 'CNC machinery', name: 'Phillips PVM 1165', tag: 'VMC with 4th axis, 1100 x 650 x 600 mm', text: 'A mid-size machining centre with a 4th axis, balancing travel and rigidity for a wide range of components.', image: img('machines/machine-phillips-pvm1165', 'Phillips PVM 1165 vertical machining centre') },
   { slug: 'dx-200', category: 'CNC machinery', name: 'DX 200', tag: 'CNC lathe, max cutting dia 350 mm, length 310 mm', text: 'A CNC turning centre for shafts, bushes, pins and other round components, with programs proven in simulation before cutting.', image: img('machines/machine-dx200-lathe', 'DX 200 CNC lathe') },
-];
-
-export const gseItems: MiniItem[] = [
-  { slug: 'alh-blade-dolly', category: 'GHE / GSE', name: 'ALH blade dolly', tag: 'GHE / GSE', text: 'A wheeled support used to hold and move helicopter rotor blades safely during handling and storage, designed to protect the blade and the people handling it.', image: img('ghe/ghe-83', 'ALH blade dolly, ground support equipment by APT') },
-  { slug: 'assembly-jig-platform', category: 'GHE / GSE', name: 'Assembly jig platform', tag: 'GHE / GSE', text: 'A working platform and jig used during sub-assembly, giving workers safe access while holding the structure accurately.', image: img('ghe/ghe-84', 'Assembly jig platform, ground support equipment by APT') },
-  { slug: 'alh-ground-locks', category: 'GHE / GSE', name: 'ALH ground locks', tag: 'GHE / GSE', text: 'Locking devices used to secure parts of the helicopter on the ground when it is not in operation.', image: img('ghe/ghe-85', 'ALH ground locks, ground support equipment by APT') },
-  { slug: 'jaguar-wing-air-transport-jig', category: 'GHE / GSE', name: 'Jaguar wing air transport jig', tag: 'GHE / GSE', text: 'A jig that supports a wing during transport by air or road, designed to hold it securely and avoid damage.', image: img('ghe/ghe-86', 'Jaguar wing air transport jig, ground support equipment by APT') },
-  { slug: 'aircraft-access-ladder', category: 'GHE / GSE', name: 'Ladder', tag: 'GHE / GSE', text: 'Aircraft-access ladders built for stable, safe access to the work area.', image: img('ghe/ghe-87', 'Aircraft access ladder, ground support equipment by APT') },
-  { slug: 'hawk-assembly-platform', category: 'GHE / GSE', name: 'Hawk assembly platform', tag: 'GHE / GSE', text: 'A platform that gives stable access around the aircraft structure during assembly.', image: img('ghe/ghe-88', 'Hawk assembly platform, ground support equipment by APT') },
-  { slug: 'engine-mounting-stand', category: 'GHE / GSE', name: 'Engine mounting stand', tag: 'GHE / GSE', text: 'A stand used to hold an engine securely during installation, removal and maintenance.', image: img('ghe/ghe-89', 'Engine mounting stand, ground support equipment by APT') },
-  { slug: 'hangar-access-ladder', category: 'GHE / GSE', name: 'Ladder (hangar access)', tag: 'GHE / GSE', text: 'Access ladder for working at height around aircraft and equipment.', image: img('ghe/ghe-90', 'Hangar access ladder, ground support equipment by APT') },
 ];
 
 export const inspectionItems: MiniItem[] = [

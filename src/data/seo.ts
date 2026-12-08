@@ -13,7 +13,6 @@ export const KEYWORDS = [
   '5 axis CNC machining India',
   'jigs and fixtures manufacturers Bangalore',
   'aerospace tooling manufacturer',
-  'GSE and GHE equipment manufacturer India',
   'aerospace sub-assembly manufacturer',
   'Hi-Tech Defence and Aerospace Park Devanahalli',
   'HAL vendor Bangalore',
@@ -29,7 +28,7 @@ export const PAGE_SEO = {
   home: {
     title: 'Aero Platina Technologies Private Limited | Aerospace Machining Bangalore',
     description:
-      'AS9100D certified aerospace and defence precision machining, jigs, fixtures and GSE manufacturer at Devanahalli, Bengaluru.',
+      'AS9100D certified aerospace and defence precision machining, jigs and fixtures manufacturer at Devanahalli, Bengaluru.',
     path: '/',
   },
   about: {
@@ -39,9 +38,9 @@ export const PAGE_SEO = {
     path: '/about',
   },
   capabilities: {
-    title: 'Capabilities | CNC Machining, Jigs, GHE and GSE',
+    title: 'Capabilities | CNC Machining, Jigs and Fixtures',
     description:
-      'Precision machining, tooling, jigs and fixtures, GHE and GSE, SolidCAM programming and special processes for aerospace in Bengaluru.',
+      'Precision machining, tooling, jigs and fixtures, SolidCAM programming and special processes for aerospace in Bengaluru.',
     path: '/capabilities',
   },
   infrastructure: {
@@ -57,9 +56,9 @@ export const PAGE_SEO = {
     path: '/quality',
   },
   gallery: {
-    title: 'Gallery and Customers | Aerospace Components, GSE',
+    title: 'Gallery and Customers | Aerospace Components',
     description:
-      'Components, tooling, GHE and GSE photos, plus major customers including HAL and ISRO.',
+      'Components and tooling photos, plus major customers including HAL and ISRO.',
     path: '/gallery',
   },
   contact: {
@@ -98,7 +97,7 @@ export const ORG_JSON_LD = {
   telephone: CONTACT.phoneTel,
   email: CONTACT.email,
   description:
-    'AS9100D certified MSME manufacturing precision machined components, assemblies, tooling, jigs, fixtures and ground support equipment for aerospace and defence.',
+    'AS9100D certified MSME manufacturing precision machined components, assemblies, tooling and fixtures for aerospace and defence.',
   address: {
     '@type': 'PostalAddress',
     streetAddress: CONTACT.address.street,
