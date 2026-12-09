@@ -1,4 +1,4 @@
-import { LuBuilding2, LuCompass, LuGem, LuNetwork, LuUsers } from 'react-icons/lu';
+import { LuBuilding2, LuCompass, LuGem, LuUsers } from 'react-icons/lu';
 import { Seo } from '@/components/ui/Seo';
 import { PageHero } from '@/components/ui/PageHero';
 import { Section, SectionHeading } from '@/components/ui/Section';
@@ -8,7 +8,6 @@ import { PAGE_SEO } from '@/data/seo';
 import { COMPANY } from '@/data/company';
 import { img } from '@/data/images';
 import { CoreValuesGrid, MissionVision, TeamGrid, TeamStrength } from '@/components/sections/PageSections';
-import { OrgChart } from '@/components/sections/Diagrams';
 import { CtaBanner } from '@/components/sections/HomeSections';
 import { content } from '@/data/content';
 
@@ -79,11 +78,6 @@ export default function About() {
         <SectionHeading id="lead-title" eyebrow="Leadership Team" icon={LuUsers} title="Experience from Indian Aerospace and Industry" align="center" />
         <TeamGrid />
         <TeamStrength />
-      </Section>
-
-      <Section id="organisation" labelledBy="org-title-sec">
-        <SectionHeading id="org-title-sec" eyebrow="Organisation Structure" icon={LuNetwork} title="How APT Is Organised" intro="Clear lines of responsibility from leadership to the shop floor." align="center" />
-        <OrgChart />
       </Section>
 
       <CtaBanner />

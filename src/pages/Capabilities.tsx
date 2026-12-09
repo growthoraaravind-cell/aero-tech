@@ -180,7 +180,7 @@ export default function Capabilities() {
       {/* ADDED: more content */}
       <ProductDetail detail={content.capabilities.specialProcesses} tone="tint" />
 
-      <Section id="process-flow" labelledBy="flow-title-sec">
+      {/* <Section id="process-flow" labelledBy="flow-title-sec">
         <SectionHeading
           id="flow-title-sec"
           eyebrow="Process Flow"
@@ -190,7 +190,7 @@ export default function Capabilities() {
           align="center"
         />
         <ProcessFlow />
-      </Section>
+      </Section> */}
 
       {/* ADDED: more content */}
       <ProductDetail detail={content.capabilities.processFlow} tone="white" />

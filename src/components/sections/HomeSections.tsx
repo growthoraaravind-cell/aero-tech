@@ -114,7 +114,7 @@ export function CapabilityCards() {
         intro="From a single fixture to batch production of flight-critical parts, under one AS9100D quality system."
         align="center"
       />
-      <ul className="grid grid--3 cards">
+      <ul className="grid grid--3 cards cards--capabilities">
         {CAPABILITIES.map((c, i) => (
           <Reveal as="li" key={c.id} delay={(i % 3) * 0.1} className="cards__cell">
             <TiltCard className="cap-card">

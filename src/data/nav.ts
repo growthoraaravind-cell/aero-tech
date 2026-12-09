@@ -10,7 +10,6 @@ export const NAV: NavItem[] = [
       { label: 'Mission and Vision', to: '/about#mission-vision' },
       { label: 'Core Values', to: '/about#values' },
       { label: 'Leadership Team', to: '/about#leadership' },
-      { label: 'Organisation Structure', to: '/about#organisation' },
     ],
   },
   {
@@ -45,12 +44,12 @@ export const NAV: NavItem[] = [
     ],
   },
   {
-    label: 'Gallery and Customers',
+    label: 'Industries',
     to: '/gallery',
     children: [
-      { label: 'Components Gallery', to: '/gallery?cat=Components#gallery' },
-      { label: 'Tooling Gallery', to: '/gallery?cat=Tooling#gallery' },
-      { label: 'Major Customers', to: '/gallery#customers' },
+      { label: 'Components Industries', to: '/gallery?cat=Components#gallery' },
+      { label: 'Tooling Industries', to: '/gallery?cat=Tooling#gallery' },
+      { label: 'Major Industries', to: '/gallery#customers' },
     ],
   },
   { label: 'Contact', to: '/contact' },

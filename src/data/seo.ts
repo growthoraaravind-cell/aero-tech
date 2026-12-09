@@ -56,7 +56,7 @@ export const PAGE_SEO = {
     path: '/quality',
   },
   gallery: {
-    title: 'Gallery and Customers | Aerospace Components',
+    title: 'Industries | Aerospace Components',
     description:
       'Components and tooling photos, plus major customers including HAL and ISRO.',
     path: '/gallery',

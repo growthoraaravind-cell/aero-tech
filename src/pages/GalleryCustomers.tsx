@@ -10,7 +10,7 @@ import { CtaBanner } from '@/components/sections/HomeSections';
 
 const crumbs = [
   { name: 'Home', path: '/' },
-  { name: 'Gallery and Customers', path: '/gallery' },
+  { name: 'Industries', path: '/gallery' },
 ];
 
 export default function GalleryCustomers() {
@@ -18,7 +18,7 @@ export default function GalleryCustomers() {
     <>
       <Seo {...PAGE_SEO.gallery} crumbs={crumbs} />
       <PageHero
-        title="Gallery and Customers"
+        title="Industries"
         intro="Components and tooling from our shop floor, and the organisations that trust us."
         crumbs={crumbs}
       />
