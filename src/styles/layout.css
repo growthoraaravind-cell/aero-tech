@@ -310,6 +310,29 @@
   color: #c9d8ec;
   overflow: hidden;
 }
+.footer__art {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.footer__art picture {
+  display: block;
+  width: 100%;
+}
+.footer__art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+.footer__art::after {
+  position: absolute;
+  inset: 0;
+  content: '';
+  background: linear-gradient(90deg, rgba(6, 31, 64, 0.06), rgba(6, 31, 64, 0.2) 55%, rgba(6, 31, 64, 0.34));
+}
 .footer .bgart__gear {
   opacity: 0.05;
   filter: brightness(2);

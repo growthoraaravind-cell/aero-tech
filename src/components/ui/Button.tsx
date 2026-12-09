@@ -1,6 +1,7 @@
 import { useRef } from 'react';
 import type { MouseEvent, ReactNode } from 'react';
 import { Link } from 'react-router-dom';
+import { LuPlane } from 'react-icons/lu';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
 
 type Variant = 'primary' | 'secondary' | 'ghost';
@@ -50,6 +51,11 @@ export function Button(props: ButtonProps) {
       {icon ? (
         <span className="btn__icon" aria-hidden="true">
           {icon}
+        </span>
+      ) : null}
+      {!reduced ? (
+        <span className="btn__flight" aria-hidden="true">
+          <LuPlane />
         </span>
       ) : null}
     </>

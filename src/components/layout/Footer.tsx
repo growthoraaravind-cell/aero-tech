@@ -9,6 +9,19 @@ export function Footer() {
   const year = new Date().getFullYear();
   return (
     <footer className="footer">
+      <div className="footer__art" aria-hidden="true">
+        <picture>
+          <source media="(max-width: 767px)" srcSet="/images/hero/aerospace_footerMobile.webp" width={900} height={1400} />
+          <img
+            src="/images/hero/aerospace_footer.webp"
+            alt=""
+            width={1920}
+            height={720}
+            loading="lazy"
+            decoding="async"
+          />
+        </picture>
+      </div>
       <BackgroundArt variant="gear" />
       <div className="container footer__grid">
         <div className="footer__brand">
