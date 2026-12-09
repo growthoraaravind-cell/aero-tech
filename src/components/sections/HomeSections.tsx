@@ -1,6 +1,6 @@
-import { Swiper, SwiperSlide } from 'swiper/react';
-import { A11y, Autoplay, EffectCoverflow, Keyboard, Navigation, Pagination } from 'swiper/modules';
+import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
+import { motion, useInView } from 'framer-motion';
 import {
   LuArrowRight,
   LuBadgeCheck,
@@ -12,8 +12,6 @@ import {
   LuRotate3D,
   LuSend,
   LuCircleHelp,
-  LuChevronLeft,
-  LuChevronRight,
 } from 'react-icons/lu';
 import {
   CAPABILITIES,
@@ -185,6 +183,29 @@ export function MachineTeaser() {
 
 export function GalleryPreview() {
   const reduced = useReducedMotion();
+  const gridRef = useRef<HTMLUListElement>(null);
+  const gridInView = useInView(gridRef, { amount: 0.15 });
+  const [showDetails, setShowDetails] = useState(false);
+
+  useEffect(() => {
+    if (!gridInView || reduced) {
+      setShowDetails(false);
+      return;
+    }
+
+    let cycleTimer: number | undefined;
+    const showTimer = window.setTimeout(() => {
+      setShowDetails(true);
+      cycleTimer = window.setInterval(() => {
+        setShowDetails((current) => !current);
+      }, 1500);
+    }, 400);
+    return () => {
+      window.clearTimeout(showTimer);
+      if (cycleTimer !== undefined) window.clearInterval(cycleTimer);
+    };
+  }, [gridInView, reduced]);
+
   return (
     <Section tone="tint" labelledBy="gal-prev-title" className="gal-prev">
       <SectionHeading
@@ -192,45 +213,53 @@ export function GalleryPreview() {
         eyebrow="Our Work"
         icon={LuImages}
         title="Components, Tooling and Precision Manufacturing"
-        intro="A selection from the shop floor. Swipe or use the arrows to browse."
+        intro="Selected precision components and tooling from our shop floor."
         align="center"
       />
-      <div className="gal-prev__slider" data-cursor="drag">
-        <Swiper
-          modules={[EffectCoverflow, Autoplay, Pagination, Navigation, Keyboard, A11y]}
-          effect="coverflow"
-          coverflowEffect={{ rotate: 18, stretch: 0, depth: 120, modifier: 1, slideShadows: false }}
-          centeredSlides
-          loop
-          grabCursor
-          slidesPerView={1.25}
-          spaceBetween={16}
-          breakpoints={{ 640: { slidesPerView: 2.2 }, 1024: { slidesPerView: 3.2 } }}
-          autoplay={reduced ? false : { delay: 3500, disableOnInteraction: false, pauseOnMouseEnter: true }}
-          pagination={{ clickable: true }}
-          navigation={{ prevEl: '.gal-prev__prev', nextEl: '.gal-prev__next' }}
-          keyboard={{ enabled: true }}
-          a11y={{ enabled: true }}
-        >
-          {GALLERY_PREVIEW.map((g) => (
-            <SwiperSlide key={g.id}>
-              <figure className="gal-card">
-                <ShapeImage image={g.image} shape="rounded" ratio="4 / 3" />
+      <ul className="gal-prev__grid" ref={gridRef}>
+        {GALLERY_PREVIEW.map((g, i) => {
+          const topRow = i < 4;
+          const delay = topRow ? i * 0.06 : (7 - i) * 0.06;
+          return (
+            <li className="gal-prev__item" key={g.id}>
+              <motion.figure
+                className="gal-card"
+                animate={{
+                  x: showDetails ? (topRow ? -140 : 140) : 0,
+                  opacity: showDetails ? 0 : 1,
+                  scale: showDetails ? 0.94 : 1,
+                }}
+                transition={{ duration: 0.5, delay, ease: 'easeInOut' }}
+                aria-hidden={showDetails}
+              >
+                <ShapeImage image={g.image} shape="rounded" ratio="1 / 1" />
                 <figcaption>{g.caption}</figcaption>
-              </figure>
-            </SwiperSlide>
-          ))}
-        </Swiper>
-        <button type="button" className="icon-btn gal-prev__prev" aria-label="Previous image">
-          <LuChevronLeft aria-hidden="true" />
-        </button>
-        <button type="button" className="icon-btn gal-prev__next" aria-label="Next image">
-          <LuChevronRight aria-hidden="true" />
-        </button>
-      </div>
+              </motion.figure>
+              <motion.div
+                className="gal-card__details"
+                animate={{
+                  x: showDetails ? 0 : topRow ? 140 : -140,
+                  opacity: showDetails ? 1 : 0,
+                  scale: showDetails ? 1 : 0.94,
+                }}
+                transition={{ duration: 0.5, delay, ease: 'easeInOut' }}
+                aria-hidden={!showDetails}
+              >
+                <div className="gal-card__meta">
+                  <p className="gal-card__category">{g.category}</p>
+                  <span className="gal-card__index">{String(i + 1).padStart(2, '0')}</span>
+                </div>
+                <h3>{g.caption}</h3>
+                <span className="gal-card__rule" aria-hidden="true" />
+                <p>{g.image.alt}</p>
+              </motion.div>
+            </li>
+          );
+        })}
+      </ul>
       <div className="text-center section__cta">
         <Button to="/gallery" icon={<LuArrowRight />}>
-          View Full Gallery
+          View Industries
         </Button>
       </div>
     </Section>

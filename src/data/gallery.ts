@@ -48,8 +48,8 @@ const facility: GalleryItem[] = [
 
 export const GALLERY: GalleryItem[] = [...components, ...tooling, ...facility];
 
-/** A short, well-proportioned selection for the Home slider. */
+/** Eight square images for the Home gallery frame. */
 export const GALLERY_PREVIEW: GalleryItem[] = [
-  ...tooling.slice(0, 2),
-  ...components.filter((c) => ['component-48', 'component-50', 'component-62', 'component-69', 'component-72'].includes(c.id)),
+  ...components.filter((c) => ['component-48', 'component-50', 'component-62', 'component-69'].includes(c.id)),
+  ...tooling,
 ];
