@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { LuCog, LuFlaskConical, LuRoute, LuRuler, LuScanLine, LuWrench } from 'react-icons/lu';
+import { LuCog, LuFlaskConical, LuRuler, LuScanLine, LuWrench } from 'react-icons/lu';
 import type { IconType } from 'react-icons';
 import { Seo } from '@/components/ui/Seo';
 import { PageHero } from '@/components/ui/PageHero';
@@ -10,7 +10,6 @@ import { PAGE_SEO } from '@/data/seo';
 import { COMPANY } from '@/data/company';
 import { img } from '@/data/images';
 import type { ImageAsset, Shape } from '@/types';
-import { ProcessFlow } from '@/components/sections/Diagrams';
 import { CtaBanner } from '@/components/sections/HomeSections';
 import { content, article, extraFaqs } from '@/data/content';
 import { ProductDetail } from '@/components/sections/ProductDetail';
