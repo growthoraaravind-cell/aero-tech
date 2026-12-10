@@ -9,6 +9,7 @@ import './styles/sections.css';
 import './styles/widgets.css';
 import './styles/three.css';
 import './styles/content.css';
+import './styles/services-industries.css';
 import 'swiper/css';
 import 'swiper/css/effect-fade';
 import 'swiper/css/pagination';

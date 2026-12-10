@@ -7,6 +7,10 @@ import { PAGE_SEO } from '@/data/seo';
 import { CUSTOMERS } from '@/data/customers';
 import { GalleryGrid } from '@/components/gallery/GalleryGrid';
 import { CtaBanner } from '@/components/sections/HomeSections';
+/* ADDED: client content */
+import { IndustryCards } from '@/components/sections/IndustryCards';
+import { ApproachBlock } from '@/components/sections/ApproachBlock';
+import { industries } from '@/data/servicesIndustries';
 
 const crumbs = [
   { name: 'Home', path: '/' },
@@ -22,6 +26,10 @@ export default function GalleryCustomers() {
         intro="Components and tooling from our shop floor, and the organisations that trust us."
         crumbs={crumbs}
       />
+
+      {/* ADDED: client content */}
+      <IndustryCards items={industries.items} intro={industries.intro} />
+      <ApproachBlock title={industries.approach.title} items={industries.approach.items} />
 
       <Section id="gallery" labelledBy="gallery-title">
         <SectionHeading id="gallery-title" eyebrow="Gallery" icon={LuImages} title="Components and Tooling" intro="Filter by category and select any image to enlarge." align="center" />

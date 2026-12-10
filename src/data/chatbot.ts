@@ -180,6 +180,27 @@ export const INTENTS: Intent[] = [
       'Our mission is to develop and produce high-quality, reliable and innovative manufacturing processes and systems for aerospace, defence and space. Our quality policy commits us to customer satisfaction, continual improvement and cost leadership.',
     actions: [{ kind: 'link', label: 'Mission and vision', to: '/about#mission-vision' }],
   },
+  // ADDED: client content
+  {
+    id: 'industries',
+    keywords: ['industry', 'industries', 'sectors', 'sector', 'who do you serve', 'space', 'satellite', 'research', 'aviation', 'capital equipment'],
+    answer: 'APT serves aerospace, defence, space and satellite, aviation and aircraft systems, industrial engineering and capital equipment, and research, development and advanced engineering customers.',
+    actions: [{ kind: 'link', label: 'Industries served', to: '/gallery#industries-served' }],
+  },
+  // ADDED: client content
+  {
+    id: 'engineering-design',
+    keywords: ['engineering', 'design', 'cad', 'drawing', 'prototype', 'fmea', 'cfd', 'stress', 'product development', 'design for manufacture'],
+    answer: 'APT provides concept development, 2D drawings and 3D CAD modelling, design-for-manufacture and design-for-assembly inputs, prototype development and validation support. Stress analysis, FMEA and CFD analysis are offered where within the agreed technical scope.',
+    actions: [{ kind: 'link', label: 'Engineering and design', to: '/capabilities#engineering-design' }],
+  },
+  // ADDED: client content
+  {
+    id: 'assemblies',
+    keywords: ['assembly', 'assemblies', 'sub assembly', 'sub-assembly', 'build to print', 'fitment'],
+    answer: 'APT supports aerospace mechanical assemblies and sub-assemblies, including precision component integration and fitment, structural and mechanical assembly support, build-to-print manufacturing and assembly documentation.',
+    actions: [{ kind: 'link', label: 'Mechanical assemblies', to: '/capabilities#mechanical-assemblies' }],
+  },
 ];
 
 export const FAQS: FaqItem[] = [

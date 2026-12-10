@@ -3,6 +3,7 @@ import { LuChevronRight, LuHouse } from 'react-icons/lu';
 import { SplitText } from './SplitText';
 import { BackgroundArt } from './BackgroundArt';
 import { Reveal } from './Reveal';
+import { useReducedMotion } from '@/hooks/useReducedMotion';
 
 export interface Crumb {
   name: string;
@@ -42,8 +43,24 @@ export function Breadcrumbs({ crumbs }: { crumbs: Crumb[] }) {
 
 /** Consistent inner-page banner: breadcrumb, H1, intro and background shapes. */
 export function PageHero({ title, intro, crumbs }: Props) {
+  const reduced = useReducedMotion();
+
   return (
     <section className="page-hero">
+      {!reduced ? (
+        <video
+          className="page-hero__video"
+          src="/videos/bgbedcrump.mp4"
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="metadata"
+          aria-hidden="true"
+          tabIndex={-1}
+        />
+      ) : null}
+      <div className="page-hero__overlay" aria-hidden="true" />
       <BackgroundArt variant="all" />
       <div className="container page-hero__inner">
         <Breadcrumbs crumbs={crumbs} />

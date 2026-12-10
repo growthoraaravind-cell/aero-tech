@@ -22,6 +22,10 @@ export const NAV: NavItem[] = [
       { label: 'CNC Programming', to: '/capabilities#cnc-programming' },
       { label: 'Special Processes', to: '/capabilities#special-processes' },
       { label: 'Process Flow', to: '/capabilities#process-flow' },
+      // ADDED: client content
+      { label: 'Mechanical Assemblies', to: '/capabilities#mechanical-assemblies' },
+      { label: 'Engineering and Design', to: '/capabilities#engineering-design' },
+      { label: 'Quality and Metrology', to: '/capabilities#quality-metrology' },
     ],
   },
   {
@@ -47,6 +51,8 @@ export const NAV: NavItem[] = [
     label: 'Industries',
     to: '/gallery',
     children: [
+      // ADDED: client content
+      { label: 'Industries Served', to: '/gallery#industries-served' },
       { label: 'Components Industries', to: '/gallery?cat=Components#gallery' },
       { label: 'Tooling Industries', to: '/gallery?cat=Tooling#gallery' },
       { label: 'Major Industries', to: '/gallery#customers' },

@@ -14,6 +14,9 @@ import {
   TrustStrip,
   WhyChoose,
 } from '@/components/sections/HomeSections';
+/* ADDED: client content */
+import { IndustryCards } from '@/components/sections/IndustryCards';
+import { industries } from '@/data/servicesIndustries';
 
 export default function Home() {
   return (
@@ -28,6 +31,8 @@ export default function Home() {
       <GalleryPreview />
       <CustomerMarquee />
       <WhyChoose />
+      {/* ADDED: client content */}
+      <IndustryCards items={industries.items} compact />
       <FaqSection />
       <CtaBanner />
     </>

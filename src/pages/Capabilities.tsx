@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import { useCallback, useEffect, useRef } from 'react';
-import { LuArrowRight, LuChevronLeft, LuChevronRight, LuCog, LuFlaskConical, LuRuler, LuScanLine, LuWrench } from 'react-icons/lu';
+import { LuArrowRight, LuChevronLeft, LuChevronRight, LuCog, LuDraftingCompass, LuFlaskConical, LuMicroscope, LuPuzzle, LuRuler, LuScanLine, LuWrench } from 'react-icons/lu';
 import type { IconType } from 'react-icons';
 import { Seo } from '@/components/ui/Seo';
 import { PageHero } from '@/components/ui/PageHero';
@@ -16,6 +16,11 @@ import { content, article, extraFaqs } from '@/data/content';
 import { ProductDetail } from '@/components/sections/ProductDetail';
 import { ArticleBlock } from '@/components/sections/ArticleBlock';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
+/* ADDED: client content */
+import { ServiceDivisions } from '@/components/sections/ServiceDivisions';
+import { ApproachBlock } from '@/components/sections/ApproachBlock';
+import { CommitmentBand } from '@/components/sections/CommitmentBand';
+import { commitment, services as clientServices } from '@/data/servicesIndustries';
 
 const crumbs = [
   { name: 'Home', path: '/' },
@@ -145,6 +150,23 @@ export default function Capabilities() {
         crumbs={crumbs}
       />
 
+      {/* ADDED: client content */}
+      <Section tone="white" labelledBy="service-overview-title" className="si-service-overview">
+        <SectionHeading
+          id="service-overview-title"
+          eyebrow="Service Overview"
+          icon={LuCog}
+          title="Engineering and Manufacturing Services for Aerospace and Defence"
+          align="center"
+        />
+        <div className="si-industry-intro">
+          {clientServices.overview.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+        </div>
+      </Section>
+
+      {/* ADDED: client content */}
+      <ServiceDivisions divisions={clientServices.divisions} />
+
       <Section tone="tint" labelledBy="services-overview-title" className="services-showcase">
         <SectionHeading
           id="services-overview-title"
@@ -269,6 +291,22 @@ export default function Capabilities() {
       {/* ADDED: more content */}
       <ProductDetail detail={content.capabilities.jigsFixtures} tone="white" />
 
+      {/* ADDED: client content */}
+      <Section id="mechanical-assemblies" tone="tint" labelledBy="mechanical-assemblies-title">
+        <SectionHeading
+          id="mechanical-assemblies-title"
+          eyebrow="Mechanical Assemblies"
+          icon={LuPuzzle}
+          title="Mechanical Assemblies and Sub-Assemblies"
+          align="center"
+        />
+        <div className="sp-card">
+          <ul className="ticks">
+            {clientServices.divisions[1].bullets.map((item) => <li key={item}>{item}</li>)}
+          </ul>
+        </div>
+      </Section>
+
       <Feature
         id="cnc-programming"
         eyebrow="CNC Programming"
@@ -287,6 +325,22 @@ export default function Capabilities() {
 
       {/* ADDED: more content */}
       <ProductDetail detail={content.capabilities.cncProgramming} tone="white" />
+
+      {/* ADDED: client content */}
+      <Section id="engineering-design" tone="tint" labelledBy="engineering-design-title">
+        <SectionHeading
+          id="engineering-design-title"
+          eyebrow="Engineering and Design"
+          icon={LuDraftingCompass}
+          title="Engineering, Design and Product Development"
+          align="center"
+        />
+        <div className="sp-card">
+          <ul className="ticks">
+            {clientServices.divisions[3].bullets.map((item) => <li key={item}>{item}</li>)}
+          </ul>
+        </div>
+      </Section>
 
       <Section id="special-processes" tone="tint" labelledBy="sp-title">
         <SectionHeading
@@ -321,8 +375,39 @@ export default function Capabilities() {
         </div>
       </Section>
 
+      {/* ADDED: client content */}
+      <Section id="special-processes-support" tone="white" labelledBy="special-processes-support-title">
+        <SectionHeading
+          id="special-processes-support-title"
+          eyebrow="Special Processes"
+          icon={LuFlaskConical}
+          title={clientServices.additionalSupport.heading}
+          intro={clientServices.additionalSupport.text}
+          align="center"
+        />
+        <ul className="chips">
+          {clientServices.additionalSupport.items.map((item) => <li key={item}>{item}</li>)}
+        </ul>
+      </Section>
+
       {/* ADDED: more content */}
       <ProductDetail detail={content.capabilities.specialProcesses} tone="tint" />
+
+      {/* ADDED: client content */}
+      <Section id="quality-metrology" tone="white" labelledBy="quality-metrology-title">
+        <SectionHeading
+          id="quality-metrology-title"
+          eyebrow="Quality Assurance"
+          icon={LuMicroscope}
+          title="Quality Assurance and Metrology"
+          align="center"
+        />
+        <div className="sp-card">
+          <ul className="ticks">
+            {clientServices.divisions[4].bullets.map((item) => <li key={item}>{item}</li>)}
+          </ul>
+        </div>
+      </Section>
 
       {/* <Section id="process-flow" labelledBy="flow-title-sec">
         <SectionHeading
@@ -338,6 +423,9 @@ export default function Capabilities() {
 
       {/* ADDED: more content */}
     
+      {/* ADDED: client content */}
+      <ApproachBlock title={clientServices.approach.title} items={clientServices.approach.items} />
+
       <ArticleBlock
         id="precision-article-more"
         eyebrow={article.eyebrow}
@@ -346,6 +434,9 @@ export default function Capabilities() {
         items={article.items}
         faqItems={extraFaqs}
       />
+
+      {/* ADDED: client content */}
+      <CommitmentBand headline={commitment.headline} text={commitment.text} />
 
       <CtaBanner />
     </>
