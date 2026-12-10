@@ -49,7 +49,7 @@ export function Footer() {
         </nav>
 
         <div className="footer__col">
-          <h2 className="footer__h">Capabilities</h2>
+          <h2 className="footer__h">Services</h2>
           <ul>
             <li><Link to="/capabilities#precision-machining">Precision Machining</Link></li>
             <li><Link to="/capabilities#jigs-fixtures">Jigs and Fixtures</Link></li>

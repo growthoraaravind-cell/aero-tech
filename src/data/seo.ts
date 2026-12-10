@@ -38,7 +38,7 @@ export const PAGE_SEO = {
     path: '/about',
   },
   capabilities: {
-    title: 'Capabilities | CNC Machining, Jigs and Fixtures',
+    title: 'Services | CNC Machining, Jigs and Fixtures',
     description:
       'Precision machining, tooling, jigs and fixtures, SolidCAM programming and special processes for aerospace in Bengaluru.',
     path: '/capabilities',

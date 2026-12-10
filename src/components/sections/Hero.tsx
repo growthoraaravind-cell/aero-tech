@@ -157,7 +157,7 @@ export function Hero() {
           <Typewriter />
           <div className="hero__cta">
             <Button to="/capabilities" icon={<LuArrowRight />}>
-              Our Capabilities
+              Our Services
             </Button>
             <Button variant="secondary" onClick={openEnquiry} icon={<LuSend />}>
               Request a Quote

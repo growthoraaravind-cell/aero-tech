@@ -175,30 +175,30 @@ export const content = {
         { label: 'Control', value: 'Coordinated by APT' },
       ],
     },
-    processFlow: {
-      id: 'process-flow-more',
-      eyebrow: 'Process Flow',
-      title: 'From Customer RFQ to Delivery',
-      overview: [
-        'A clear process is what makes delivery dependable. Every APT order follows the same controlled path, so customers know what happens at each stage.',
-        'The flow runs from the customer\'s request for quotation, through contract review and planning, to stores, production, final inspection and dispatch, and then back to the customer. Contract review confirms that APT can meet the technical, quality and delivery requirements before an order is accepted.',
-      ],
-      offer: ['Customer enquiry and RFQ', 'Contract review', 'Production planning and control', 'Material stores with traceability', 'Machining and assembly', 'Final inspection', 'Packing and dispatch'],
-      steps: [
-        { title: 'RFQ', text: 'The customer\'s drawing and requirement are received.' },
-        { title: 'Contract review', text: 'Technical, quality and delivery requirements are confirmed.' },
-        { title: 'Planning', text: 'Process, tooling, programs and schedule are prepared.' },
-        { title: 'Stores', text: 'Material and tools are issued with traceability.' },
-        { title: 'Production', text: 'Parts are machined and assembled.' },
-        { title: 'Final inspection', text: 'Parts are inspected against the drawing.' },
-        { title: 'Dispatch', text: 'Parts are packed and sent, with feedback returning to the customer.' },
-      ],
-      applications: ['Prototype and first-article orders', 'Batch production', 'Repeat orders'],
-      glance: [
-        { label: 'Stages', value: 'RFQ to dispatch' },
-        { label: 'Control', value: 'AS9100D quality system' },
-      ],
-    },
+    // processFlow: {
+    //   id: 'process-flow-more',
+    //   eyebrow: 'Process Flow',
+    //   title: 'From Customer RFQ to Delivery',
+    //   overview: [
+    //     'A clear process is what makes delivery dependable. Every APT order follows the same controlled path, so customers know what happens at each stage.',
+    //     'The flow runs from the customer\'s request for quotation, through contract review and planning, to stores, production, final inspection and dispatch, and then back to the customer. Contract review confirms that APT can meet the technical, quality and delivery requirements before an order is accepted.',
+    //   ],
+    //   offer: ['Customer enquiry and RFQ', 'Contract review', 'Production planning and control', 'Material stores with traceability', 'Machining and assembly', 'Final inspection', 'Packing and dispatch'],
+    //   steps: [
+    //     { title: 'RFQ', text: 'The customer\'s drawing and requirement are received.' },
+    //     { title: 'Contract review', text: 'Technical, quality and delivery requirements are confirmed.' },
+    //     { title: 'Planning', text: 'Process, tooling, programs and schedule are prepared.' },
+    //     { title: 'Stores', text: 'Material and tools are issued with traceability.' },
+    //     { title: 'Production', text: 'Parts are machined and assembled.' },
+    //     { title: 'Final inspection', text: 'Parts are inspected against the drawing.' },
+    //     { title: 'Dispatch', text: 'Parts are packed and sent, with feedback returning to the customer.' },
+    //   ],
+    //   applications: ['Prototype and first-article orders', 'Batch production', 'Repeat orders'],
+    //   glance: [
+    //     { label: 'Stages', value: 'RFQ to dispatch' },
+    //     { label: 'Control', value: 'AS9100D quality system' },
+    //   ],
+    // },
   },
 } satisfies {
   home: { aboutExtra: string };

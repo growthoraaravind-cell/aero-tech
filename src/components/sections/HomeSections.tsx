@@ -108,7 +108,7 @@ export function CapabilityCards() {
         id="cap-title"
         eyebrow="What We Do"
         icon={LuCog}
-        title="Capabilities Built for Aerospace and Defence"
+        title="Services Built for Aerospace and Defence"
         intro="From a single fixture to batch production of flight-critical parts, under one AS9100D quality system."
         align="center"
       />
@@ -269,21 +269,32 @@ export function GalleryPreview() {
 export function CustomerMarquee() {
   return (
     <Section tone="white" labelledBy="cust-title" className="cust">
-      <SectionHeading
-        id="cust-title"
-        eyebrow="Trusted By"
-        icon={LuHandshake}
-        title="Major Direct Customers"
-        intro="Aerospace, defence, space and engineering leaders rely on APT."
-        align="center"
-      />
-      <Marquee label="Customer logos" duration={32}>
-        {CUSTOMERS.map((c) => (
-          <div className="logo-tile" key={c.name}>
-            <img src={c.logo.src} alt={c.logo.alt} width={c.logo.width} height={c.logo.height} loading="lazy" decoding="async" />
+      <header className="sec-head sec-head--center cust__heading">
+        <Reveal direction="none">
+          <p className="eyebrow">
+            <LuHandshake aria-hidden="true" /> TRUSTED BY
+          </p>
+        </Reveal>
+        <h2 id="cust-title" className="sec-head__title cust__title">
+          Major Direct Customers
+        </h2>
+        <Reveal direction="none" delay={0.2}>
+          <div className="cust__underlines" aria-hidden="true">
+            <span className="cust__underline cust__underline--primary" />
+            <span className="cust__underline cust__underline--secondary" />
           </div>
-        ))}
-      </Marquee>
+          <p className="sec-head__intro">Aerospace, defence, space and engineering leaders rely on APT.</p>
+        </Reveal>
+      </header>
+      <div className="cust__logo-strip">
+        <Marquee label="Customer logos" duration={40}>
+          {CUSTOMERS.map((c) => (
+            <div className="logo-tile" key={c.name}>
+              <img src={c.logo.src} alt={c.logo.alt} width={c.logo.width} height={c.logo.height} loading="lazy" decoding="async" />
+            </div>
+          ))}
+        </Marquee>
+      </div>
     </Section>
   );
 }

@@ -59,7 +59,7 @@ export const INTENTS: Intent[] = [
     keywords: ['services', 'service', 'capabilities', 'capability', 'what do you do', 'what does apt do', 'offer', 'manufacture', 'products', 'precision', 'sub assembly', 'assemblies'],
     answer:
       'APT offers: (1) batch and mass production of high-precision components, assemblies and sub-systems; (2) design and manufacture of tools, jigs and fixtures; (3) CNC programming with SolidCAM in SOLIDWORKS; (4) special processes through qualified local suppliers.',
-    actions: [{ kind: 'link', label: 'See capabilities', to: '/capabilities' }],
+    actions: [{ kind: 'link', label: 'See services', to: '/capabilities' }],
     chips: ['Tooling', 'CNC programming', 'Special processes'],
   },
   {

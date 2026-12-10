@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
-import { LuCog, LuFlaskConical, LuRuler, LuScanLine, LuWrench } from 'react-icons/lu';
+import { useCallback, useEffect, useRef } from 'react';
+import { LuArrowRight, LuChevronLeft, LuChevronRight, LuCog, LuFlaskConical, LuRuler, LuScanLine, LuWrench } from 'react-icons/lu';
 import type { IconType } from 'react-icons';
 import { Seo } from '@/components/ui/Seo';
 import { PageHero } from '@/components/ui/PageHero';
@@ -14,10 +15,56 @@ import { CtaBanner } from '@/components/sections/HomeSections';
 import { content, article, extraFaqs } from '@/data/content';
 import { ProductDetail } from '@/components/sections/ProductDetail';
 import { ArticleBlock } from '@/components/sections/ArticleBlock';
+import { useReducedMotion } from '@/hooks/useReducedMotion';
 
 const crumbs = [
   { name: 'Home', path: '/' },
-  { name: 'Capabilities', path: '/capabilities' },
+  { name: 'Services', path: '/capabilities' },
+];
+
+const services = [
+  {
+    title: 'Precision CNC Machining',
+    image: img('services/Precision CNC machining image', 'CNC machine cutting a precision aerospace component'),
+    description: 'High-precision aerospace parts in batch and mass production, supported by 3-, 4- and 5-axis machining.',
+    href: '#precision-machining-more',
+  },
+  {
+    title: 'Quality Assurance and Metrology',
+    image: img('services/Quality assurance and metrology', 'Coordinate measuring machine inspecting a machined aerospace part'),
+    description: 'CMM inspection and metrology help verify critical dimensions against engineering requirements.',
+    href: '/quality',
+  },
+  {
+    title: 'Aerospace Component Manufacturing',
+    image: img('services/Aerospace components manufacturing', 'Precision-machined aerospace components arranged for inspection'),
+    description: 'Controlled production of aerospace components, from machining through inspection and delivery.',
+    href: '#precision-machining-more',
+  },
+  {
+    title: 'Tooling, Jigs and Fixtures',
+    image: img('services/Aerospace components, tooling, jigs ad fixtures', 'Aerospace assembly structure held in a large precision fixture'),
+    description: 'Integrated tooling and fixture support for accurate, repeatable aerospace manufacturing.',
+    href: '#tooling-more',
+  },
+  {
+    title: 'Aerospace Jigs and Fixtures',
+    image: img('services/Aerospace jigsaw and fixtures', 'Precision aerospace components and fixtures on an inspection table'),
+    description: 'Modular sub-assembly and main assembly jigs designed and built in-house.',
+    href: '#jigs-fixtures-more',
+  },
+  {
+    title: 'Engineering, Design and Product Development',
+    image: img('services/Engineering, Design and Product development', 'Engineer developing an aerospace component in 3D design software'),
+    description: 'Engineering support from 3D design and product development through CNC programming.',
+    href: '#cnc-programming-more',
+  },
+  {
+    title: 'Mechanical Assemblies and Sub-Assemblies',
+    image: img('services/Mechanical assemblies and sub assemblies', 'Technician assembling a precision mechanical component'),
+    description: 'Mechanical assemblies, sub-systems and sub-assemblies delivered alongside precision-machined parts.',
+    href: '#precision-machining-more',
+  },
 ];
 
 interface FeatureProps {
@@ -49,14 +96,112 @@ function Feature({ id, tone = 'white', eyebrow, icon, title, image, shape, flip 
 }
 
 export default function Capabilities() {
+  const servicesSlider = useRef<HTMLDivElement>(null);
+  const reducedMotion = useReducedMotion();
+
+  const moveServices = useCallback((direction: -1 | 1) => {
+    const viewport = servicesSlider.current;
+    const track = viewport?.querySelector<HTMLElement>('.services-grid');
+    const slides = track ? Array.from(track.querySelectorAll<HTMLElement>('.service-slide')) : [];
+    if (!viewport || !track || slides.length === 0) return;
+
+    const stride = slides.length > 1
+      ? slides[1].offsetLeft - slides[0].offsetLeft
+      : slides[0].offsetWidth;
+    if (stride <= 0) return;
+
+    const styles = getComputedStyle(track);
+    const gap = Number.parseFloat(styles.columnGap) || 0;
+    const visibleCount = Math.max(1, Math.floor((viewport.clientWidth + gap) / stride));
+    const lastIndex = Math.max(0, slides.length - visibleCount);
+    const currentIndex = Math.round(viewport.scrollLeft / stride);
+    const nextIndex = currentIndex + direction;
+    const wrappedIndex = nextIndex > lastIndex ? 0 : nextIndex < 0 ? lastIndex : nextIndex;
+
+    viewport.scrollTo({
+      left: wrappedIndex * stride,
+      behavior: reducedMotion ? 'auto' : 'smooth',
+    });
+  }, [reducedMotion]);
+
+  useEffect(() => {
+    if (reducedMotion) return;
+    const timer = window.setInterval(() => {
+      const viewport = servicesSlider.current;
+      if (viewport && !viewport.matches(':hover') && !viewport.contains(document.activeElement)) {
+        moveServices(1);
+      }
+    }, 2000);
+
+    return () => window.clearInterval(timer);
+  }, [moveServices, reducedMotion]);
+
   return (
     <>
       <Seo {...PAGE_SEO.capabilities} crumbs={crumbs} />
       <PageHero
-        title="Aerospace Manufacturing Capabilities"
-        intro="Precision machining, tooling, jigs and fixtures, CNC programming and special processes, coordinated through one AS9100D system."
+        title="Services"
+        intro="Precision machining, aerospace components, tooling, jigs and fixtures, engineering, assemblies and quality assurance — coordinated through one AS9100D system."
         crumbs={crumbs}
       />
+
+      <Section tone="tint" labelledBy="services-overview-title" className="services-showcase">
+        <SectionHeading
+          id="services-overview-title"
+          eyebrow="What We Do"
+          icon={LuCog}
+          title="A Complete Manufacturing Partner"
+          intro="From engineering and tooling to precision production, assembly and inspection."
+          align="center"
+        />
+        <div className="services-carousel">
+          <div
+            className="services-viewport"
+            ref={servicesSlider}
+            role="region"
+            aria-label="Our services"
+            tabIndex={0}
+          >
+            <div className="services-grid">
+              {services.map((service, index) => (
+                <Reveal key={service.title} className="service-slide" delay={(index % 3) * 0.08}>
+                  <article className="service-card" role="group" aria-label={`${service.title}, ${index + 1} of ${services.length}`}>
+                    <div className="service-card__image">
+                      <img
+                        src={service.image.src}
+                        alt={service.image.alt}
+                        width={service.image.width}
+                        height={service.image.height}
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <span className="service-card__number" aria-hidden="true">
+                        {String(index + 1).padStart(2, '0')}
+                      </span>
+                    </div>
+                    <div className="service-card__body">
+                      <h3>{service.title}</h3>
+                      <p>{service.description}</p>
+                      <a className="service-card__link" href={service.href} aria-label={`Explore ${service.title}`}>
+                        <span>Explore service</span>
+                        <LuArrowRight aria-hidden="true" />
+                      </a>
+                    </div>
+                  </article>
+                </Reveal>
+              ))}
+            </div>
+          </div>
+          <div className="services-carousel__controls">
+            <button type="button" aria-label="Previous services" onClick={() => moveServices(-1)}>
+              <LuChevronLeft aria-hidden="true" />
+            </button>
+            <button type="button" aria-label="Next services" onClick={() => moveServices(1)}>
+              <LuChevronRight aria-hidden="true" />
+            </button>
+          </div>
+        </div>
+      </Section>
 
       <Feature
         id="precision-machining"
@@ -192,7 +337,7 @@ export default function Capabilities() {
       </Section> */}
 
       {/* ADDED: more content */}
-      <ProductDetail detail={content.capabilities.processFlow} tone="white" />
+    
       <ArticleBlock
         id="precision-article-more"
         eyebrow={article.eyebrow}

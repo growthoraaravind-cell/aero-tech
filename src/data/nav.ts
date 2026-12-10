@@ -13,7 +13,7 @@ export const NAV: NavItem[] = [
     ],
   },
   {
-    label: 'Capabilities',
+    label: 'Services',
     to: '/capabilities',
     children: [
       { label: 'Precision Machining', to: '/capabilities#precision-machining' },
