@@ -1,18 +1,13 @@
 .si-service-grid {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--s-4);
   align-items: stretch;
 }
 
 .si-service-cell {
-  grid-column: span 2;
+  grid-column: auto;
   min-width: 0;
-}
-
-.si-service-cell--4,
-.si-service-cell--5 {
-  grid-column: span 3;
 }
 
 .si-service-card {
@@ -303,14 +298,8 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .si-service-cell,
-  .si-service-cell--4,
-  .si-service-cell--5 {
+  .si-service-cell {
     grid-column: auto;
-  }
-
-  .si-service-cell:last-child {
-    grid-column: 1 / -1;
   }
 
   .si-industry-grid {

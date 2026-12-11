@@ -18,8 +18,6 @@ import {
 } from 'react-icons/lu';
 import {
   GiGearHammer,
-  GiRobotGrab,
-  GiMetalBar,
   GiCctvCamera,
   GiToolbox,
 } from 'react-icons/gi';
@@ -113,8 +111,7 @@ export const CAPABILITIES: Capability[] = [
   {
     id: 'precision-machining',
     title: 'Precision Machining',
-    summary:
-      'Batch and mass production of high-precision components, mechanical assemblies, sub-systems and sub-assemblies.',
+    summary: 'Batch and mass production of high-precision components.',
     bullets: [
       '5-axis, 4-axis and 3-axis VMCs plus CNC turning',
       'Aerospace aluminium, steel and exotic materials',
@@ -133,26 +130,6 @@ export const CAPABILITIES: Capability[] = [
     icon: GiToolbox,
     image: img('tooling/tooling-77', 'Machining fixture plate with clamps'),
     to: '/capabilities#jigs-fixtures',
-  },
-  {
-    id: 'cnc-programming',
-    title: 'CNC Programming',
-    summary:
-      'SolidCAM integrated in SOLIDWORKS with iMachining, 3D and high-speed milling, 5-axis simultaneous milling and turning simulation.',
-    bullets: ['Toolpath manager and simulation', 'Part and assembly modelling', 'Drafting capability'],
-    icon: GiRobotGrab,
-    image: img('quality/solidcam', 'SolidCAM iMachining software'),
-    to: '/capabilities#cnc-programming',
-  },
-  {
-    id: 'special-processes',
-    title: 'Special Processes',
-    summary:
-      'Heat treatment, anodizing, passivation, chromate conversion, electroless nickel, alodine, cadmium plating and welding through qualified local suppliers.',
-    bullets: ['Qualified suppliers around Bengaluru', 'Process control by APT quality', 'Single-window delivery'],
-    icon: GiMetalBar,
-    image: img('components/component-72', 'Machined steel valve body component'),
-    to: '/capabilities#special-processes',
   },
   {
     id: 'inspection',

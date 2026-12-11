@@ -18,7 +18,7 @@ export function ServiceDivisions({ divisions }: { divisions: Division[] }) {
         id="service-divisions-title"
         eyebrow="Core Service Divisions"
         icon={LuLayers}
-        title="Five Service Divisions, One Accountable Partner"
+        title="Core Services, One Accountable Partner"
         intro="Integrated engineering and manufacturing support under one AS9100D quality system."
         align="center"
       />

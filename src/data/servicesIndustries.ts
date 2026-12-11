@@ -38,19 +38,6 @@ export const services = {
     },
     {
       number: '02',
-      title: 'Mechanical Assemblies & Sub-Assemblies',
-      icon: 'assembly',
-      bullets: [
-        'Aerospace mechanical assemblies and sub-assemblies.',
-        'Precision component integration and fitment.',
-        'Structural and mechanical assembly support.',
-        'Build-to-print manufacturing and assembly.',
-        'Assembly documentation and inspection support.',
-      ],
-      anchor: '#mechanical-assemblies',
-    },
-    {
-      number: '03',
       title: 'Aerospace Tooling, Jigs & Fixtures',
       icon: 'tooling',
       bullets: [
@@ -64,7 +51,7 @@ export const services = {
       anchor: '#tooling',
     },
     {
-      number: '04',
+      number: '03',
       title: 'Engineering, Design & Product Development',
       icon: 'design',
       bullets: [
@@ -78,7 +65,7 @@ export const services = {
       anchor: '#engineering-design',
     },
     {
-      number: '05',
+      number: '04',
       title: 'Quality Assurance & Metrology',
       icon: 'quality',
       bullets: [

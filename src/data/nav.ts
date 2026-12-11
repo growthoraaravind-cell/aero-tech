@@ -19,11 +19,6 @@ export const NAV: NavItem[] = [
       { label: 'Precision Machining', to: '/capabilities#precision-machining' },
       { label: 'Tooling', to: '/capabilities#tooling' },
       { label: 'Jigs and Fixtures', to: '/capabilities#jigs-fixtures' },
-      // { label: 'CNC Programming', to: '/capabilities#cnc-programming' },
-      // { label: 'Special Processes', to: '/capabilities#special-processes' },
-      // { label: 'Process Flow', to: '/capabilities#process-flow' },
-      // // ADDED: client content
-      // { label: 'Mechanical Assemblies', to: '/capabilities#mechanical-assemblies' },
       { label: 'Engineering and Design', to: '/capabilities#engineering-design' },
       { label: 'Quality and Metrology', to: '/capabilities#quality-metrology' },
     ],

@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import { useCallback, useEffect, useRef } from 'react';
-import { LuArrowRight, LuChevronLeft, LuChevronRight, LuCog, LuDraftingCompass, LuFlaskConical, LuMicroscope, LuPuzzle, LuRuler, LuScanLine, LuWrench } from 'react-icons/lu';
+import { LuArrowRight, LuChevronLeft, LuChevronRight, LuCog, LuDraftingCompass, LuMicroscope, LuRuler, LuWrench } from 'react-icons/lu';
 import type { IconType } from 'react-icons';
 import { Seo } from '@/components/ui/Seo';
 import { PageHero } from '@/components/ui/PageHero';
@@ -8,7 +8,6 @@ import { Section, SectionHeading } from '@/components/ui/Section';
 import { Reveal } from '@/components/ui/Reveal';
 import { ShapeImage } from '@/components/ui/ShapeImage';
 import { PAGE_SEO } from '@/data/seo';
-import { COMPANY } from '@/data/company';
 import { img } from '@/data/images';
 import type { ImageAsset, Shape } from '@/types';
 import { CtaBanner } from '@/components/sections/HomeSections';
@@ -61,14 +60,8 @@ const services = [
   {
     title: 'Engineering, Design and Product Development',
     image: img('services/Engineering, Design and Product development', 'Engineer developing an aerospace component in 3D design software'),
-    description: 'Engineering support from 3D design and product development through CNC programming.',
+    description: 'Engineering support from 3D design through product development.',
     href: '#cnc-programming-more',
-  },
-  {
-    title: 'Mechanical Assemblies and Sub-Assemblies',
-    image: img('services/Mechanical assemblies and sub assemblies', 'Technician assembling a precision mechanical component'),
-    description: 'Mechanical assemblies, sub-systems and sub-assemblies delivered alongside precision-machined parts.',
-    href: '#precision-machining-more',
   },
 ];
 
@@ -292,41 +285,6 @@ export default function Capabilities() {
       <ProductDetail detail={content.capabilities.jigsFixtures} tone="white" />
 
       {/* ADDED: client content */}
-      <Section id="mechanical-assemblies" tone="tint" labelledBy="mechanical-assemblies-title">
-        <SectionHeading
-          id="mechanical-assemblies-title"
-          eyebrow="Mechanical Assemblies"
-          icon={LuPuzzle}
-          title="Mechanical Assemblies and Sub-Assemblies"
-          align="center"
-        />
-        <div className="sp-card">
-          <ul className="ticks">
-            {clientServices.divisions[1].bullets.map((item) => <li key={item}>{item}</li>)}
-          </ul>
-        </div>
-      </Section>
-
-      <Feature
-        id="cnc-programming"
-        eyebrow="CNC Programming"
-        icon={LuScanLine}
-        title="SolidCAM Integrated in SOLIDWORKS"
-        image={img('quality/solidcam', 'SolidCAM iMachining CAM software')}
-        shape="rounded"
-      >
-        <p>{COMPANY.cnc.text}</p>
-        <ul className="ticks">
-          {COMPANY.cnc.features.map((f) => (
-            <li key={f}>{f}</li>
-          ))}
-        </ul>
-      </Feature>
-
-      {/* ADDED: more content */}
-      <ProductDetail detail={content.capabilities.cncProgramming} tone="white" />
-
-      {/* ADDED: client content */}
       <Section id="engineering-design" tone="tint" labelledBy="engineering-design-title">
         <SectionHeading
           id="engineering-design-title"
@@ -337,61 +295,10 @@ export default function Capabilities() {
         />
         <div className="sp-card">
           <ul className="ticks">
-            {clientServices.divisions[3].bullets.map((item) => <li key={item}>{item}</li>)}
+            {clientServices.divisions[2].bullets.map((item) => <li key={item}>{item}</li>)}
           </ul>
         </div>
       </Section>
-
-      <Section id="special-processes" tone="tint" labelledBy="sp-title">
-        <SectionHeading
-          id="sp-title"
-          eyebrow="Special Processes (Outsourced)"
-          icon={LuFlaskConical}
-          title="Qualified Suppliers for Every Special Process"
-          intro={COMPANY.outsourced.text}
-          align="center"
-        />
-        <div className="grid grid--2 sp">
-          <Reveal direction="left">
-            <div className="sp-card">
-              <h3>Heat treatment</h3>
-              <ul className="chips">
-                {COMPANY.outsourced.heatTreatment.map((h) => (
-                  <li key={h}>{h}</li>
-                ))}
-              </ul>
-            </div>
-          </Reveal>
-          <Reveal direction="right">
-            <div className="sp-card">
-              <h3>Surface and joining processes</h3>
-              <ul className="chips">
-                {COMPANY.outsourced.special.map((h) => (
-                  <li key={h}>{h}</li>
-                ))}
-              </ul>
-            </div>
-          </Reveal>
-        </div>
-      </Section>
-
-      {/* ADDED: client content */}
-      <Section id="special-processes-support" tone="white" labelledBy="special-processes-support-title">
-        <SectionHeading
-          id="special-processes-support-title"
-          eyebrow="Special Processes"
-          icon={LuFlaskConical}
-          title={clientServices.additionalSupport.heading}
-          intro={clientServices.additionalSupport.text}
-          align="center"
-        />
-        <ul className="chips">
-          {clientServices.additionalSupport.items.map((item) => <li key={item}>{item}</li>)}
-        </ul>
-      </Section>
-
-      {/* ADDED: more content */}
-      <ProductDetail detail={content.capabilities.specialProcesses} tone="tint" />
 
       {/* ADDED: client content */}
       <Section id="quality-metrology" tone="white" labelledBy="quality-metrology-title">
@@ -404,22 +311,10 @@ export default function Capabilities() {
         />
         <div className="sp-card">
           <ul className="ticks">
-            {clientServices.divisions[4].bullets.map((item) => <li key={item}>{item}</li>)}
+            {clientServices.divisions[3].bullets.map((item) => <li key={item}>{item}</li>)}
           </ul>
         </div>
       </Section>
-
-      {/* <Section id="process-flow" labelledBy="flow-title-sec">
-        <SectionHeading
-          id="flow-title-sec"
-          eyebrow="Process Flow"
-          icon={LuRoute}
-          title="From Customer RFQ to Delivery"
-          intro="A controlled path from enquiry to dispatch, with inspection before anything leaves the plant."
-          align="center"
-        />
-        <ProcessFlow />
-      </Section> */}
 
       {/* ADDED: more content */}
     
