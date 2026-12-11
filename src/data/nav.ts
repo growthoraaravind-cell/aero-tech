@@ -52,10 +52,10 @@ export const NAV: NavItem[] = [
     to: '/gallery',
     children: [
       // ADDED: client content
-      // { label: 'Industries Served', to: '/gallery#industries-served' },
-      // { label: 'Components Industries', to: '/gallery?cat=Components#gallery' },
-      // { label: 'Tooling Industries', to: '/gallery?cat=Tooling#gallery' },
-      // { label: 'Major Industries', to: '/gallery#customers' },
+      { label: 'Industries Served', to: '/gallery#industries-served' },
+      { label: 'Aero Space', to: '/gallery?cat=Components#gallery' },
+      { label: 'Defense', to: '/gallery?cat=Tooling#gallery' },
+      { label: 'Space', to: '/gallery#customers' },
     ],
   },
   { label: 'Contact', to: '/contact' },
