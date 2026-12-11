@@ -202,6 +202,9 @@
   vertical-align: top;
   padding-bottom: 0.12em;
 }
+.split__mask:not(:last-child) {
+  margin-right: 0.24em;
+}
 .split__word {
   display: inline-block;
   will-change: transform;

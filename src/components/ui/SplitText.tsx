@@ -22,7 +22,7 @@ export function SplitText({ text, as = 'h2', className, delay = 0, immediate = f
       </Tag>
     );
   }
-  const words = text.split(' ');
+  const words = text.trim().split(/\s+/);
   const animate = { y: '0%' };
   const trigger = immediate
     ? { animate }
@@ -39,7 +39,6 @@ export function SplitText({ text, as = 'h2', className, delay = 0, immediate = f
           >
             {w}
           </motion.span>
-          {i < words.length - 1 ? ' ' : ''}
         </span>
       ))}
     </Tag>
