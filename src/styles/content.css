@@ -292,6 +292,7 @@
 }
 
 .cust {
+  display: none;
   position: relative;
   isolation: isolate;
   overflow: hidden;
