@@ -1,10 +1,8 @@
-import { LuHandshake, LuImages } from 'react-icons/lu';
+import { LuImages } from 'react-icons/lu';
 import { Seo } from '@/components/ui/Seo';
 import { PageHero } from '@/components/ui/PageHero';
 import { Section, SectionHeading } from '@/components/ui/Section';
-import { Reveal } from '@/components/ui/Reveal';
 import { PAGE_SEO } from '@/data/seo';
-import { CUSTOMERS } from '@/data/customers';
 import { GalleryGrid } from '@/components/gallery/GalleryGrid';
 import { CtaBanner } from '@/components/sections/HomeSections';
 /* ADDED: client content */
