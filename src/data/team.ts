@@ -11,20 +11,20 @@ export const TEAM: TeamMember[] = [
   {
     name: 'Mr. KRM Reddy',
     role: 'Founder and CEO',
-    bio: 'Brings more than 36 years of experience across business operations, HR, legal, corporate affairs, strategy and public relations, including 8 years in senior management at HAL. As Founder and CEO, he leads APT with broad experience in aerospace-sector leadership and business operations.',
+    bio: 'Brings more than 36 years of experience across business operations, HR, legal, corporate affairs, strategy and public relations, including 8 years in senior management at HAL. As Founder and CEO, he leads Aero Platina Technologies Private Limited with broad experience in aerospace-sector leadership and business operations.',
     image: img('team/team-krm-reddy', 'Mr. KRM Reddy, Founder and CEO'),
     recognition: 'Awarded the Zee Achievers Award of the Year 2026. Interview to be featured in CEO Insight Magazine.',
   },
   {
     name: 'Mr. Saahith K',
     role: 'Chief Operating Officer',
-    bio: 'Holds an MS in Engineering Management (Supply Chain) from Syracuse University, USA, and brings more than 8 years of experience in programme management, business development and procurement. This background supports his work as Chief Operating Officer across APT’s operational and programme priorities.',
+    bio: 'Holds an MS in Engineering Management (Supply Chain) from Syracuse University, USA, and brings more than 8 years of experience in programme management, business development and procurement. This background supports his work as Chief Operating Officer across the company’s operational and programme priorities.',
     image: img('team/team-saahith', 'Mr. Saahith K, COO'),
   },
   {
     name: 'Mr. Chamaraj',
     role: 'VP Operations',
-    bio: 'Brings more than 25 years of experience in the aerospace and automotive industries, including new product development and production-line operations. As VP Operations, he contributes practical manufacturing and production experience to APT.',
+    bio: 'Brings more than 25 years of experience in the aerospace and automotive industries, including new product development and production-line operations. As VP Operations, he contributes practical manufacturing and production experience to Aero Platina Technologies Private Limited.',
     image: img('team/team-chamaraj', 'Mr. Chamaraj, VP Operations'),
   },
   {
@@ -36,7 +36,7 @@ export const TEAM: TeamMember[] = [
   {
     name: 'Ms. Pragnya K',
     role: 'Chief Financial Officer',
-    bio: 'Holds an MBA and leads finance for APT as Chief Financial Officer, supporting the company’s financial management and business operations.',
+    bio: 'Holds an MBA and leads finance for Aero Platina Technologies Private Limited as Chief Financial Officer, supporting the company’s financial management and business operations.',
     image: img('team/team-pragnya', 'Ms. Pragnya K, CFO'),
   },
 ];

@@ -135,7 +135,7 @@ export function Chatbot() {
           <motion.section
             className="chat__window"
             role="dialog"
-            aria-label="APT Assistant chat"
+            aria-label="Aero Platina Technologies Private Limited assistant chat"
             initial={{ opacity: 0, y: 24, scale: 0.96 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 24, scale: 0.96 }}
@@ -144,7 +144,7 @@ export function Chatbot() {
             <header className="chat__head">
               <img src={GEAR_MARK.src} alt="" width={36} height={36} />
               <div>
-                <p className="chat__name">APT Assistant</p>
+                <p className="chat__name">Aero Platina Technologies Private Limited</p>
                 <p className="chat__status">
                   <span className="chat__dot" aria-hidden="true" /> Online
                 </p>
@@ -197,7 +197,7 @@ export function Chatbot() {
                 ref={inputRef}
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
-                placeholder="Ask about APT…"
+                placeholder="Ask Aero Platina Technologies Private Limited…"
                 autoComplete="off"
               />
               <button type="submit" className="chat__send" aria-label="Send message" disabled={!input.trim()}>
@@ -214,7 +214,7 @@ export function Chatbot() {
           type="button"
           className="chat__launcher"
           onClick={() => setOpen(true)}
-          aria-label="Open APT Assistant chat"
+          aria-label="Open Aero Platina Technologies Private Limited assistant chat"
           aria-expanded={false}
           data-cursor="link"
         >

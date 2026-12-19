@@ -150,7 +150,7 @@ export function OrgChart() {
           ))}
         </ul>
       </div>
-      <figcaption className="sr-only">Organisation structure of APT</figcaption>
+      <figcaption className="sr-only">Organisation structure of Aero Platina Technologies Private Limited</figcaption>
     </figure>
   );
 }
@@ -186,7 +186,7 @@ export function ProcessFlow() {
   return (
     <figure className="flow">
       <svg className="flow__svg" viewBox="0 0 1200 400" role="img" aria-labelledby="flow-title flow-desc">
-        <title id="flow-title">APT process flow</title>
+        <title id="flow-title">Aero Platina Technologies Private Limited process flow</title>
         <desc id="flow-desc">
           Customer, RFQ, contract review, planning, stores, production, final inspection, dispatch, and back to the customer.
         </desc>

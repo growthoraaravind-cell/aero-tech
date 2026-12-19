@@ -3,7 +3,7 @@ import { img } from './images';
 
 const vmcSteps = (axisNote: string): ProcessStep[] => [
   { title: 'Fixture and workpiece loaded', text: 'The raw billet is clamped on a dedicated fixture and zeroed on the machine table.' },
-  { title: 'CAM program loaded', text: 'The SolidCAM toolpath, generated in SOLIDWORKS, is proven in simulation and loaded to the control.' },
+  { title: 'CNC program loaded', text: 'The CNC toolpath is verified in simulation and loaded to the machine control.' },
   { title: 'Tool changer selects tool', text: 'The automatic tool changer picks the first cutter and measures its length offset.' },
   { title: 'Spindle and axes cut', text: `The spindle and axes follow the toolpath to remove material. ${axisNote}` },
   { title: 'In-process measurement', text: 'Critical features are probed or gauged at the machine before the part is released.' },
@@ -12,7 +12,7 @@ const vmcSteps = (axisNote: string): ProcessStep[] => [
 
 const latheSteps: ProcessStep[] = [
   { title: 'Bar or blank loaded', text: 'The workpiece is loaded and gripped in the chuck.' },
-  { title: 'CAM program loaded', text: 'The turning program is simulated in SolidCAM and loaded to the control.' },
+  { title: 'CNC program loaded', text: 'The turning program is verified and loaded to the machine control.' },
   { title: 'Turret selects tool', text: 'The turret indexes to the first turning or boring tool.' },
   { title: 'Spindle turns, tool cuts', text: 'The chuck rotates while the tool feeds along X and Z to cut the profile.' },
   { title: 'In-process measurement', text: 'Diameters and lengths are checked with gauges between operations.' },
@@ -42,7 +42,7 @@ export const MACHINES: Machine[] = [
       { label: 'Table', value: 'Cradle type, dia 500 mm' },
       { label: 'B-axis tilt', value: '+110° / -35°' },
     ],
-    image: img('machines/machine-haas-umc750', 'Haas UMC 750 SS 5-axis machining centre at APT'),
+    image: img('machines/machine-haas-umc750', 'Haas UMC 750 SS 5-axis machining centre at Aero Platina Technologies Private Limited'),
     variant: 'umc5',
     modelUrl: '/models/haas-umc-750-ss.glb',
     steps: vmcSteps('The cradle table tilts and rotates so the part is machined from five sides.'),
@@ -78,7 +78,7 @@ export const MACHINES: Machine[] = [
       { label: 'Travel (X x Y x Z)', value: '1626 x 813 x 762 mm' },
       { label: 'Fourth axis', value: 'Rotary table' },
     ],
-    image: img('machines/machine-haas-vm6', 'Haas VM 6 machining centre on the APT shop floor'),
+    image: img('machines/machine-haas-vm6', 'Haas VM 6 machining centre on the Aero Platina Technologies Private Limited shop floor'),
     variant: 'vmc4',
     modelUrl: '/models/haas-vm-6.glb',
     steps: vmcSteps('The 4th-axis rotary table positions the part around the A axis.'),

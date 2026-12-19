@@ -3,23 +3,23 @@
  * Edit here and the top bar, footer, floating widgets, chatbot, SEO and Contact page all update.
  *
  * ACTION REQUIRED BEFORE LAUNCH
- *  - phone: the number supplied has only 9 digits (+91 636088978). Indian mobile numbers have 10.
+ *  - phone: the number supplied has only 9 digits (+91 9164654446). Indian mobile numbers have 10.
  *    Verify and correct `phoneDisplay`, `phoneTel` and `whatsappNumber` below.
- *  - email: info@aeroplatinatechnologies.com is a PLACEHOLDER. Confirm the real inbox.
+ *  - email: reddykrm@aeroplatina.com is a PLACEHOLDER. Confirm the real inbox.
  *  - hours: placeholder working hours. Confirm.
  *  - geo: add latitude/longitude (optional) to enrich the LocalBusiness structured data.
  */
 export const CONTACT = {
-  phoneDisplay: '+91 636088978',
+  phoneDisplay: '+91 9164654446',
   phoneTel: '+91636088978',
   /** digits only, country code first, for wa.me links */
   whatsappNumber: '91636088978',
   whatsappMessage:
     'Hello Aero Platina Technologies Private Limited, I would like to discuss a manufacturing requirement.',
-  email: 'info@aeroplatinatechnologies.com',
+  email: 'reddykrm@aeroplatina.com',
   website: 'https://www.aeroplatinatechnologies.com',
   companyName: 'Aero Platina Technologies Private Limited',
-  shortName: 'APT',
+  shortName: 'Aero Platina Technologies Private Limited',
   address: {
     street: 'Plot No 131 & 132, Hi-Tech Defence & Aerospace Park, Jala Hobli',
     locality: 'Bengaluru',

@@ -1,7 +1,7 @@
 export interface Division {
   number: string;
   title: string;
-  icon: 'cnc' | 'assembly' | 'tooling' | 'design' | 'quality';
+  icon: 'cnc' | 'assembly' | 'tooling' | 'quality';
   bullets: string[];
   anchor?: string;
 }
@@ -19,8 +19,7 @@ export interface ApproachItem {
 
 export const services = {
   overview: [
-    "Aero Platina Technologies Private Limited provides precision engineering and manufacturing solutions for aerospace, defence and demanding industrial applications. The company's service offering spans CNC machining, mechanical assemblies, aerospace tooling, ground support equipment, engineering design and quality assurance.",
-    'The objective is to support customers across the product lifecycle, from engineering and prototype development through manufacturing, inspection and delivery, while placing strong emphasis on dimensional accuracy, process discipline, reliability and traceability.',
+    "Aero Platina Technologies Private Limited manufactures precision components and assemblies for aerospace, defence and demanding industrial applications. Its services include CNC machining, aerospace tooling, ground support equipment and quality assurance.",
   ],
   divisions: [
     {
@@ -52,20 +51,6 @@ export const services = {
     },
     {
       number: '03',
-      title: 'Engineering, Design & Product Development',
-      icon: 'design',
-      bullets: [
-        'Concept development and preliminary engineering.',
-        '2D engineering drawings and 3D CAD modelling.',
-        'Component and assembly design support.',
-        'Design-for-manufacture and design-for-assembly inputs.',
-        'Stress analysis, FMEA and CFD analysis, where within the agreed technical scope.',
-        'Prototype development, validation and qualification-testing support.',
-      ],
-      anchor: '#engineering-design',
-    },
-    {
-      number: '04',
       title: 'Quality Assurance & Metrology',
       icon: 'quality',
       bullets: [
@@ -94,7 +79,7 @@ export const services = {
   approach: {
     title: 'Our Approach',
     items: [
-      { lead: 'Customer-focused engineering and manufacturing support.' },
+      { lead: 'Customer-focused manufacturing support.' },
       { lead: 'Precision-driven production and inspection practices.' },
       { lead: 'Clear technical communication and documentation.' },
       { lead: 'Focus on reliability, repeatability and delivery performance.' },
@@ -105,13 +90,13 @@ export const services = {
 
 export const commitment = {
   headline: 'PRECISION. PERFORMANCE. RELIABILITY.',
-  text: 'Aero Platina Technologies aims to be a dependable manufacturing and engineering partner for customers who require precision, consistency and accountable execution.',
+  text: 'Aero Platina Technologies aims to be a dependable manufacturing partner for customers who require precision, consistency and accountable execution.',
 };
 
 export const industries = {
   intro: [
-    'Aero Platina Technologies Private Limited serves a diverse range of strategic and technology-driven industries that demand exceptional precision, engineering excellence and manufacturing reliability. Our expertise in advanced CNC machining, precision component manufacturing, complex assemblies, specialized tooling and engineering solutions enables us to support demanding applications across the aerospace, Defence, space, aviation and industrial manufacturing sectors.',
-    'With a strong focus on quality, innovation and continuous technological advancement, we work towards meeting the evolving requirements of OEMs, government organizations and strategic industry partners. From intricate aerospace components to mission-critical Defence and space applications, we are committed to delivering solutions that meet stringent engineering specifications and quality expectations.',
+    'Aero Platina Technologies Private Limited serves strategic and technology-driven industries that demand precision and manufacturing reliability. Our capabilities in CNC machining, precision component manufacturing, assemblies and specialized tooling support demanding applications across aerospace, defence, space, aviation and industrial manufacturing.',
+    'With a strong focus on quality and continuous improvement, we manufacture components to customer drawings, specifications and quality requirements for OEMs, government organizations and strategic industry partners.',
   ],
   items: [
     {
@@ -142,16 +127,16 @@ export const industries = {
     {
       title: 'Research, Development and Advanced Engineering',
       icon: 'research',
-      text: 'Working with engineering teams on prototype components, proof-of-concept hardware, product development, design-for-manufacture support, process development and specialized fixtures. Our objective is to help convert engineering concepts and technical designs into practical, manufacturable components.',
+      text: 'Manufacturing prototype components, proof-of-concept hardware and specialized fixtures to customer-provided drawings and specifications.',
     },
   ] satisfies IndustryItem[],
   approach: {
     title: 'Our Manufacturing Approach',
     items: [
-      { lead: 'Engineering-led execution', description: 'Understanding drawings, specifications, materials, tolerances and end-use requirements before production.' },
+      { lead: 'Manufacturing-led execution', description: 'Reviewing drawings, specifications, materials, tolerances and end-use requirements before production.' },
       { lead: 'Precision and process control', description: 'Applying appropriate machining methods, setups and process checks to support dimensional consistency and repeatability.' },
       { lead: 'Quality-focused delivery', description: 'Emphasising inspection, documentation and compliance with customer-defined quality requirements.' },
-      { lead: 'Collaborative manufacturing', description: 'Working with customers and engineering teams to address manufacturability, prototyping and production needs.' },
+      { lead: 'Collaborative manufacturing', description: 'Working with customers to meet prototyping and production requirements.' },
       { lead: 'Continuous capability development', description: 'Progressively strengthening people, processes and manufacturing technology to address increasingly complex requirements.' },
     ] satisfies ApproachItem[],
   },

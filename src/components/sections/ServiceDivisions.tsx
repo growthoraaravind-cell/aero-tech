@@ -1,4 +1,4 @@
-import { LuCog, LuDraftingCompass, LuLayers, LuMicroscope, LuPuzzle, LuRuler } from 'react-icons/lu';
+import { LuCog, LuLayers, LuMicroscope, LuPuzzle, LuRuler } from 'react-icons/lu';
 import type { Division } from '@/data/servicesIndustries';
 import { Reveal } from '@/components/ui/Reveal';
 import { Section, SectionHeading } from '@/components/ui/Section';
@@ -7,7 +7,6 @@ const icons = {
   cnc: LuCog,
   assembly: LuPuzzle,
   tooling: LuRuler,
-  design: LuDraftingCompass,
   quality: LuMicroscope,
 };
 
@@ -19,7 +18,7 @@ export function ServiceDivisions({ divisions }: { divisions: Division[] }) {
         eyebrow="Core Service Divisions"
         icon={LuLayers}
         title="Core Services, One Accountable Partner"
-        intro="Integrated engineering and manufacturing support under one AS9100D quality system."
+        intro="Integrated manufacturing support under one AS9100D quality system."
         align="center"
       />
       <div className="si-service-grid">

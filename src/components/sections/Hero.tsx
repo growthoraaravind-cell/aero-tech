@@ -10,51 +10,6 @@ import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { Button } from '@/components/ui/Button';
 import { SplitText } from '@/components/ui/SplitText';
 
-const KEYWORDS = ['Precision Components', 'Jigs and Fixtures', '5-Axis Machining'];
-
-function Typewriter() {
-  const reduced = useReducedMotion();
-  const [i, setI] = useState(0);
-  const [text, setText] = useState(reduced ? KEYWORDS[0] : '');
-  const [del, setDel] = useState(false);
-
-  useEffect(() => {
-    if (reduced) {
-      const id = window.setInterval(() => setI((n) => (n + 1) % KEYWORDS.length), 2600);
-      return () => window.clearInterval(id);
-    }
-    const full = KEYWORDS[i];
-    const t = window.setTimeout(
-      () => {
-        if (!del) {
-          const next = full.slice(0, text.length + 1);
-          setText(next);
-          if (next === full) window.setTimeout(() => setDel(true), 1400);
-        } else {
-          const next = full.slice(0, text.length - 1);
-          setText(next);
-          if (next === '') {
-            setDel(false);
-            setI((n) => (n + 1) % KEYWORDS.length);
-          }
-        }
-      },
-      del ? 35 : 75,
-    );
-    return () => window.clearTimeout(t);
-  }, [text, del, i, reduced]);
-
-  return (
-    <p className="hero__type" aria-live="off">
-      <span className="sr-only">{KEYWORDS.join(', ')}</span>
-      <span aria-hidden="true">
-        {reduced ? KEYWORDS[i] : text}
-        <span className="hero__caret" />
-      </span>
-    </p>
-  );
-}
-
 function SlideMedia({
   slide,
   active,
@@ -151,10 +106,7 @@ export function Hero() {
 
       <div className="container hero__content">
         <div className="hero__copy" key={slide.id}>
-          <p className="eyebrow hero__eyebrow">{slide.eyebrow}</p>
           <SplitText as={active === 0 ? 'h1' : 'h2'} text={slide.headline} immediate className="hero__title" />
-          <p className="hero__text">{slide.text}</p>
-          <Typewriter />
           <div className="hero__cta">
             <Button to="/capabilities" icon={<LuArrowRight />}>
               Our Services

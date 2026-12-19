@@ -108,7 +108,7 @@ export function MachineryTable() {
     <>
       <div className="table-wrap" tabIndex={0} role="region" aria-label="Machinery list, scrollable table">
         <table className="data-table">
-          <caption className="sr-only">CNC machinery at APT with type and travel or capacity</caption>
+          <caption className="sr-only">CNC machinery at Aero Platina Technologies Private Limited with type and travel or capacity</caption>
           <thead>
             <tr>
               <th scope="col">Machine</th>

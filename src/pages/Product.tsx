@@ -44,7 +44,7 @@ export default function Product() {
           eyebrow={product.category}
           icon={LuPackageCheck}
           title="Product details"
-          intro="Product information and specifications available from APT."
+          intro="Product information and specifications available from Aero Platina Technologies Private Limited."
         />
         <div className="cx-product-page">
           <Reveal>

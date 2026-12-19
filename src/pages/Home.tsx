@@ -8,7 +8,6 @@ import {
   CtaBanner,
   CustomerMarquee,
   FaqSection,
-  GalleryPreview,
   MachineTeaser,
   StatsBand,
   TrustStrip,
@@ -28,7 +27,6 @@ export default function Home() {
       <CapabilityCards />
       <StatsBand />
       <MachineTeaser />
-      <GalleryPreview />
       <CustomerMarquee />
       <WhyChoose />
       {/* ADDED: client content */}

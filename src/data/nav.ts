@@ -10,6 +10,7 @@ export const NAV: NavItem[] = [
       { label: 'Mission and Vision', to: '/about#mission-vision' },
       { label: 'Core Values', to: '/about#values' },
       { label: 'Leadership Team', to: '/about#leadership' },
+      { label: 'Quality', to: '/quality' },
     ],
   },
   {
@@ -19,7 +20,6 @@ export const NAV: NavItem[] = [
       { label: 'Precision Machining', to: '/capabilities#precision-machining' },
       { label: 'Tooling', to: '/capabilities#tooling' },
       { label: 'Jigs and Fixtures', to: '/capabilities#jigs-fixtures' },
-      { label: 'Engineering and Design', to: '/capabilities#engineering-design' },
       { label: 'Quality and Metrology', to: '/capabilities#quality-metrology' },
     ],
   },
@@ -31,15 +31,6 @@ export const NAV: NavItem[] = [
       { label: 'Machinery List', to: '/infrastructure#machinery' },
       { label: '360° Machine Gallery', to: '/infrastructure#machines-360' },
       { label: 'Quality and Inspection Equipment', to: '/infrastructure#inspection' },
-    ],
-  },
-  {
-    label: 'Quality',
-    to: '/quality',
-    children: [
-      { label: 'AS9100D Certificate', to: '/quality#certificate' },
-      { label: 'Quality Policy', to: '/quality#policy' },
-      { label: 'Training and Skills', to: '/quality#training' },
     ],
   },
   {

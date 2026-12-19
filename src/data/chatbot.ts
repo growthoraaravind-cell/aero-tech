@@ -6,10 +6,10 @@ const ENQUIRY: ChatAction = { kind: 'enquiry', label: 'Send an enquiry' };
 const WA: ChatAction = { kind: 'whatsapp', label: 'Chat on WhatsApp' };
 
 export const WELCOME =
-  'Hello, I am the APT Assistant. I can answer questions about Aero Platina Technologies Private Limited: our capabilities, machines, quality, customers and how to reach us.';
+  'Hello, I am the Aero Platina Technologies Private Limited assistant. I can answer questions about our manufacturing capabilities, machines, quality, customers and how to reach us.';
 
 export const SUGGESTIONS = [
-  'What does APT do?',
+  'What does Aero Platina Technologies manufacture?',
   'Which machines do you have?',
   'Are you AS9100D certified?',
   'Where are you located?',
@@ -20,7 +20,7 @@ export const FALLBACK: { answer: string; actions: ChatAction[]; chips: string[] 
   answer:
     'I could not find an exact answer to that. Our team can help directly: please send an enquiry, or pick one of the topics below.',
   actions: [ENQUIRY, WA],
-  chips: ['What does APT do?', 'Which machines do you have?', 'Contact details'],
+  chips: ['What does Aero Platina Technologies manufacture?', 'Which machines do you have?', 'Contact details'],
 };
 
 const machineNames = MACHINERY_LIST.map((m) => `${m.name} (${m.type})`).join('; ');
@@ -35,22 +35,22 @@ export const INTENTS: Intent[] = [
   {
     id: 'thanks',
     keywords: ['thanks', 'thank you', 'thx', 'great', 'helpful'],
-    answer: 'You are welcome. Is there anything else you would like to know about APT?',
+    answer: 'You are welcome. Is there anything else you would like to know about Aero Platina Technologies Private Limited?',
     chips: ['Request a quote', 'Contact details'],
   },
   {
     id: 'about',
     keywords: ['about', 'who are you', 'company', 'apt', 'aero platina', 'profile', 'established', 'history', 'msme'],
     answer:
-      'Aero Platina Technologies Private Limited (APT) is an AS9100D certified MSME established in 2018. We are known for quality and on-time delivery in aerospace and defence, and are located at the Hi-Tech Defence & Aerospace Park, Devanahalli, Bengaluru.',
+      'Aero Platina Technologies Private Limited is an AS9100D certified MSME established in 2018. We are known for quality and on-time delivery in aerospace and defence, and are located at the Hi-Tech Defence & Aerospace Park, Devanahalli, Bengaluru.',
     chips: ['Services', 'Certifications', 'Where are you located?'],
-    actions: [{ kind: 'link', label: 'About APT', to: '/about' }],
+    actions: [{ kind: 'link', label: 'About the company', to: '/about' }],
   },
   {
     id: 'certification',
     keywords: ['certification', 'certified', 'certificate', 'as9100', 'as9100d', 'iso', 'quality system', 'anab', 'accreditation'],
     answer:
-      'APT is certified to AS9100:2016 (AS9100D) by Novo Star Management Systems Solutions India Pvt Ltd, ANAB accredited. Scope: manufacture and supply of precision machined components and assemblies for aerospace, defence and other industrial applications.',
+      'Aero Platina Technologies Private Limited is certified to AS9100:2016 (AS9100D) by Novo Star Management Systems Solutions India Pvt Ltd, ANAB accredited. Scope: manufacture and supply of precision machined components and assemblies for aerospace, defence and other industrial applications.',
     actions: [{ kind: 'link', label: 'View certificate', to: '/quality#certificate' }],
     chips: ['Quality policy', 'Inspection equipment'],
   },
@@ -58,14 +58,14 @@ export const INTENTS: Intent[] = [
     id: 'services',
     keywords: ['services', 'service', 'capabilities', 'capability', 'what do you do', 'what does apt do', 'offer', 'manufacture', 'products', 'precision', 'sub assembly', 'assemblies'],
     answer:
-      'APT offers: (1) batch and mass production of high-precision components, assemblies and sub-systems; (2) design and manufacture of tools, jigs and fixtures; (3) CNC programming with SolidCAM in SOLIDWORKS; (4) special processes through qualified local suppliers.',
+      'Aero Platina Technologies Private Limited manufactures high-precision components, assemblies and sub-systems in batches and at scale. We also manufacture tools, jigs and fixtures to customer requirements, provide CNC programming, and coordinate special processes through qualified local suppliers.',
     actions: [{ kind: 'link', label: 'See services', to: '/capabilities' }],
     chips: ['Tooling', 'CNC programming', 'Special processes'],
   },
   {
     id: 'machinery',
     keywords: ['machine', 'machines', 'machinery', 'cnc', 'vmc', 'equipment', 'haas', 'hyundai', 'maple', 'phillips', 'lathe', '5 axis', '5-axis', 'five axis', 'umc', 'vf-2', 'vf-4', 'vf-5', 'vm 6', 'kf4600', 'dx 200', 'dx200', 'pvm'],
-    answer: `APT runs ten CNC machines: ${machineNames}. 5-axis capability is available on the Haas UMC 750 SS and Haas VF-5XT/40.`,
+    answer: `Aero Platina Technologies Private Limited runs ten CNC machines: ${machineNames}. 5-axis capability is available on the Haas UMC 750 SS and Haas VF-5XT/40.`,
     actions: [
       { kind: 'link', label: 'Machinery list', to: '/infrastructure#machinery' },
       { kind: 'link', label: '360° machine gallery', to: '/infrastructure#machines-360' },
@@ -90,21 +90,21 @@ export const INTENTS: Intent[] = [
     id: 'tooling',
     keywords: ['tooling', 'tool', 'jig', 'jigs', 'fixture', 'fixtures', 'template'],
     answer:
-      'We design and manufacture machining fixtures, sheet-metal tools, contour and drill templates, modular jigs and main assembly jigs.',
+      'We manufacture machining fixtures, sheet-metal tools, contour and drill templates, modular jigs and main assembly jigs to customer-approved drawings and requirements.',
     actions: [{ kind: 'link', label: 'Jigs and fixtures', to: '/capabilities#jigs-fixtures' }],
   },
   {
     id: 'cnc-programming',
-    keywords: ['programming', 'solidcam', 'solidworks', 'cam', 'imachining', 'toolpath', 'simulation'],
+    keywords: ['programming', 'cnc programming', 'toolpath', 'simulation'],
     answer:
-      'CNC programming uses SolidCAM integrated in SOLIDWORKS, including iMachining, 3D and high-speed milling, 5-axis simultaneous milling, CNC turning simulation, a tool path manager and tool simulation, on Lenovo workstations.',
+      'CNC programming and toolpath verification support 3D and high-speed milling, 5-axis simultaneous milling and CNC turning.',
     actions: [{ kind: 'link', label: 'CNC programming', to: '/capabilities#cnc-programming' }],
   },
   {
     id: 'infrastructure',
     keywords: ['infrastructure', 'facility', 'hangar', 'sq ft', 'space', 'expansion', 'land', 'acre', 'ups', 'power', 'storage', 'capacity', 'future'],
     answer:
-      'APT operates from a 13,450 sq ft industrial-standard hangar with 5,000+ sq ft of additional floor area ready for immediate use. Future expansion: one more acre of land with potential for 60,000 sq ft hangars. All machines are on UPS backup and materials are stored with high traceability standards.',
+      'Aero Platina Technologies Private Limited operates from a 13,450 sq ft industrial-standard hangar with 5,000+ sq ft of additional floor area ready for immediate use. Future expansion: one more acre of land with potential for 60,000 sq ft hangars. All machines are on UPS backup and materials are stored with high traceability standards.',
     actions: [{ kind: 'link', label: 'Facility', to: '/infrastructure#facility' }],
   },
   {
@@ -156,7 +156,7 @@ export const INTENTS: Intent[] = [
     id: 'defence',
     keywords: ['defence', 'defense', 'aerospace', 'aviation', 'aircraft', 'space', 'military', 'work with', 'export', 'oem'],
     answer:
-      'Yes. APT supports aerospace, defence and space customers, working to AS9100D requirements with traceability and on-time delivery. Programmes include work for HAL, ISRO and Tata Sikorsky.',
+      'Yes. Aero Platina Technologies Private Limited supports aerospace, defence and space customers, working to AS9100D requirements with traceability and on-time delivery. Programmes include work for HAL, ISRO and Tata Sikorsky.',
     actions: [ENQUIRY],
   },
   {
@@ -184,21 +184,14 @@ export const INTENTS: Intent[] = [
   {
     id: 'industries',
     keywords: ['industry', 'industries', 'sectors', 'sector', 'who do you serve', 'space', 'satellite', 'research', 'aviation', 'capital equipment'],
-    answer: 'APT serves aerospace, defence, space and satellite, aviation and aircraft systems, industrial engineering and capital equipment, and research, development and advanced engineering customers.',
+    answer: 'Aero Platina Technologies Private Limited serves aerospace, defence, space and satellite, aviation and aircraft systems, industrial engineering and capital equipment, and research and development customers.',
     actions: [{ kind: 'link', label: 'Industries served', to: '/gallery#industries-served' }],
-  },
-  // ADDED: client content
-  {
-    id: 'engineering-design',
-    keywords: ['engineering', 'design', 'cad', 'drawing', 'prototype', 'fmea', 'cfd', 'stress', 'product development', 'design for manufacture'],
-    answer: 'APT provides concept development, 2D drawings and 3D CAD modelling, design-for-manufacture and design-for-assembly inputs, prototype development and validation support. Stress analysis, FMEA and CFD analysis are offered where within the agreed technical scope.',
-    actions: [{ kind: 'link', label: 'Engineering and design', to: '/capabilities#engineering-design' }],
   },
   // ADDED: client content
   {
     id: 'assemblies',
     keywords: ['assembly', 'assemblies', 'sub assembly', 'sub-assembly', 'build to print', 'fitment'],
-    answer: 'APT supports aerospace mechanical assemblies and sub-assemblies, including precision component integration and fitment, structural and mechanical assembly support, build-to-print manufacturing and assembly documentation.',
+    answer: 'Aero Platina Technologies Private Limited manufactures aerospace mechanical assemblies and sub-assemblies, including precision component integration and fitment, structural and mechanical assembly support, build-to-print manufacturing and assembly documentation.',
     actions: [{ kind: 'link', label: 'Mechanical assemblies', to: '/capabilities#mechanical-assemblies' }],
   },
 ];
@@ -207,19 +200,19 @@ export const FAQS: FaqItem[] = [
   {
     question: 'Is Aero Platina Technologies Private Limited AS9100D certified?',
     answer:
-      'Yes. APT is certified to AS9100:2016 by Novo Star Management Systems Solutions India Pvt Ltd (ANAB accredited) for the manufacture and supply of precision machined components and assemblies for aerospace, defence and other industrial applications.',
+      'Yes. Aero Platina Technologies Private Limited is certified to AS9100:2016 by Novo Star Management Systems Solutions India Pvt Ltd (ANAB accredited) for the manufacture and supply of precision machined components and assemblies for aerospace, defence and other industrial applications.',
   },
   {
-    question: 'Where is APT located?',
-    answer: `APT is located at ${ADDRESS_ONE_LINE}.`,
+    question: 'Where is Aero Platina Technologies Private Limited located?',
+    answer: `Aero Platina Technologies Private Limited is located at ${ADDRESS_ONE_LINE}.`,
   },
   {
-    question: 'What CNC machining capabilities does APT have?',
+    question: 'What CNC machining capabilities does Aero Platina Technologies Private Limited have?',
     answer:
-      'APT operates ten CNC machines including 5-axis Haas UMC 750 SS and Haas VF-5XT/40, 4-axis Haas, Hyundai WIA and Phillips VMCs, and a DX 200 CNC lathe, with Carl Zeiss CMM inspection.',
+      'Aero Platina Technologies Private Limited operates ten CNC machines including 5-axis Haas UMC 750 SS and Haas VF-5XT/40, 4-axis Haas, Hyundai WIA and Phillips VMCs, and a DX 200 CNC lathe, with Carl Zeiss CMM inspection.',
   },
   {
-    question: 'Which special processes can APT arrange?',
+    question: 'Which special processes can Aero Platina Technologies Private Limited arrange?',
     answer:
       'Through qualified local suppliers: heat treatment, anodizing, passivation, chromate conversion, electroless nickel plating, alodine, cadmium plating and welding.',
   },

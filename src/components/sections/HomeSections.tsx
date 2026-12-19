@@ -1,13 +1,10 @@
-import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { motion, useInView } from 'framer-motion';
 import {
   LuArrowRight,
   LuBadgeCheck,
   LuBookOpen,
   LuCog,
   LuHandshake,
-  LuImages,
   LuInfo,
   LuRotate3D,
   LuSend,
@@ -21,7 +18,6 @@ import {
   WHY_CHOOSE,
 } from '@/data/company';
 import { CUSTOMERS } from '@/data/customers';
-import { GALLERY_PREVIEW } from '@/data/gallery';
 import { FAQS } from '@/data/chatbot';
 import { content } from '@/data/content';
 import { img } from '@/data/images';
@@ -36,11 +32,10 @@ import { Marquee } from '@/components/ui/Marquee';
 import { Accordion } from '@/components/ui/Accordion';
 import { BackgroundArt } from '@/components/ui/BackgroundArt';
 import { LazyMachineShowcase } from '@/components/three/LazyMachineShowcase';
-import { useReducedMotion } from '@/hooks/useReducedMotion';
 
 export function TrustStrip() {
   return (
-    <section id="trust" className="trust" aria-label="Why customers trust APT">
+    <section id="trust" className="trust" aria-label="Why customers trust Aero Platina Technologies Private Limited">
       <div className="container trust__inner">
         <ul className="trust__list">
           {TRUST_POINTS.map((t) => (
@@ -63,7 +58,7 @@ export function AboutPreview() {
         <div className="split__text">
           <SectionHeading
             id="about-preview-title"
-            eyebrow="About APT"
+            eyebrow="About Aero Platina Technologies Private Limited"
             icon={LuInfo}
             title="AS9100D Certified Aerospace Manufacturer in Bengaluru"
           />
@@ -87,7 +82,7 @@ export function AboutPreview() {
             <ShapeImage image={img('facility/facility-exterior', 'Aero Platina Technologies Private Limited building at the Hi-Tech Defence and Aerospace Park')} shape="diamond" ratio="1 / 1" />
           </Reveal>
           <Reveal direction="scale" delay={0.15} className="collage__b">
-            <ShapeImage image={img('facility/facility-haas-line', 'Haas CNC machining centres on the APT shop floor')} shape="diamond" ratio="1 / 1" />
+            <ShapeImage image={img('facility/facility-haas-line', 'Haas CNC machining centres on the Aero Platina Technologies Private Limited shop floor')} shape="diamond" ratio="1 / 1" />
           </Reveal>
           <Reveal direction="scale" delay={0.3} className="collage__c">
             <ShapeImage image={img('facility/facility-operator-cnc', 'Operator working at a CNC machine')} shape="hexagon" ratio="1 / 1" />
@@ -146,7 +141,7 @@ export function CapabilityCards() {
 
 export function StatsBand() {
   return (
-    <section className="stats" aria-label="APT at a glance">
+    <section className="stats" aria-label="Aero Platina Technologies Private Limited at a glance">
       <BackgroundArt variant="blueprint" />
       <div className="container">
         <ul className="stats__grid">
@@ -181,91 +176,6 @@ export function MachineTeaser() {
   );
 }
 
-export function GalleryPreview() {
-  const reduced = useReducedMotion();
-  const gridRef = useRef<HTMLUListElement>(null);
-  const gridInView = useInView(gridRef, { amount: 0.15 });
-  const [showDetails, setShowDetails] = useState(false);
-
-  useEffect(() => {
-    if (!gridInView || reduced) {
-      setShowDetails(false);
-      return;
-    }
-
-    let cycleTimer: number | undefined;
-    const showTimer = window.setTimeout(() => {
-      setShowDetails(true);
-      cycleTimer = window.setInterval(() => {
-        setShowDetails((current) => !current);
-      }, 1500);
-    }, 400);
-    return () => {
-      window.clearTimeout(showTimer);
-      if (cycleTimer !== undefined) window.clearInterval(cycleTimer);
-    };
-  }, [gridInView, reduced]);
-
-  return (
-    <Section tone="tint" labelledBy="gal-prev-title" className="gal-prev">
-      <SectionHeading
-        id="gal-prev-title"
-        eyebrow="Our Work"
-        icon={LuImages}
-        title="Components, Tooling and Precision Manufacturing"
-        intro="Selected precision components and tooling from our shop floor."
-        align="center"
-      />
-      <ul className="gal-prev__grid" ref={gridRef}>
-        {GALLERY_PREVIEW.map((g, i) => {
-          const topRow = i < 4;
-          const delay = topRow ? i * 0.06 : (7 - i) * 0.06;
-          return (
-            <li className="gal-prev__item" key={g.id}>
-              <motion.figure
-                className="gal-card"
-                animate={{
-                  x: showDetails ? (topRow ? -140 : 140) : 0,
-                  opacity: showDetails ? 0 : 1,
-                  scale: showDetails ? 0.94 : 1,
-                }}
-                transition={{ duration: 0.5, delay, ease: 'easeInOut' }}
-                aria-hidden={showDetails}
-              >
-                <ShapeImage image={g.image} shape="rounded" ratio="1 / 1" />
-                <figcaption>{g.caption}</figcaption>
-              </motion.figure>
-              <motion.div
-                className="gal-card__details"
-                animate={{
-                  x: showDetails ? 0 : topRow ? 140 : -140,
-                  opacity: showDetails ? 1 : 0,
-                  scale: showDetails ? 1 : 0.94,
-                }}
-                transition={{ duration: 0.5, delay, ease: 'easeInOut' }}
-                aria-hidden={!showDetails}
-              >
-                <div className="gal-card__meta">
-                  <p className="gal-card__category">{g.category}</p>
-                  <span className="gal-card__index">{String(i + 1).padStart(2, '0')}</span>
-                </div>
-                <h3>{g.caption}</h3>
-                <span className="gal-card__rule" aria-hidden="true" />
-                <p>{g.image.alt}</p>
-              </motion.div>
-            </li>
-          );
-        })}
-      </ul>
-      <div className="text-center section__cta">
-        <Button to="/gallery" icon={<LuArrowRight />}>
-          View Industries
-        </Button>
-      </div>
-    </Section>
-  );
-}
-
 export function CustomerMarquee() {
   return (
     <Section tone="white" labelledBy="cust-title" className="cust">
@@ -283,7 +193,7 @@ export function CustomerMarquee() {
             <span className="cust__underline cust__underline--primary" />
             <span className="cust__underline cust__underline--secondary" />
           </div>
-          <p className="sec-head__intro">Aerospace, defence, space and engineering leaders rely on APT.</p>
+          <p className="sec-head__intro">Aerospace, defence and space leaders rely on Aero Platina Technologies Private Limited.</p>
         </Reveal>
       </header>
       <div className="cust__logo-strip">
@@ -304,7 +214,7 @@ export function WhyChoose() {
     <Section tone="white" labelledBy="why-title">
       <SectionHeading
         id="why-title"
-        eyebrow="Why Choose APT"
+        eyebrow="Why Choose Aero Platina Technologies Private Limited"
         icon={LuBadgeCheck}
         title="Quality, Delivery and Capacity You Can Plan Around"
         align="center"
@@ -358,7 +268,7 @@ export function CtaBanner() {
       <div className="container cta__inner">
         <div>
           <h2 id="cta-title">Have a drawing or requirement? Let us quote it.</h2>
-          <p>Send your part details and the APT team will respond with a clear proposal.</p>
+          <p>Send your part details and the Aero Platina Technologies Private Limited team will respond with a clear proposal.</p>
         </div>
         <div className="cta__actions">
           <Button onClick={openEnquiry} icon={<LuSend />}>

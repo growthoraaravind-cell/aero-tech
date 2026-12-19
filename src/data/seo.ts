@@ -20,7 +20,6 @@ export const KEYWORDS = [
   'CMM inspection services',
   'aero structures manufacturing India',
   'Aero Platina Technologies Private Limited',
-  'APT Bangalore',
 ];
 
 /** Titles under 60 characters, descriptions under 160. */
@@ -32,7 +31,7 @@ export const PAGE_SEO = {
     path: '/',
   },
   about: {
-    title: 'About APT | AS9100D Aerospace Manufacturer Bengaluru',
+    title: 'About Aero Platina Technologies | AS9100D Bengaluru',
     description:
       'Meet Aero Platina Technologies Private Limited: mission, vision, core values and leadership of an AS9100D certified MSME aerospace supplier in Bengaluru.',
     path: '/about',
@@ -40,17 +39,17 @@ export const PAGE_SEO = {
   capabilities: {
     title: 'Services | CNC Machining, Jigs and Fixtures',
     description:
-      'Precision machining, tooling, jigs and fixtures, SolidCAM programming and special processes for aerospace in Bengaluru.',
+      'Precision machining, tooling, jigs and fixtures, CNC programming and special processes for aerospace in Bengaluru.',
     path: '/capabilities',
   },
   infrastructure: {
-    title: 'Infrastructure and 5-Axis CNC Machines | APT',
+    title: 'Infrastructure | Aero Platina Technologies Private Limited',
     description:
-      'Explore APT’s 13,450 sq ft hangar, Haas 5-axis CNC machines, Carl Zeiss CMM and an interactive 360° machine gallery.',
+      'Explore the 13,450 sq ft hangar, Haas 5-axis CNC machines, Carl Zeiss CMM and an interactive 360° machine gallery.',
     path: '/infrastructure',
   },
   quality: {
-    title: 'AS9100D Quality and Certifications | APT Bengaluru',
+    title: 'Quality | Aero Platina Technologies Private Limited',
     description:
       'AS9100D certificate, quality policy and training at Aero Platina Technologies Private Limited, a certified aerospace component manufacturer.',
     path: '/quality',
@@ -62,7 +61,7 @@ export const PAGE_SEO = {
     path: '/gallery',
   },
   contact: {
-    title: 'Contact APT | Aerospace Machining Devanahalli',
+    title: 'Contact | Aero Platina Technologies Private Limited',
     description:
       'Request a quote from Aero Platina Technologies Private Limited at the Hi-Tech Defence and Aerospace Park, Devanahalli, Bengaluru.',
     path: '/contact',
@@ -89,7 +88,7 @@ export const ORG_JSON_LD = {
   '@type': ['Organization', 'Manufacturer', 'LocalBusiness'],
   '@id': `${SITE_URL}/#organization`,
   name: CONTACT.companyName,
-  alternateName: 'APT',
+  alternateName: 'Aero Platina Technologies Private Limited',
   url: SITE_URL,
   logo: `${SITE_URL}/images/brand/logo.png`,
   image: DEFAULT_OG_IMAGE,

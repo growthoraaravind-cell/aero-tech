@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import { useCallback, useEffect, useRef } from 'react';
-import { LuArrowRight, LuChevronLeft, LuChevronRight, LuCog, LuDraftingCompass, LuMicroscope, LuRuler, LuWrench } from 'react-icons/lu';
+import { LuArrowRight, LuChevronLeft, LuChevronRight, LuCog, LuMicroscope, LuRuler, LuWrench } from 'react-icons/lu';
 import type { IconType } from 'react-icons';
 import { Seo } from '@/components/ui/Seo';
 import { PageHero } from '@/components/ui/PageHero';
@@ -54,14 +54,8 @@ const services = [
   {
     title: 'Aerospace Jigs and Fixtures',
     image: img('services/Aerospace jigsaw and fixtures', 'Precision aerospace components and fixtures on an inspection table'),
-    description: 'Modular sub-assembly and main assembly jigs designed and built in-house.',
+    description: 'Modular sub-assembly and main assembly jigs manufactured in-house.',
     href: '#jigs-fixtures-more',
-  },
-  {
-    title: 'Engineering, Design and Product Development',
-    image: img('services/Engineering, Design and Product development', 'Engineer developing an aerospace component in 3D design software'),
-    description: 'Engineering support from 3D design through product development.',
-    href: '#cnc-programming-more',
   },
 ];
 
@@ -139,7 +133,7 @@ export default function Capabilities() {
       <Seo {...PAGE_SEO.capabilities} crumbs={crumbs} />
       <PageHero
         title="Services"
-        intro="Precision machining, aerospace components, tooling, jigs and fixtures, engineering, assemblies and quality assurance — coordinated through one AS9100D system."
+        intro="Precision machining, aerospace components, tooling, jigs and fixtures, assemblies and quality assurance — coordinated through one AS9100D system."
         crumbs={crumbs}
       />
 
@@ -149,7 +143,7 @@ export default function Capabilities() {
           id="service-overview-title"
           eyebrow="Service Overview"
           icon={LuCog}
-          title="Engineering and Manufacturing Services for Aerospace and Defence"
+          title="Manufacturing Services for Aerospace and Defence"
           align="center"
         />
         <div className="si-industry-intro">
@@ -166,7 +160,7 @@ export default function Capabilities() {
           eyebrow="What We Do"
           icon={LuCog}
           title="A Complete Manufacturing Partner"
-          intro="From engineering and tooling to precision production, assembly and inspection."
+          intro="From tooling to precision production, assembly and inspection."
           align="center"
         />
         <div className="services-carousel">
@@ -227,7 +221,7 @@ export default function Capabilities() {
         shape="hexagon"
       >
         <p>
-          APT produces high-precision components, mechanical assemblies, sub-systems and sub-assemblies in batch and mass production.
+          Aero Platina Technologies Private Limited produces high-precision components, mechanical assemblies, sub-systems and sub-assemblies in batch and mass production.
           Ten CNC machines, including 5-axis Haas UMC 750 SS and VF-5XT/40, plus 4-axis and 3-axis machining centres and a CNC lathe, give
           the flexibility to machine complex aerospace geometries.
         </p>
@@ -246,13 +240,13 @@ export default function Capabilities() {
         tone="tint"
         eyebrow="Tooling"
         icon={LuWrench}
-        title="Tools Designed and Made In-House"
+        title="Tools Manufactured In-House"
         image={img('tooling/tooling-76', 'Tooling plate with locating pins')}
         shape="slant"
         flip
       >
         <p>
-          APT designs and manufactures its own tooling, which shortens lead time and keeps process control in-house: machining fixtures,
+          Aero Platina Technologies Private Limited manufactures tooling to customer-approved drawings and requirements: machining fixtures,
           sheet-metal tools, contour templates and drill templates built with the same precision as the parts they support.
         </p>
       </Feature>
@@ -285,22 +279,6 @@ export default function Capabilities() {
       <ProductDetail detail={content.capabilities.jigsFixtures} tone="white" />
 
       {/* ADDED: client content */}
-      <Section id="engineering-design" tone="tint" labelledBy="engineering-design-title">
-        <SectionHeading
-          id="engineering-design-title"
-          eyebrow="Engineering and Design"
-          icon={LuDraftingCompass}
-          title="Engineering, Design and Product Development"
-          align="center"
-        />
-        <div className="sp-card">
-          <ul className="ticks">
-            {clientServices.divisions[2].bullets.map((item) => <li key={item}>{item}</li>)}
-          </ul>
-        </div>
-      </Section>
-
-      {/* ADDED: client content */}
       <Section id="quality-metrology" tone="white" labelledBy="quality-metrology-title">
         <SectionHeading
           id="quality-metrology-title"
@@ -311,7 +289,7 @@ export default function Capabilities() {
         />
         <div className="sp-card">
           <ul className="ticks">
-            {clientServices.divisions[3].bullets.map((item) => <li key={item}>{item}</li>)}
+            {clientServices.divisions[2].bullets.map((item) => <li key={item}>{item}</li>)}
           </ul>
         </div>
       </Section>

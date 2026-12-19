@@ -29,8 +29,8 @@ npm run build:seo                 # build, then write dist/<route>/index.html
 
 | Item | Where | Why |
 |---|---|---|
-| **Phone number** | `src/data/contact.ts` | `+91 636088978` has **9 digits**. Indian mobile numbers have 10. Fix `phoneDisplay`, `phoneTel`, `whatsappNumber`. |
-| **Email** | `src/data/contact.ts` | `info@aeroplatinatechnologies.com` is a placeholder. |
+| **Phone number** | `src/data/contact.ts` | `+91 9164654446` has **9 digits**. Indian mobile numbers have 10. Fix `phoneDisplay`, `phoneTel`, `whatsappNumber`. |
+| **Email** | `src/data/contact.ts` | `reddykrm@aeroplatina.com` is a placeholder. |
 | Working hours | `src/data/contact.ts` | Placeholder. |
 | Geo coordinates | `src/data/contact.ts` (`geo`) | Not supplied; add `{ lat, lng }` to enrich the LocalBusiness structured data. |
 | "Spacenex" spelling | `src/data/customers.ts` | The deck logo reads *Spacenex*; the brief said *Spacenes*. |

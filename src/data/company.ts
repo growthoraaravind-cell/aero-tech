@@ -14,7 +14,6 @@ import {
   LuClock,
   LuZap,
   LuScanSearch,
-  LuExpand,
 } from 'react-icons/lu';
 import {
   GiGearHammer,
@@ -28,14 +27,14 @@ import { img } from './images';
 
 export const COMPANY = {
   name: 'Aero Platina Technologies Private Limited',
-  short: 'APT',
+  short: 'Aero Platina Technologies Private Limited',
   tagline: 'Precision Engineering for Aerospace & Defence',
   established: 2018,
   certification: 'AS9100D',
   intro:
-    'Aero Platina Technologies Private Limited (APT) is an AS9100D-certified MSME established in 2018 at the Hi-Tech Defence & Aerospace Park in Devanahalli, Bengaluru. We manufacture precision-machined components and assemblies for aerospace, defence, space and other industrial applications.',
+    'Aero Platina Technologies Private Limited is an AS9100D-certified MSME established in 2018 at the Hi-Tech Defence & Aerospace Park in Devanahalli, Bengaluru. We manufacture precision-machined components and assemblies for aerospace, defence, space and other industrial applications.',
   intro2:
-    'Our work spans batch and mass production, CNC machining including 5-axis milling, mechanical assemblies, sub-systems and sub-assemblies. We also design and manufacture tooling, jigs and fixtures, with CNC programming and inspection capabilities supporting delivery.',
+    'Our work spans batch and mass production, CNC machining including 5-axis milling, mechanical assemblies, sub-systems and sub-assemblies. We also manufacture tooling, jigs and fixtures to customer requirements, with CNC programming and inspection capabilities supporting delivery.',
   mission:
     'To develop and produce high-quality, reliable and innovative manufacturing processes and systems, supporting the needs of the aerospace, defence and space sectors, and ensuring safety and reliability, innovative technology and sustainability through precision engineering.',
   vision:
@@ -60,31 +59,28 @@ export const COMPANY = {
     hangar: '13,450 sq ft industrial-standard hangar',
     extra: '5,000+ sq ft of additional floor area ready for immediate use',
     expansion:
-      'One additional acre of land is available, with potential for hangars of 60,000 sq ft for defence equipment, aero structures and electronic systems.',
+      '',
     power: 'All machines are backed up with UPS for continuous power supply.',
     storage: 'Well-organised material storage with high traceability standards.',
   },
   training: {
-    text: "APT is committed to the continuous development of its workforce. Training emphasises CNC machinery, programming, operation and maintenance, and gives quality inspectors instruction in inspection methods, including the use of CMM. All machine operators hold at least an ITI qualification and have a minimum of two years of practical experience.",
+    text: "Aero Platina Technologies Private Limited is committed to the continuous development of its workforce. Training emphasises CNC machinery, programming, operation and maintenance, and gives quality inspectors instruction in inspection methods, including the use of CMM. All machine operators hold at least an ITI qualification and have a minimum of two years of practical experience.",
     handsOn: 80,
     theory: 20,
     team:
-      "APT's professional execution team consists of 40+ highly experienced, motivated people whose skills are upgraded through planned training in planning, communication, engineering fundamentals, advanced manufacturing engineering and quality.",
+      "The company's professional execution team consists of 40+ highly experienced, motivated people whose skills are upgraded through planned training in planning, communication, engineering fundamentals, advanced manufacturing engineering and quality.",
   },
   cnc: {
-    text: 'SolidCAM is seamlessly integrated in SOLIDWORKS for 3D modelling and CNC programming, with the patented iMachining solution. SolidCAM runs on Lenovo workstations.',
+    text: 'CNC programming and toolpath verification support accurate and repeatable machining.',
     features: [
-      'iMachining with 3D milling and high-speed machining',
+      '3D milling and high-speed machining',
       '5-axis simultaneous milling',
       'CNC turning simulation',
-      'Tool path manager',
-      'Tool simulation module',
-      'Part and assembly modelling',
-      'Drafting capabilities',
+      'Toolpath verification',
     ],
   },
   outsourced: {
-    text: 'APT has qualified, reliable local suppliers in and around Bengaluru for both machining and special processes.',
+    text: 'Aero Platina Technologies Private Limited works with qualified, reliable local suppliers in and around Bengaluru for special processes.',
     heatTreatment: ['Case hardening', 'Precipitation hardening'],
     special: [
       'Anodizing',
@@ -125,7 +121,7 @@ export const CAPABILITIES: Capability[] = [
     id: 'jigs-fixtures',
     title: 'Jigs and Fixtures',
     summary:
-      'Design and manufacture of machining fixtures, contour and drill templates, modular jigs for aerospace sub-assembly and main assembly jigs.',
+      'Manufacture of machining fixtures, contour and drill templates, modular jigs for aerospace sub-assembly and main assembly jigs to customer requirements.',
     bullets: ['Machining fixtures', 'Sheet-metal tools and templates', 'Main assembly jigs for modules'],
     icon: GiToolbox,
     image: img('tooling/tooling-77', 'Machining fixture plate with clamps'),
@@ -181,7 +177,7 @@ export const WHY_CHOOSE = [
   { title: 'On-time delivery', text: 'A reputation for dependable schedules in aerospace and defence programmes.', icon: LuClock },
   { title: 'Full traceability', text: 'Well-organised material storage with high traceability standards.', icon: LuScanSearch },
   { title: 'UPS-backed continuity', text: 'Every machine is on UPS backup, so power events do not interrupt cutting.', icon: LuZap },
-  { title: 'Room to scale', text: '5,000+ sq ft ready now and one acre of land for 60,000 sq ft hangars.', icon: LuExpand },
+
   { title: 'Single-window supply', text: 'Machining, tooling, programming, inspection and special processes coordinated by one team.', icon: LuCog },
 ] as const;
 

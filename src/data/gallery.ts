@@ -23,12 +23,12 @@ const tooling: GalleryItem[] = [
 ].map(({ n, c }) => ({
   id: `tooling-${n}`,
   category: 'Tooling' as const,
-  image: img(`tooling/tooling-${n}`, `${c} manufactured by APT`),
+  image: img(`tooling/tooling-${n}`, `${c} manufactured by Aero Platina Technologies Private Limited`),
   caption: c,
 }));
 
 const facility: GalleryItem[] = [
-  { k: 'facility-exterior', c: 'APT building at Hi-Tech Defence & Aerospace Park' },
+  { k: 'facility-exterior', c: 'Aero Platina Technologies Private Limited building at Hi-Tech Defence & Aerospace Park' },
   { k: 'facility-hangar-floor', c: 'Industrial-standard hangar floor' },
   { k: 'facility-hangar-wide', c: 'Hangar with CNC machines' },
   { k: 'facility-machine-hall', c: 'CNC machine hall' },
@@ -47,9 +47,3 @@ const facility: GalleryItem[] = [
 }));
 
 export const GALLERY: GalleryItem[] = [...components, ...tooling, ...facility];
-
-/** Eight square images for the Home gallery frame. */
-export const GALLERY_PREVIEW: GalleryItem[] = [
-  ...components.filter((c) => ['component-48', 'component-50', 'component-62', 'component-69'].includes(c.id)),
-  ...tooling,
-];
