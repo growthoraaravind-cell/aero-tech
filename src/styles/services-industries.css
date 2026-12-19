@@ -1,8 +1,66 @@
 .si-service-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: var(--s-4);
   align-items: stretch;
+}
+
+.section.si-service-overview {
+  padding-bottom: var(--s-4);
+}
+
+.si-service-overview .sec-head {
+  margin-bottom: var(--s-4);
+}
+
+.si-service-overview .si-industry-intro {
+  margin-bottom: 0;
+}
+
+.si-service-overview .si-industry-intro p:last-child {
+  margin-bottom: 0;
+}
+
+.section.si-service-section {
+  padding-top: var(--s-4);
+}
+
+.section.service-feature {
+  overflow: visible;
+}
+
+.service-feature .service-feature__split {
+  align-items: stretch;
+}
+
+.service-feature__media-reveal,
+.service-feature__text {
+  min-width: 0;
+}
+
+.service-feature__media {
+  position: sticky;
+  top: calc(var(--header-h) + var(--s-4));
+  align-self: start;
+}
+
+.service-feature .cx-product-grid--embedded {
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--s-4);
+  align-items: start;
+}
+
+.service-feature .cx-product-card {
+  padding: clamp(20px, 2.4vw, 32px);
+}
+
+.service-feature .cx-offer-list {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.service-feature .cx-glance {
+  position: static;
+  padding: var(--s-4);
 }
 
 .si-service-cell {
@@ -11,6 +69,8 @@
 }
 
 .si-service-card {
+  display: flex;
+  flex-direction: column;
   height: 100%;
   padding: 28px;
   border: 1px solid var(--brand-100);
@@ -53,6 +113,7 @@
 }
 
 .si-service-list {
+  flex: 1;
   margin-bottom: var(--s-4);
   color: var(--body);
   font-family: var(--font-body);
@@ -341,6 +402,12 @@
 
   .si-industry-chip {
     min-height: 44px;
+  }
+}
+
+@media (max-width: 899px) {
+  .service-feature__media {
+    position: static;
   }
 }
 

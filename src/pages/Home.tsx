@@ -10,7 +10,6 @@ import {
   FaqSection,
   MachineTeaser,
   StatsBand,
-  TrustStrip,
   WhyChoose,
 } from '@/components/sections/HomeSections';
 /* ADDED: client content */
@@ -22,7 +21,6 @@ export default function Home() {
     <>
       <Seo {...PAGE_SEO.home} withOrg faqs={FAQS} />
       <Hero />
-      <TrustStrip />
       <AboutPreview />
       <CapabilityCards />
       <StatsBand />

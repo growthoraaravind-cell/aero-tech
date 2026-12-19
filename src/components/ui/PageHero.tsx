@@ -14,6 +14,7 @@ interface Props {
   title: string;
   intro: string;
   crumbs: Crumb[];
+  backgroundImage?: string;
 }
 
 export function Breadcrumbs({ crumbs }: { crumbs: Crumb[] }) {
@@ -42,12 +43,14 @@ export function Breadcrumbs({ crumbs }: { crumbs: Crumb[] }) {
 }
 
 /** Consistent inner-page banner: breadcrumb, H1, intro and background shapes. */
-export function PageHero({ title, intro, crumbs }: Props) {
+export function PageHero({ title, intro, crumbs, backgroundImage }: Props) {
   const reduced = useReducedMotion();
 
   return (
-    <section className="page-hero">
-      {!reduced ? (
+    <section className={`page-hero${backgroundImage ? ' page-hero--image' : ''}`}>
+      {backgroundImage ? (
+        <img className="page-hero__image" src={backgroundImage} alt="" aria-hidden="true" decoding="async" />
+      ) : !reduced ? (
         <video
           className="page-hero__video"
           src="/videos/bgbedcrump.mp4"

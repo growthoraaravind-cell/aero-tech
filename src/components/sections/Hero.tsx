@@ -8,7 +8,6 @@ import type { HeroSlide } from '@/data/media';
 import { useEnquiry } from '@/app/EnquiryContext';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { Button } from '@/components/ui/Button';
-import { SplitText } from '@/components/ui/SplitText';
 
 function SlideMedia({
   slide,
@@ -17,7 +16,7 @@ function SlideMedia({
   onEnded,
   onProgress,
 }: {
-  slide: HeroSlide;
+  slide: Extract<HeroSlide, { kind: 'video' }>;
   active: boolean;
   playing: boolean;
   onEnded: () => void;
@@ -63,6 +62,22 @@ export function Hero() {
   const swiper = useRef<SwiperType | null>(null);
   const slide = HERO_SLIDES[active];
 
+  useEffect(() => {
+    if (!playing || slide.kind !== 'image') return;
+
+    const startedAt = window.performance.now();
+    const progressTimer = window.setInterval(() => {
+      const nextProgress = Math.min(((window.performance.now() - startedAt) / slide.durationMs) * 100, 100);
+      setProgress(nextProgress);
+      if (nextProgress === 100) {
+        window.clearInterval(progressTimer);
+        swiper.current?.slideNext();
+      }
+    }, 50);
+
+    return () => window.clearInterval(progressTimer);
+  }, [active, playing, slide]);
+
   const toggle = (): void => {
     setPlaying((value) => !value);
   };
@@ -88,17 +103,27 @@ export function Hero() {
       >
         {HERO_SLIDES.map((s, i) => (
           <SwiperSlide key={s.id} aria-label={`${i + 1} of ${HERO_SLIDES.length}`}>
-            <SlideMedia
-              slide={s}
-              active={i === active}
-              playing={playing}
-              onEnded={() => {
-                if (i === active) swiper.current?.slideNext();
-              }}
-              onProgress={(value) => {
-                if (i === active) setProgress(value);
-              }}
-            />
+            {s.kind === 'video' ? (
+              <SlideMedia
+                slide={s}
+                active={i === active}
+                playing={playing}
+                onEnded={() => {
+                  if (i === active) swiper.current?.slideNext();
+                }}
+                onProgress={(value) => {
+                  if (i === active) setProgress(value);
+                }}
+              />
+            ) : (
+              <img
+                className="hero__media"
+                src={s.image.src}
+                alt={s.image.alt}
+                width={s.image.width}
+                height={s.image.height}
+              />
+            )}
             <div className="hero__veil" aria-hidden="true" />
           </SwiperSlide>
         ))}
@@ -106,7 +131,11 @@ export function Hero() {
 
       <div className="container hero__content">
         <div className="hero__copy" key={slide.id}>
-          <SplitText as={active === 0 ? 'h1' : 'h2'} text={slide.headline} immediate className="hero__title" />
+          {active === 0 ? (
+            <h1 className="hero__title">{slide.headline}</h1>
+          ) : (
+            <h2 className="hero__title">{slide.headline}</h2>
+          )}
           <div className="hero__cta">
             <Button to="/capabilities" icon={<LuArrowRight />}>
               Our Services

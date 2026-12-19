@@ -1,18 +1,25 @@
 import type { ImageAsset } from '@/types';
 
 export type HeroSlide =
-  | {
-      kind: 'video';
-      id: string;
-      poster: ImageAsset;
-      mp4: string;
-      headline: string;
-    };
+  | { kind: 'image'; id: string; image: ImageAsset; headline: string; durationMs: number }
+  | { kind: 'video'; id: string; poster: ImageAsset; mp4: string; headline: string };
 
 /**
- * The Home hero plays each facility video fully before advancing to the next one.
+ * The Home hero displays a static image before playing each facility video.
  */
 export const HERO_SLIDES: HeroSlide[] = [
+  {
+    kind: 'image',
+    id: 'hero-aerospace-image',
+    image: {
+      src: '/images/hero/Images%20for%20aerospace,%20defence,%20space%20and%20satellite%20,%20advanced%20engineering%20and%20industrial%20engineering.jpeg',
+      alt: 'Passenger aircraft at an airport at sunset',
+      width: 1280,
+      height: 720,
+    },
+    headline: 'Precision Manufacturing for Aerospace and Defence',
+    durationMs: 6500,
+  },
   {
     kind: 'video',
     id: 'video-shopfloor',

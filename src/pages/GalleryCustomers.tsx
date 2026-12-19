@@ -25,14 +25,21 @@ export default function GalleryCustomers() {
         crumbs={crumbs}
       />
 
+      <Section id="gallery" labelledBy="gallery-title">
+        <SectionHeading
+          id="gallery-title"
+          eyebrow="Gallery"
+          icon={LuImages}
+          title="Manufacturing Across Industries"
+          intro="Explore manufacturing and inspection imagery alongside aerospace, defence and space applications. Select an image to enlarge it."
+          align="center"
+        />
+        <GalleryGrid />
+      </Section>
+
       {/* ADDED: client content */}
       <IndustryCards items={industries.items} intro={industries.intro} />
       <ApproachBlock title={industries.approach.title} items={industries.approach.items} />
-
-      <Section id="gallery" labelledBy="gallery-title">
-        <SectionHeading id="gallery-title" eyebrow="Gallery" icon={LuImages} title="A Closer Look at Our Work" intro="Browse images from our facility, components and tooling. Select any image to enlarge." align="center" />
-        <GalleryGrid />
-      </Section>
 
       {/* <Section id="customers" tone="tint" labelledBy="customers-title">
         <SectionHeading id="customers-title" eyebrow="Major Customers" icon={LuHandshake} title="Direct Customers across Aerospace, Defence and Space" align="center" />

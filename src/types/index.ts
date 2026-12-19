@@ -62,7 +62,7 @@ export interface Customer {
 }
 
 
-export type GalleryCategory = 'Components' | 'Tooling' | 'Facility';
+export type GalleryCategory = 'Components' | 'Tooling' | 'Facility' | 'Industries';
 
 export interface GalleryItem {
   id: string;

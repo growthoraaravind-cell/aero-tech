@@ -1,49 +1,34 @@
 import type { GalleryCategory, GalleryItem } from '@/types';
-import { img } from './images';
 
-export const GALLERY_CATEGORIES: GalleryCategory[] = ['Components', 'Tooling', 'Facility'];
+export const GALLERY_CATEGORIES: GalleryCategory[] = ['Components', 'Tooling', 'Facility', 'Industries'];
 
-const components: GalleryItem[] = [
-  ...Array.from({ length: 31 }, (_, i) => i + 45),
-  78,
-  79,
-  80,
-].map((n) => ({
-  id: `component-${n}`,
-  category: 'Components' as const,
-  image: img(`components/component-${n}`, `Precision machined aerospace component ${n}`),
-  caption: 'Precision machined component',
+const galleryImages: {
+  category: GalleryCategory;
+  caption: string;
+  alt: string;
+  width: number;
+  height: number;
+}[] = [
+  { category: 'Facility', caption: 'Aerospace engine maintenance', alt: 'Technicians maintaining an aircraft engine in a hangar', width: 1536, height: 1024 },
+  { category: 'Components', caption: 'Precision component inspection', alt: 'A machined aerospace component inspected with a coordinate measuring machine', width: 1600, height: 900 },
+  { category: 'Facility', caption: 'Coordinate measurement inspection', alt: 'Quality inspector operating a coordinate measuring machine', width: 918, height: 626 },
+  { category: 'Facility', caption: 'Aerospace engine maintenance', alt: 'Technicians working beneath a large aircraft engine', width: 1536, height: 1024 },
+  { category: 'Components', caption: 'Aerospace turbine inspection', alt: 'Manufacturing staff inspecting an aerospace turbine assembly', width: 1280, height: 720 },
+  { category: 'Industries', caption: 'Defence applications', alt: 'Armoured vehicle and air defence equipment', width: 1280, height: 720 },
+  { category: 'Industries', caption: 'Space and satellite applications', alt: 'Satellite orbiting above Earth', width: 1280, height: 720 },
+  { category: 'Industries', caption: 'Aerospace applications', alt: 'Military aircraft in flight at sunset', width: 1280, height: 720 },
+  { category: 'Components', caption: 'Precision component inspection', alt: 'Coordinate measuring machine inspecting a machined component', width: 1600, height: 900 },
+  { category: 'Facility', caption: 'Coordinate measurement inspection', alt: 'Quality inspector measuring a component in an inspection room', width: 918, height: 626 },
+];
+
+export const GALLERY: GalleryItem[] = galleryImages.map((item, index) => ({
+  id: `aero-best-manufacturing-${index + 1}`,
+  category: item.category,
+  caption: item.caption,
+  image: {
+    src: `/images/gallery/aero-best%20part%20manufacturing%20(${index + 1}).jpeg`,
+    alt: item.alt,
+    width: item.width,
+    height: item.height,
+  },
 }));
-
-const tooling: GalleryItem[] = [
-  { n: 76, c: 'Tooling plate with locating pins' },
-  { n: 77, c: 'Machining fixture with clamps' },
-  { n: 81, c: 'Assembly tooling' },
-  { n: 82, c: 'Jig and template tooling' },
-].map(({ n, c }) => ({
-  id: `tooling-${n}`,
-  category: 'Tooling' as const,
-  image: img(`tooling/tooling-${n}`, `${c} manufactured by Aero Platina Technologies Private Limited`),
-  caption: c,
-}));
-
-const facility: GalleryItem[] = [
-  { k: 'facility-exterior', c: 'Aero Platina Technologies Private Limited building at Hi-Tech Defence & Aerospace Park' },
-  { k: 'facility-hangar-floor', c: 'Industrial-standard hangar floor' },
-  { k: 'facility-hangar-wide', c: 'Hangar with CNC machines' },
-  { k: 'facility-machine-hall', c: 'CNC machine hall' },
-  { k: 'facility-operator-cnc', c: 'Operator at a CNC machine' },
-  { k: 'facility-haas-line', c: 'Haas machining centres' },
-  { k: 'facility-cnc-lathe-bay', c: 'Turning and milling bay' },
-  { k: 'facility-inspection-bench', c: 'Inspection bench' },
-  { k: 'facility-vmc-operator', c: 'VMC operation' },
-  { k: 'facility-cmm-room', c: 'Quality inspection room' },
-  { k: 'facility-haas-vm6', c: 'Haas VM 6 on the shop floor' },
-].map(({ k, c }) => ({
-  id: k,
-  category: 'Facility' as const,
-  image: img(`facility/${k}`, `${c} at Aero Platina Technologies Private Limited`),
-  caption: c,
-}));
-
-export const GALLERY: GalleryItem[] = [...components, ...tooling, ...facility];

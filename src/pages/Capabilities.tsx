@@ -1,4 +1,3 @@
-import type { ReactNode } from 'react';
 import { useCallback, useEffect, useRef } from 'react';
 import { LuArrowRight, LuChevronLeft, LuChevronRight, LuCog, LuMicroscope, LuRuler, LuWrench } from 'react-icons/lu';
 import type { IconType } from 'react-icons';
@@ -12,6 +11,7 @@ import { img } from '@/data/images';
 import type { ImageAsset, Shape } from '@/types';
 import { CtaBanner } from '@/components/sections/HomeSections';
 import { content, article, extraFaqs } from '@/data/content';
+import type { Detail } from '@/data/content';
 import { ProductDetail } from '@/components/sections/ProductDetail';
 import { ArticleBlock } from '@/components/sections/ArticleBlock';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
@@ -67,21 +67,22 @@ interface FeatureProps {
   title: string;
   image: ImageAsset;
   shape: Shape;
-  flip?: boolean;
-  children: ReactNode;
+  detail: Detail;
 }
 
-function Feature({ id, tone = 'white', eyebrow, icon, title, image, shape, flip = false, children }: FeatureProps) {
+function Feature({ id, tone = 'white', eyebrow, icon, title, image, shape, detail }: FeatureProps) {
   return (
-    <Section id={id} tone={tone} labelledBy={`${id}-title`}>
-      <div className={`split ${flip ? 'split--flip' : ''}`}>
-        <div className="split__text">
-          <SectionHeading id={`${id}-title`} eyebrow={eyebrow} icon={icon} title={title} />
-          <Reveal>{children}</Reveal>
-        </div>
-        <Reveal direction={flip ? 'left' : 'right'}>
-          <ShapeImage image={image} shape={shape} ratio={shape === 'diamond' || shape === 'hexagon' ? '1 / 1' : '4 / 3'} />
+    <Section id={id} tone={tone} labelledBy={`${id}-title`} className="service-feature">
+      <div className="split service-feature__split">
+        <Reveal className="service-feature__media-reveal" direction="left">
+          <div className="service-feature__media">
+            <ShapeImage image={image} shape={shape} ratio={shape === 'diamond' || shape === 'hexagon' ? '1 / 1' : '4 / 3'} />
+          </div>
         </Reveal>
+        <div className="split__text service-feature__text">
+          <SectionHeading id={`${id}-title`} eyebrow={eyebrow} icon={icon} title={title} />
+          <ProductDetail detail={detail} tone={tone} embedded />
+        </div>
       </div>
     </Section>
   );
@@ -135,6 +136,7 @@ export default function Capabilities() {
         title="Services"
         intro="Precision machining, aerospace components, tooling, jigs and fixtures, assemblies and quality assurance — coordinated through one AS9100D system."
         crumbs={crumbs}
+        backgroundImage="/images/gallery/aero-best%20part%20manufacturing%20(8).jpeg"
       />
 
       {/* ADDED: client content */}
@@ -157,10 +159,10 @@ export default function Capabilities() {
       <Section tone="tint" labelledBy="services-overview-title" className="services-showcase">
         <SectionHeading
           id="services-overview-title"
-          eyebrow="What We Do"
+          eyebrow="Manufacturing Services"
           icon={LuCog}
-          title="A Complete Manufacturing Partner"
-          intro="From tooling to precision production, assembly and inspection."
+          title="What We Do"
+          intro="A complete manufacturing partner, from tooling through precision production, assembly and inspection."
           align="center"
         />
         <div className="services-carousel">
@@ -219,21 +221,8 @@ export default function Capabilities() {
         title="High-Precision Components, Batch and Mass Production"
         image={img('components/component-50', 'Precision machined aerospace aluminium component')}
         shape="hexagon"
-      >
-        <p>
-          Aero Platina Technologies Private Limited produces high-precision components, mechanical assemblies, sub-systems and sub-assemblies in batch and mass production.
-          Ten CNC machines, including 5-axis Haas UMC 750 SS and VF-5XT/40, plus 4-axis and 3-axis machining centres and a CNC lathe, give
-          the flexibility to machine complex aerospace geometries.
-        </p>
-        <ul className="ticks">
-          <li>5-axis, 4-axis and 3-axis milling, plus CNC turning</li>
-          <li>CMM-backed inspection with CAD-based measurement</li>
-          <li>All machines on UPS backup for uninterrupted cutting</li>
-        </ul>
-      </Feature>
-
-      {/* ADDED: more content */}
-      <ProductDetail detail={content.capabilities.precisionMachining} tone="white" />
+        detail={content.capabilities.precisionMachining}
+      />
 
       <Feature
         id="tooling"
@@ -243,16 +232,8 @@ export default function Capabilities() {
         title="Tools Manufactured In-House"
         image={img('tooling/tooling-76', 'Tooling plate with locating pins')}
         shape="slant"
-        flip
-      >
-        <p>
-          Aero Platina Technologies Private Limited manufactures tooling to customer-approved drawings and requirements: machining fixtures,
-          sheet-metal tools, contour templates and drill templates built with the same precision as the parts they support.
-        </p>
-      </Feature>
-
-      {/* ADDED: more content */}
-      <ProductDetail detail={content.capabilities.tooling} tone="tint" />
+        detail={content.capabilities.tooling}
+      />
 
       <Feature
         id="jigs-fixtures"
@@ -261,22 +242,8 @@ export default function Capabilities() {
         title="Modular Jigs and Main Assembly Jigs"
         image={img('tooling/tooling-77', 'Machining fixture with clamps')}
         shape="diamond"
-      >
-        <p>
-          Modular jigs for aerospace sub-assembly and main assembly jigs for various modules, along with machining fixtures that hold
-          components accurately across set-ups.
-        </p>
-        <ul className="ticks">
-          <li>Machining fixtures</li>
-          <li>Sheet-metal tools and contour templates</li>
-          <li>Drill templates</li>
-          <li>Modular jigs for aerospace sub-assembly</li>
-          <li>Main assembly jigs for various modules</li>
-        </ul>
-      </Feature>
-
-      {/* ADDED: more content */}
-      <ProductDetail detail={content.capabilities.jigsFixtures} tone="white" />
+        detail={content.capabilities.jigsFixtures}
+      />
 
       {/* ADDED: client content */}
       <Section id="quality-metrology" tone="white" labelledBy="quality-metrology-title">

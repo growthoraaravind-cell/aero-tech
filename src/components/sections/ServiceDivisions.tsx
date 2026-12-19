@@ -15,10 +15,10 @@ export function ServiceDivisions({ divisions }: { divisions: Division[] }) {
     <Section tone="white" labelledBy="service-divisions-title" className="si-service-section">
       <SectionHeading
         id="service-divisions-title"
-        eyebrow="Core Service Divisions"
+        eyebrow="Services"
         icon={LuLayers}
-        title="Core Services, One Accountable Partner"
-        intro="Integrated manufacturing support under one AS9100D quality system."
+        title="Core Service Divisions"
+        intro="Core services, delivered through one accountable manufacturing partner under an AS9100D quality system."
         align="center"
       />
       <div className="si-service-grid">
