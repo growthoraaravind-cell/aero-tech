@@ -67,7 +67,7 @@ export function PageHero({ title, intro, crumbs, backgroundImage }: Props) {
       <BackgroundArt variant="all" />
       <div className="container page-hero__inner">
         <Breadcrumbs crumbs={crumbs} />
-        <SplitText as="h1" text={title} immediate className="page-hero__title" />
+        <SplitText as="h1" text={title} className="page-hero__title" />
         <Reveal delay={0.15}>
           <p className="page-hero__intro">{intro}</p>
         </Reveal>

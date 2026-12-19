@@ -196,19 +196,6 @@
   color: var(--body);
   line-height: 1.75;
 }
-.split__mask {
-  display: inline-block;
-  overflow: hidden;
-  vertical-align: top;
-  padding-bottom: 0.12em;
-}
-.split__mask:not(:last-child) {
-  margin-right: 0.24em;
-}
-.split__word {
-  display: inline-block;
-  will-change: transform;
-}
 .split {
   display: grid;
   gap: var(--s-6);
