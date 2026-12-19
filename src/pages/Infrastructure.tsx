@@ -1,4 +1,4 @@
-import { LuFactory, LuListChecks, LuMicroscope, LuRotate3D } from 'react-icons/lu';
+import { LuFactory, LuListChecks, LuRotate3D } from 'react-icons/lu';
 import { Seo } from '@/components/ui/Seo';
 import { PageHero } from '@/components/ui/PageHero';
 import { Section, SectionHeading } from '@/components/ui/Section';
@@ -8,7 +8,7 @@ import { PAGE_SEO } from '@/data/seo';
 import { COMPANY } from '@/data/company';
 import { img } from '@/data/images';
 import { LazyMachineShowcase } from '@/components/three/LazyMachineShowcase';
-import { InspectionEquipment, MachineryTable } from '@/components/sections/PageSections';
+import { MachineryTable } from '@/components/sections/PageSections';
 import { CtaBanner } from '@/components/sections/HomeSections';
 import { infrastructure, machines, inspectionItems } from '@/data/content';
 import { ProductDetail } from '@/components/sections/ProductDetail';
@@ -56,11 +56,6 @@ export default function Infrastructure() {
       <Section id="machines-360" labelledBy="m360-page-title">
         <SectionHeading id="m360-page-title" eyebrow="360° Machine Gallery" icon={LuRotate3D} title="Rotate, Zoom and See How Each Machine Works" intro="Models are illustrative. Drag to rotate, scroll or pinch to zoom, and follow the step-by-step process." align="center" />
         <LazyMachineShowcase mode="full" />
-      </Section>
-
-      <Section id="inspection" tone="tint" labelledBy="insp-title">
-        <SectionHeading id="insp-title" eyebrow="Quality and Inspection Equipment" icon={LuMicroscope} title="Measured, Not Assumed" intro="CAD-based CMM inspection, optical measurement, surface roughness testing and a full calibrated gauge room." align="center" />
-        <InspectionEquipment />
       </Section>
 
       {/* ADDED: more content */}

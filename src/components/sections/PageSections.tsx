@@ -132,34 +132,6 @@ export function MachineryTable() {
           </tbody>
         </table>
       </div>
-      <ul className="grid grid--4 machine-grid">
-        {MACHINERY_LIST.map((m, i) => {
-          const product = machines.find((item) => item.name === m.name);
-          return (
-            <Reveal as="li" key={m.name} delay={(i % 4) * 0.08}>
-              {product ? (
-                <Link to={`/products/${product.slug}`} className="cx-product-link">
-                  <figure className="machine-fig">
-                    <ShapeImage image={m.image} shape="rounded" ratio="4 / 3" />
-                    <figcaption>
-                      <strong>{m.name}</strong>
-                      <span>{m.type}</span>
-                    </figcaption>
-                  </figure>
-                </Link>
-              ) : (
-                <figure className="machine-fig">
-                  <ShapeImage image={m.image} shape="rounded" ratio="4 / 3" />
-                  <figcaption>
-                    <strong>{m.name}</strong>
-                    <span>{m.type}</span>
-                  </figcaption>
-                </figure>
-              )}
-            </Reveal>
-          );
-        })}
-      </ul>
     </>
   );
 }
