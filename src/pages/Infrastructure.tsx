@@ -10,7 +10,7 @@ import { img } from '@/data/images';
 import { LazyMachineShowcase } from '@/components/three/LazyMachineShowcase';
 import { MachineryTable } from '@/components/sections/PageSections';
 import { CtaBanner } from '@/components/sections/HomeSections';
-import { infrastructure, machines, inspectionItems } from '@/data/content';
+import { infrastructure, machines } from '@/data/content';
 import { ProductDetail } from '@/components/sections/ProductDetail';
 import { MiniDetailGrid } from '@/components/sections/MiniDetailGrid';
 
@@ -57,10 +57,6 @@ export default function Infrastructure() {
         <SectionHeading id="m360-page-title" eyebrow="360° Machine Gallery" icon={LuRotate3D} title="Rotate, Zoom and See How Each Machine Works" intro="Models are illustrative. Drag to rotate, scroll or pinch to zoom, and follow the step-by-step process." align="center" />
         <LazyMachineShowcase mode="full" />
       </Section>
-
-      {/* ADDED: more content */}
-      <ProductDetail detail={infrastructure.inspection} tone="tint" />
-      <MiniDetailGrid id="inspection-items" items={inspectionItems} />
 
       <CtaBanner />
     </>
